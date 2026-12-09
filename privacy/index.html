@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SnapSL</title>
+  <meta name="description" content="SnapSL Privacy Policy: offline-first encrypted storage, EXIF/GPS stripping, zero-retention AI proxy, Indonesia UU PDP compliance, and 1-tap Delete All My Data." />
+  <link rel="icon" type="image/png" href="/assets/app-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <img src="/assets/app-icon.png" alt="SnapSL icon" />
+        <span>SnapSL</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/" data-i18n="navHome">Home</a>
+        <a class="active" href="/privacy" data-i18n="navPrivacy">Privacy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" type="button" data-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="id">ID</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-wrap">
+    <div class="doc-hero">
+      <div class="pill-badge" data-i18n="badge">🔒 Privacy by Design · Zero Server Retention</div>
+      <h1 data-i18n="title">SnapSL Privacy Policy</h1>
+      <p class="doc-meta" data-i18n="meta">Effective Date: December 2026 · Applies to SnapSL Android &amp; iOS (dev.dglabsai.snapsl)</p>
+    </div>
+
+    <section class="doc-card">
+      <h2 data-i18n="s1Title">1. Plain-Language Summary</h2>
+      <p data-i18n="s1Body">
+        SnapSL is built to run 90% on your device with no user account required. Your inventory, prices, profit records, buyer handles, bank details, and Static QRIS image stay locked privately on your phone — never stored on our servers and never sold to third parties.
+      </p>
+    </section>
+
+    <section class="doc-card">
+      <h2 data-i18n="s2Title">2. What Data Exists &amp; Where It Lives</h2>
+      <div class="table-scroll">
+        <table class="privacy-table">
+          <thead>
+            <tr>
+              <th data-i18n="thData">Data Element</th>
+              <th data-i18n="thWhere">Stored Where</th>
+              <th data-i18n="thLeaves">Leaves Device?</th>
+              <th data-i18n="thRetention">Retention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong data-i18n="r1Name">Product Photos &amp; Cutouts</strong></td>
+              <td data-i18n="r1Where">On-device private app sandbox (excluded from cloud backup)</td>
+              <td data-i18n="r1Leaves">Only compressed (≤1024px), EXIF/GPS-stripped JPEG if you trigger AI Auto-Tag or AI Scene</td>
+              <td data-i18n="r1Ret">On device until deleted; 0 seconds on API server</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="r2Name">Product Videos</strong></td>
+              <td data-i18n="r2Where">On-device private app sandbox</td>
+              <td data-i18n="r2Leaves">Never. Videos are recorded &amp; composited 100% on-device (optional AI Auto-Tag sends only 1 stripped keyframe)</td>
+              <td data-i18n="r2Ret">On device until deleted</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="r3Name">Inventory &amp; Sales History</strong></td>
+              <td data-i18n="r3Where">On-device SQLCipher encrypted SQLite (key in hardware Keystore/Keychain)</td>
+              <td data-i18n="r3Leaves">Never</td>
+              <td data-i18n="r3Ret">Until deleted by you</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="r4Name">Bank Details &amp; Static QRIS</strong></td>
+              <td data-i18n="r4Where">Bank text in hardware Keystore/Keychain; QRIS image in private sandbox</td>
+              <td data-i18n="r4Leaves">Never (only shared when you manually copy WA text or share QRIS)</td>
+              <td data-i18n="r4Ret">Until updated or wiped by you</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="r5Name">AI Vision / Scene Requests</strong></td>
+              <td data-i18n="r5Where">Processed ephemerally in RAM via snapsl-api.dglabs-ai.dev (TLS 1.3)</td>
+              <td data-i18n="r5Leaves">Forwarded to configured AI inference provider without EXIF/GPS or user identity</td>
+              <td data-i18n="r5Ret">0 seconds on SnapSL servers (zero disk/log retention)</td>
+            </tr>
+            <tr>
+              <td><strong data-i18n="r6Name">App Attestation &amp; Anti-Replay</strong></td>
+              <td data-i18n="r6Where">Short-lived cryptographic hashes in Cloudflare Durable Objects</td>
+              <td data-i18n="r6Leaves">Google Play Integrity (Android) / Apple App Attest (iOS) tokens strictly to prevent API abuse</td>
+              <td data-i18n="r6Ret">Auto-pruned within 180 seconds; zero PII, zero ad tracking</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="doc-card">
+      <h2 data-i18n="s3Title">3. Device Permissions</h2>
+      <ul>
+        <li data-i18n="p1"><strong>Camera:</strong> Requested only when you snap a product photo or record a short product clip.</li>
+        <li data-i18n="p2"><strong>Microphone:</strong> Requested only if you record a product video with audio.</li>
+        <li data-i18n="p3"><strong>Photo Library / Gallery:</strong> Uses system Photo Picker (no full gallery read permission) and Add-Only save when you export cards or videos.</li>
+      </ul>
+    </section>
+
+    <section class="doc-card">
+      <h2 data-i18n="s4Title">4. Your Rights (Indonesia UU PDP Law No. 27/2022, Google Play &amp; Apple App Privacy)</h2>
+      <p data-i18n="s4Body">
+        You have full control over your personal data at all times. SnapSL does not collect advertising identifiers (IDFA/AAID), does not track you across apps or websites, and does not maintain user accounts.
+      </p>
+      <p data-i18n="s4Delete">
+        <strong>Instant Right to Erasure:</strong> Open SnapSL → <strong>Profile → App Settings → Delete All My Data</strong> to permanently wipe your encrypted SQLite database, private photos/QRIS, ephemeral exports, and Keystore/Keychain entries in a single action.
+      </p>
+    </section>
+
+    <section class="doc-card">
+      <h2 data-i18n="s5Title">5. Contact</h2>
+      <p data-i18n-html="s5Body">
+        Questions or privacy requests? Email us at <a href="mailto:support@dglabs-ai.dev" style="color: var(--mint); text-decoration: underline;">support@dglabs-ai.dev</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year">2026</span> SnapSL · dglabs-ai.dev</div>
+      <div class="footer-links">
+        <a href="/" data-i18n="navHome">Home</a>
+        <a href="mailto:support@dglabs-ai.dev">support@dglabs-ai.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const copy = {
+      en: {
+        navHome: "Home",
+        navPrivacy: "Privacy",
+        badge: "🔒 Privacy by Design · Zero Server Retention",
+        title: "SnapSL Privacy Policy",
+        meta: "Effective Date: December 2026 · Applies to SnapSL Android & iOS (dev.dglabsai.snapsl)",
+        s1Title: "1. Plain-Language Summary",
+        s1Body: "SnapSL is built to run 90% on your device with no user account required. Your inventory, prices, profit records, buyer handles, bank details, and Static QRIS image stay locked privately on your phone — never stored on our servers and never sold to third parties.",
+        s2Title: "2. What Data Exists & Where It Lives",
+        thData: "Data Element",
+        thWhere: "Stored Where",
+        thLeaves: "Leaves Device?",
+        thRetention: "Retention",
+        r1Name: "Product Photos & Cutouts",
+        r1Where: "On-device private app sandbox (excluded from cloud backup)",
+        r1Leaves: "Only compressed (≤1024px), EXIF/GPS-stripped JPEG if you trigger AI Auto-Tag or AI Scene",
+        r1Ret: "On device until deleted; 0 seconds on API server",
+        r2Name: "Product Videos",
+        r2Where: "On-device private app sandbox",
+        r2Leaves: "Never. Videos are recorded & composited 100% on-device (optional AI Auto-Tag sends only 1 stripped keyframe)",
+        r2Ret: "On device until deleted",
+        r3Name: "Inventory & Sales History",
+        r3Where: "On-device SQLCipher encrypted SQLite (key in hardware Keystore/Keychain)",
+        r3Leaves: "Never",
+        r3Ret: "Until deleted by you",
+        r4Name: "Bank Details & Static QRIS",
+        r4Where: "Bank text in hardware Keystore/Keychain; QRIS image in private sandbox",
+        r4Leaves: "Never (only shared when you manually copy WA text or share QRIS)",
+        r4Ret: "Until updated or wiped by you",
+        r5Name: "AI Vision / Scene Requests",
+        r5Where: "Processed ephemerally in RAM via snapsl-api.dglabs-ai.dev (TLS 1.3)",
+        r5Leaves: "Forwarded to configured AI inference provider without EXIF/GPS or user identity",
+        r5Ret: "0 seconds on SnapSL servers (zero disk/log retention)",
+        r6Name: "App Attestation & Anti-Replay",
+        r6Where: "Short-lived cryptographic hashes in Cloudflare Durable Objects",
+        r6Leaves: "Google Play Integrity (Android) / Apple App Attest (iOS) tokens strictly to prevent API abuse",
+        r6Ret: "Auto-pruned within 180 seconds; zero PII, zero ad tracking",
+        s3Title: "3. Device Permissions",
+        p1: "Camera: Requested only when you snap a product photo or record a short product clip.",
+        p2: "Microphone: Requested only if you record a product video with audio.",
+        p3: "Photo Library / Gallery: Uses system Photo Picker (no full gallery read permission) and Add-Only save when you export cards or videos.",
+        s4Title: "4. Your Rights (Indonesia UU PDP Law No. 27/2022, Google Play & Apple App Privacy)",
+        s4Body: "You have full control over your personal data at all times. SnapSL does not collect advertising identifiers (IDFA/AAID), does not track you across apps or websites, and does not maintain user accounts.",
+        s4Delete: "Instant Right to Erasure: Open SnapSL → Profile → App Settings → Delete All My Data to permanently wipe your encrypted SQLite database, private photos/QRIS, ephemeral exports, and Keystore/Keychain entries in a single action.",
+        s5Title: "5. Contact",
+        s5Body: 'Questions or privacy requests? Email us at <a href="mailto:support@dglabs-ai.dev" style="color: var(--mint); text-decoration: underline;">support@dglabs-ai.dev</a>.'
+      },
+      id: {
+        navHome: "Beranda",
+        navPrivacy: "Privasi",
+        badge: "🔒 Privasi Utama · Nol Penyimpanan Server",
+        title: "Kebijakan Privasi SnapSL",
+        meta: "Berlaku sejak: Desember 2026 · Berlaku untuk SnapSL Android & iOS (dev.dglabsai.snapsl)",
+        s1Title: "1. Ringkasan Sederhana",
+        s1Body: "SnapSL dirancang berjalan 90% langsung di perangkat kamu tanpa perlu membuat akun. Stok, harga, catatan cuan, nama pembeli, info rekening, dan gambar QRIS Statis terkunci aman di HP kamu — tidak pernah disimpan di server kami dan tidak pernah dijual ke pihak ketiga.",
+        s2Title: "2. Jenis Data & Lokasi Penyimpanan",
+        thData: "Elemen Data",
+        thWhere: "Lokasi Simpan",
+        thLeaves: "Keluar dari HP?",
+        thRetention: "Masa Simpan",
+        r1Name: "Foto Produk & Cutout",
+        r1Where: "Sandbox privat di perangkat (dikecualikan dari backup cloud)",
+        r1Leaves: "Hanya JPEG terkompresi (≤1024px) tanpa EXIF/GPS saat kamu memakai AI Auto-Tag atau AI Scene",
+        r1Ret: "Di HP sampai dihapus; 0 detik di server API",
+        r2Name: "Video Produk",
+        r2Where: "Sandbox privat di perangkat",
+        r2Leaves: "Tidak pernah. Video direkam & dirender 100% di HP (AI Auto-Tag opsional hanya mengirim 1 frame tanpa EXIF)",
+        r2Ret: "Di HP sampai dihapus",
+        r3Name: "Inventori & Riwayat Penjualan",
+        r3Where: "SQLite terenkripsi SQLCipher di perangkat (kunci di Keystore/Keychain)",
+        r3Leaves: "Tidak pernah",
+        r3Ret: "Sampai dihapus oleh kamu",
+        r4Name: "Info Rekening & QRIS Statis",
+        r4Where: "Teks rekening di Keystore/Keychain; gambar QRIS di sandbox privat",
+        r4Leaves: "Tidak pernah (hanya dibagikan saat kamu menyalin teks WA atau membagikan QRIS secara manual)",
+        r4Ret: "Sampai diperbarui atau dihapus oleh kamu",
+        r5Name: "Permintaan AI Vision / Scene",
+        r5Where: "Diproses sementara di RAM melalui snapsl-api.dglabs-ai.dev (TLS 1.3)",
+        r5Leaves: "Diteruskan ke penyedia AI tanpa EXIF/GPS maupun identitas pengguna",
+        r5Ret: "0 detik di server SnapSL (tanpa log/disk)",
+        r6Name: "Atestasi Aplikasi & Anti-Replay",
+        r6Where: "Hash kriptografi singkat di Cloudflare Durable Objects",
+        r6Leaves: "Token Google Play Integrity (Android) / Apple App Attest (iOS) khusus untuk mencegah penyalahgunaan API",
+        r6Ret: "Otomatis dihapus dalam 180 detik; nol PII, nol pelacakan iklan",
+        s3Title: "3. Izin Perangkat",
+        p1: "Kamera: Hanya diminta saat kamu memotret produk atau merekam video produk singkat.",
+        p2: "Mikrofon: Hanya diminta jika kamu merekam video produk dengan audio.",
+        p3: "Galeri / Foto: Menggunakan Photo Picker sistem (tanpa izin baca seluruh galeri) dan izin simpan saja saat ekspor kartu/video.",
+        s4Title: "4. Hak Kamu (UU PDP No. 27/2022, Google Play & Apple App Privacy)",
+        s4Body: "Kamu memegang kendali penuh atas datamu setiap saat. SnapSL tidak mengumpulkan ID iklan (IDFA/AAID), tidak melacakmu lintas aplikasi/situs, dan tidak menyimpan akun pengguna.",
+        s4Delete: "Hak Hapus Data Seketika: Buka SnapSL → Profil → Pengaturan Aplikasi → Hapus Semua Data Saya untuk menghapus permanen database SQLite terenkripsi, foto privat/QRIS, ekspor sementara, dan data Keystore/Keychain dalam satu tindakan.",
+        s5Title: "5. Kontak",
+        s5Body: 'Ada pertanyaan atau permintaan privasi? Hubungi kami di <a href="mailto:support@dglabs-ai.dev" style="color: var(--mint); text-decoration: underline;">support@dglabs-ai.dev</a>.'
+      }
+    };
+
+    function applyLang(lang) {
+      const dict = copy[lang] || copy.en;
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
+    });
+
+    if (navigator.language && navigator.language.toLowerCase().startsWith("id")) {
+      applyLang("id");
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
