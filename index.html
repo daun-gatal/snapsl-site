@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
+  <meta name="referrer" content="no-referrer" />
   <title>SnapSL — Snap. Post. Sold. In 15 Seconds.</title>
   <meta name="description" content="SnapSL is the offline-first solo reseller app: 1-tap BG removal, viral Share Studio cards & 6s video ads, multi-stock tracking, WhatsApp invoices, and real net profit." />
   <meta property="og:title" content="SnapSL — Snap. Post. Sold. In 15 Seconds." />
@@ -12,7 +14,7 @@
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
-<body>
+<body data-page="home">
   <header class="nav">
     <div class="container nav-inner">
       <a class="brand" href="/">
@@ -35,8 +37,9 @@
     <section class="hero">
       <div class="container">
         <div class="pill-badge" data-i18n="heroBadge">⚡ 90% On-Device · No Login · Zero Watermark</div>
-        <h1 data-i18n-html="heroTitle">
-          Snap. Post. Sold.<br /><span class="accent">In 15 Seconds.</span>
+        <h1>
+          <span data-i18n="heroTitlePrefix">Snap. Post. Sold.</span><br />
+          <span class="accent" data-i18n="heroTitleAccent">In 15 Seconds.</span>
         </h1>
         <p class="lead" data-i18n="heroLead">
           The pocket studio built for solo resellers, thrift flippers, and home-kitchen hustlers. Turn a raw photo into an IG Story or TikTok ad, track multi-stock, send WhatsApp invoices, and count real profit — all offline on your phone.
@@ -155,98 +158,6 @@
     </div>
   </footer>
 
-  <script>
-    const copy = {
-      en: {
-        navJourney: "5-Step Loop",
-        navWhy: "Why SnapSL",
-        navPrivacy: "Privacy",
-        heroBadge: "⚡ 90% On-Device · No Login · Zero Watermark",
-        heroTitle: 'Snap. Post. Sold.<br /><span class="accent">In 15 Seconds.</span>',
-        heroLead: "The pocket studio built for solo resellers, thrift flippers, and home-kitchen hustlers. Turn a raw photo into an IG Story or TikTok ad, track multi-stock, send WhatsApp invoices, and count real profit — all offline on your phone.",
-        ctaJourney: "See the Real App Flow ↓",
-        ctaPrivacy: "Privacy Policy",
-        journeyEyebrow: "Real App Journey",
-        journeyTitle: "5 apps replaced by 1 fast loop",
-        journeySub: "Actual screenshots from SnapSL. From snapping your drop to counting net profit — zero spreadsheets, zero friction.",
-        step1Title: "Snap & Auto-Tag",
-        step1Desc: "On-device background cutout + AI fills title, tags, captions, and price. Set single or multi-stock qty in 1 tap.",
-        step2Title: "Share Studio",
-        step2Desc: "7 aesthetic looks, your own @handle, zero SnapSL watermark. Export crisp PNG or 6s Video Ad straight to IG, TikTok & WA.",
-        step3Title: "My Stock",
-        step3Desc: "Offline inventory with x5/x12 stock badges, Sitting 14+ Days nudges, quick stock edits, and 1-tap Restock.",
-        step4Title: "Quick Sale",
-        step4Desc: "Pick quantity sold, attach your saved Static QRIS & bank details, and paste a ready-made WhatsApp invoice in 1 tap.",
-        step5Title: "My Profit",
-        step5Desc: "Real net profit after cost & shipping, total units sold, live sparkline, and your recent flips — no calculator needed.",
-        whyEyebrow: "Built Different",
-        whyTitle: "Fast, private, and yours",
-        bento1Title: "Stays on your phone",
-        bento1Desc: "Inventory, profit, bank info, and QRIS are encrypted locally (SQLCipher + Keystore/Keychain). No account required.",
-        bento2Title: "AI looks once, then forgets",
-        bento2Desc: "EXIF/GPS location is stripped on-device before any AI scan. Photos are processed in RAM with zero server retention.",
-        bento3Title: "Works offline & lightweight",
-        bento3Desc: "Designed for real-world solo sellers on mid-range Android & iOS devices. Manage stock and close sales even without signal.",
-        footerPrivacy: "Privacy Policy"
-      },
-      id: {
-        navJourney: "Alur 5 Langkah",
-        navWhy: "Kenapa SnapSL",
-        navPrivacy: "Privasi",
-        heroBadge: "⚡ 90% Di HP Kamu · Tanpa Login · Tanpa Watermark",
-        heroTitle: 'Foto. Posting. Laku.<br /><span class="accent">Cuma 15 Detik.</span>',
-        heroLead: "Studio saku buat solo reseller, thrift seller, dan jualan rumahan. Ubah foto mentah jadi konten IG Story / TikTok, pantau multi-stok, kirim invoice WhatsApp, dan hitung cuan bersih — semua offline di HP kamu.",
-        ctaJourney: "Lihat Alur Asli Aplikasi ↓",
-        ctaPrivacy: "Kebijakan Privasi",
-        journeyEyebrow: "Alur Nyata Aplikasi",
-        journeyTitle: "5 aplikasi diringkas jadi 1 alur cepat",
-        journeySub: "Tangkapan layar asli dari SnapSL. Dari foto produk sampai hitung cuan bersih — tanpa ribet spreadsheet.",
-        step1Title: "Foto & Auto-Tag",
-        step1Desc: "Hapus background langsung di HP + AI bantu isi judul, tag, caption, dan harga. Atur stok satuan atau banyak dalam 1 ketukan.",
-        step2Title: "Share Studio",
-        step2Desc: "7 gaya estetik, pakai @handle tokomu, tanpa watermark SnapSL. Ekspor PNG tajam atau Video Ad 6 detik ke IG, TikTok & WA.",
-        step3Title: "Stok Saya",
-        step3Desc: "Inventori offline dengan badge stok x5/x12, pengingat Mengendap 14+ Hari, edit stok cepat, dan 1-tap Restok.",
-        step4Title: "Catat Terjual",
-        step4Desc: "Pilih jumlah terjual, siapkan QRIS Statis & rekening tersimpan, lalu tempel invoice WhatsApp siap kirim dalam 1 ketukan.",
-        step5Title: "Cuan Saya",
-        step5Desc: "Untung bersih otomatis setelah modal & ongkir, total pcs terjual, grafik cuan, dan riwayat penjualan terbaru.",
-        whyEyebrow: "Dirancang Berbeda",
-        whyTitle: "Cepat, privat, dan sepenuhnya milikmu",
-        bento1Title: "Tersimpan aman di HP kamu",
-        bento1Desc: "Stok, cuan, rekening, dan QRIS terenkripsi lokal (SQLCipher + Keystore/Keychain). Tidak perlu buat akun.",
-        bento2Title: "AI cek sekali, langsung lupa",
-        bento2Desc: "Metadata EXIF/GPS dihapus di HP sebelum scan AI. Foto hanya diproses di RAM tanpa disimpan di server.",
-        bento3Title: "Ringan & tetap jalan offline",
-        bento3Desc: "Dibuat untuk HP Android & iOS sehari-hari. Kelola stok dan catat penjualan kapan saja meski tanpa sinyal.",
-        footerPrivacy: "Kebijakan Privasi"
-      }
-    };
-
-    function applyLang(lang) {
-      const dict = copy[lang] || copy.en;
-      document.documentElement.lang = lang;
-      document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.getAttribute("data-i18n");
-        if (dict[key]) el.textContent = dict[key];
-      });
-      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
-        const key = el.getAttribute("data-i18n-html");
-        if (dict[key]) el.innerHTML = dict[key];
-      });
-      document.querySelectorAll(".lang-btn").forEach((btn) => {
-        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-      });
-    }
-
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
-    });
-
-    if (navigator.language && navigator.language.toLowerCase().startsWith("id")) {
-      applyLang("id");
-    }
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script src="/app.js" defer></script>
 </body>
 </html>

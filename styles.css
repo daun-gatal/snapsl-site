@@ -480,6 +480,11 @@ table.privacy-table td {
   color: var(--mint);
 }
 
+.mint-link {
+  color: var(--mint);
+  text-decoration: underline;
+}
+
 /* Responsive */
 @media (max-width: 980px) {
   .journey-grid {
