@@ -5,20 +5,25 @@ const SITE_COPY = {
       navAi: "AI Studio",
       navJourney: "5-Step Loop",
       navPrivacy: "Privacy",
-      heroBadge: "No Login · Zero Watermark · Offline-First",
-      heroTitlePrefix: "Shoot raw.",
-      heroTitleAccent: "Drop like a brand.",
+      heroBadge: "NO LOGIN · ZERO WATERMARK · OFFLINE-FIRST",
+      heroTitleLine1: "Shoot raw.",
+      heroTitleLine2: "Drop like",
+      heroTitleAccent: "a brand.",
       heroLead:
         "On-device cutout, 7 pro ad looks, beat-synced Reels, multi-stock tracking, QRIS & WhatsApp invoices, and real net profit — built for solo resellers, thrift flippers, and home-kitchen sellers.",
       ctaStudio: "Explore Pro Ad Studio ↓",
-      ctaJourney: "See the 5-Step Loop",
-      proof1: "7 Pro Ad Themes",
-      proof2: "10 Built-in Film LUTs",
-      proof3: "0 Watermarks · 0 Trackers",
+      ctaJourney: "Walk the 5-Step Loop",
+      metric1Lbl: "Pro Ad Looks",
+      metric2Lbl: "Film LUTs",
+      metric3Lbl: "Watermarks",
+      chipTop: "PRODUCT LOCK · 0% AI SLOP",
+      chipBottom: "OFFLINE SQLCIPHER · YOUR @HANDLE",
       studioEyebrow: "Pro Ad Studio · Runs 100% Offline",
-      studioTitle: "7 studio looks. 10 film LUTs. Beat-synced Reels.",
+      studioTitlePrefix: "7 studio looks.",
+      studioTitleAccent: "10 film LUTs.",
+      studioTitleSuffix: "Beat-synced Reels.",
       studioSub:
-        "Tap a look to preview the vibe. Every theme exports crisp 9:16 / 1:1 cards or 2.5D parallax Reels with your own @handle — zero SnapSL watermark.",
+        "Real 9:16 renders straight out of SnapSL's canvas engine. Tap any look to inspect the backdrop, LUT, and matched beat — exported with your own @handle and zero watermark.",
       lookEditorial: "Editorial",
       lookStreetDrop: "Street Drop",
       lookY2kChrome: "Y2K Chrome",
@@ -26,7 +31,7 @@ const SITE_COPY = {
       lookSoftLuxury: "Soft Luxury",
       lookCyberBrutal: "Cyber Brutal",
       lookPackshot: "Packshot",
-      studioPreviewLabel: "Interactive Style Preview",
+      studioPreviewLabel: "Actual App Canvas Export",
       specLutLabel: "Default Film LUT",
       specBeatLabel: "Matched Beat Loop",
       studioBullet1: "Text layered behind your cutout with rim light & shadows",
@@ -34,9 +39,10 @@ const SITE_COPY = {
       studioBullet3: "10 film LUTs + grain, halation, barcode & receipt widgets",
       studioBullet4: "4 built-in beat loops + whip-zoom & light-leak cuts",
       aiEyebrow: "Optional Vision-Directed AI",
-      aiTitle: "AI sets the studio. Your real product stays untouched.",
+      aiTitlePrefix: "AI sets the studio.",
+      aiTitleAccent: "Your real product stays untouched.",
       aiSub:
-        "Pick a seller goal — no prompt boxes. Compare Original vs. up to 3 AI takes in one strip before you export.",
+        "Pick a seller goal instead of typing prompts. Compare Original vs. up to 3 AI takes in one strip before you export.",
       goal1: "New Drop",
       goal2: "Flash Sale",
       goal3: "Clean Catalog",
@@ -45,22 +51,33 @@ const SITE_COPY = {
       aiCard1Tag: "Product Lock · Default",
       aiCard1Title: "Zero warped logos or fake textures",
       aiCard1Desc:
-        "AI reads your product's lighting and palette, builds an empty studio set, and matches rim light + film LUT while keeping your real cutout 100% untouched. Optional AI Re-Shoot is there for food or flat-lays.",
+        "AI reads your product's lighting and palette, generates an empty studio set, and matches rim light + film LUT while keeping your real cutout 100% untouched. Optional AI Re-Shoot is there for food or flat-lays.",
       aiCard2Tag: "Cinema Motion & Director Cut",
       aiCard2Title: "5 camera presets or beat-synced raw cuts",
       aiCard2Desc:
-        "Turn a clean studio frame into motion with Studio Orbit, Macro Dolly, Hero Reveal, Tabletop Glide, or Dramatic Sweep — or let AI Director Cut pick the sharpest hero moment from a raw clip.",
-      aiCard3Tag: "Transparent Weekly Budget",
-      aiCard3Title: "Free weekly AI, unlimited offline studio",
-      aiCard3Desc:
-        "Every seller gets a free weekly AI budget (7 AI photos, 3 AI videos, 50 vision tags — resets Monday UTC). All 7 offline themes, LUTs, 2.5D parallax Reels, stock & profit tools stay unlimited.",
+        "Animate a clean studio frame with Studio Orbit, Macro Dolly, Hero Reveal, Tabletop Glide, or Dramatic Sweep — or let AI Director Cut pick the sharpest hero moment from a raw clip.",
+      receiptSub: "FREE TIER · NO CREDIT CARD · NO LOGIN",
+      recRow1Lbl: "AI STUDIO PHOTOS",
+      recRow1Val: "07 / WK",
+      recRow2Lbl: "AI CINEMA VIDEOS",
+      recRow2Val: "03 / WK",
+      recRow3Lbl: "AI VISION TAGS",
+      recRow3Val: "50 / WK",
+      recRow4Lbl: "OFFLINE PRO STUDIO",
+      recRow4Val: "UNLIMITED",
+      recRow5Lbl: "WATERMARK FEE",
+      recRow5Val: "NONE (0%)",
+      recReset: "RESETS EVERY MONDAY 00:00 UTC",
+      recFoot:
+        "All 7 studio looks, 10 LUTs, 2.5D parallax Reels, stock tracking, QRIS/WA invoices, and profit math work unlimited offline.",
       journeyEyebrow: "Real App Journey",
-      journeyTitle: "5 apps replaced by 1 fast loop",
+      journeyTitlePrefix: "5 apps replaced by",
+      journeyTitleAccent: "one fast loop.",
       journeySub:
-        "Actual screens from SnapSL. From snapping your drop to counting net profit — zero spreadsheets, zero login.",
+        "Select any step to inspect the actual app screen — from snapping your drop to counting net profit.",
       step1Title: "Snap & Auto-Tag",
       step1Desc:
-        "On-device cutout + AI fills title, tags, captions, price, and even picks a matching studio look.",
+        "On-device cutout + AI fills title, tags, captions, price, and picks a matching studio look.",
       step2Title: "Pro Ad Studio",
       step2Desc:
         "7 offline looks, 10 film LUTs, beat-synced 2.5D Reels, optional Product-Lock AI, zero watermark.",
@@ -74,16 +91,17 @@ const SITE_COPY = {
       step5Desc:
         "Real net profit after cost & shipping, total units sold, live sparkline, and recent flips.",
       whyEyebrow: "Privacy & Craft",
-      whyTitle: "Fast, private, and yours",
-      bento1Title: "Encrypted on your phone",
+      whyTitlePrefix: "Fast, private, and",
+      whyTitleAccent: "genuinely yours.",
+      bento1Title: "Encrypted locally, wiped anytime",
       bento1Desc:
-        "Inventory, profit, bank info, and QRIS stay encrypted locally (SQLCipher + Keystore/Keychain). No account needed, with 1-tap Delete All My Data.",
-      bento2Title: "EXIF stripped, zero retention",
+        "Inventory, profit, bank info, and QRIS stay encrypted on your phone (SQLCipher + Keystore/Keychain). No account needed, with 1-tap Delete All My Data.",
+      bento2Title: "EXIF stripped, zero server storage",
       bento2Desc:
-        "GPS and camera metadata are scrubbed on-device before any AI request. Our proxy routes with Zero-Data-Retention and stores photos for 0 seconds.",
-      bento3Title: "Built for real phones",
+        "GPS and camera metadata are scrubbed on-device before any AI request. Our proxy uses Zero-Data-Retention routing and stores photos for 0 seconds.",
+      bento3Title: "No ads, no trackers, Light or Dark",
       bento3Desc:
-        "Runs smoothly on everyday Android & iOS devices in Light or Dark mode. Manage stock and close sales even with dead signal.",
+        "Runs smoothly offline on everyday Android & iOS phones in Light or Dark mode — zero ad SDKs, zero IDFA/AAID, and zero trackers on this website.",
       footerTrackers: "0 trackers on this site",
       footerPrivacy: "Privacy Policy",
     },
@@ -92,20 +110,25 @@ const SITE_COPY = {
       navAi: "AI Studio",
       navJourney: "Alur 5 Langkah",
       navPrivacy: "Privasi",
-      heroBadge: "Tanpa Login · Tanpa Watermark · Offline-First",
-      heroTitlePrefix: "Foto seadanya.",
-      heroTitleAccent: "Hasil kayak brand.",
+      heroBadge: "TANPA LOGIN · TANPA WATERMARK · OFFLINE-FIRST",
+      heroTitleLine1: "Foto seadanya.",
+      heroTitleLine2: "Hasil kayak",
+      heroTitleAccent: "brand.",
       heroLead:
         "Cutout langsung di HP, 7 tema iklan pro, Reel ikutin beat, catat multi-stok, kirim invoice WA + QRIS, sampai hitung untung bersih — dibuat buat solo reseller, thrift seller, dan jualan rumahan.",
       ctaStudio: "Coba Pro Ad Studio ↓",
       ctaJourney: "Lihat Alur 5 Langkah",
-      proof1: "7 Tema Iklan Pro",
-      proof2: "10 Film LUT Bawaan",
-      proof3: "0 Watermark · 0 Tracker",
+      metric1Lbl: "Tema Studio",
+      metric2Lbl: "Film LUT",
+      metric3Lbl: "Watermark",
+      chipTop: "PRODUCT LOCK · ANTI AI ANEH",
+      chipBottom: "OFFLINE SQLCIPHER · @HANDLE KAMU",
       studioEyebrow: "Pro Ad Studio · Jalan 100% Offline",
-      studioTitle: "7 tema studio. 10 film LUT. Reel ikutin beat.",
+      studioTitlePrefix: "7 tema studio.",
+      studioTitleAccent: "10 film LUT.",
+      studioTitleSuffix: "Reel ikutin beat.",
       studioSub:
-        "Klik temanya buat lihat vibe-nya. Semua tema ekspor kartu 9:16 / 1:1 tajam atau Reel parallax 2.5D pakai @handle kamu sendiri — tanpa watermark SnapSL.",
+        "Render 9:16 asli langsung dari engine kanvas SnapSL. Klik tema mana saja untuk cek latar, LUT, dan beat pasangannya — ekspor pakai @handle kamu tanpa watermark.",
       lookEditorial: "Editorial",
       lookStreetDrop: "Street Drop",
       lookY2kChrome: "Y2K Chrome",
@@ -113,7 +136,7 @@ const SITE_COPY = {
       lookSoftLuxury: "Soft Luxury",
       lookCyberBrutal: "Cyber Brutal",
       lookPackshot: "Packshot",
-      studioPreviewLabel: "Pratinjau Gaya Interaktif",
+      studioPreviewLabel: "Ekspor Kanvas Asli Aplikasi",
       specLutLabel: "Film LUT Bawaan",
       specBeatLabel: "Beat Loop Pasangan",
       studioBullet1: "Teks tampil di belakang produk lengkap dengan rim light & bayangan",
@@ -121,9 +144,10 @@ const SITE_COPY = {
       studioBullet3: "10 film LUT + efek grain, halation, barcode & struk thermal",
       studioBullet4: "4 beat loop bawaan + transisi whip-zoom & light-leak",
       aiEyebrow: "AI Opsional Berbasis Visi",
-      aiTitle: "AI siapkan studio. Produk aslimu tetap utuh.",
+      aiTitlePrefix: "AI siapkan studio.",
+      aiTitleAccent: "Produk aslimu tetap utuh.",
       aiSub:
-        "Pilih tujuan jualan — tanpa ribet nulis prompt. Bandingkan Original vs. hingga 3 hasil AI dalam satu strip sebelum ekspor.",
+        "Pilih tujuan jualan tanpa ribet nulis prompt. Bandingkan Original vs. hingga 3 hasil AI dalam satu strip sebelum ekspor.",
       goal1: "New Drop",
       goal2: "Flash Sale",
       goal3: "Clean Catalog",
@@ -137,14 +161,25 @@ const SITE_COPY = {
       aiCard2Title: "5 preset kamera atau potong klip ikutin beat",
       aiCard2Desc:
         "Gerakkan frame studio lewat Studio Orbit, Macro Dolly, Hero Reveal, Tabletop Glide, atau Dramatic Sweep — atau biarkan AI Director Cut memilih momen terbaik dari video mentahmu.",
-      aiCard3Tag: "Kuota Mingguan Transparan",
-      aiCard3Title: "Gratis AI mingguan, studio offline tanpa batas",
-      aiCard3Desc:
-        "Tiap penjual dapat kuota AI gratis tiap minggu (7 foto AI, 3 video AI, 50 vision tag — reset Senin UTC). Semua 7 tema offline, LUT, Reel parallax 2.5D, stok & cuan tetap unlimited.",
+      receiptSub: "PAKET GRATIS · TANPA KARTU · TANPA LOGIN",
+      recRow1Lbl: "FOTO STUDIO AI",
+      recRow1Val: "07 / MINGGU",
+      recRow2Lbl: "VIDEO CINEMA AI",
+      recRow2Val: "03 / MINGGU",
+      recRow3Lbl: "TAG VISI AI",
+      recRow3Val: "50 / MINGGU",
+      recRow4Lbl: "PRO STUDIO OFFLINE",
+      recRow4Val: "UNLIMITED",
+      recRow5Lbl: "BIAYA WATERMARK",
+      recRow5Val: "NOL (0%)",
+      recReset: "RESET TIAP SENIN 00:00 UTC",
+      recFoot:
+        "Semua 7 tema studio, 10 LUT, Reel parallax 2.5D, catat stok, invoice QRIS/WA, dan hitung cuan tetap jalan unlimited offline.",
       journeyEyebrow: "Alur Nyata Aplikasi",
-      journeyTitle: "5 aplikasi diringkas jadi 1 alur cepat",
+      journeyTitlePrefix: "5 aplikasi diringkas jadi",
+      journeyTitleAccent: "satu alur cepat.",
       journeySub:
-        "Layar asli dari SnapSL. Dari foto produk sampai hitung untung bersih — tanpa spreadsheet, tanpa login.",
+        "Pilih langkah mana saja untuk melihat layar asli aplikasi — dari foto produk sampai hitung cuan bersih.",
       step1Title: "Foto & Auto-Tag",
       step1Desc:
         "Cutout di HP + AI bantu isi judul, tag, caption, harga, hingga rekomendasikan tema studio.",
@@ -161,16 +196,17 @@ const SITE_COPY = {
       step5Desc:
         "Untung bersih nyata setelah modal & ongkir, total unit terjual, grafik cuan, dan riwayat flip terbaru.",
       whyEyebrow: "Privasi & Performa",
-      whyTitle: "Cepat, privat, dan sepenuhnya milikmu",
-      bento1Title: "Terenkripsi di HP kamu",
+      whyTitlePrefix: "Cepat, privat, dan",
+      whyTitleAccent: "sepenuhnya milikmu.",
+      bento1Title: "Terenkripsi lokal, bisa dihapus kapan saja",
       bento1Desc:
-        "Stok, cuan, info rekening, dan QRIS terenkripsi lokal (SQLCipher + Keystore/Keychain). Tanpa akun, plus tombol Hapus Semua Data dalam 1 ketukan.",
-      bento2Title: "EXIF dihapus, nol penyimpanan",
+        "Stok, cuan, info rekening, dan QRIS terenkripsi di HP kamu (SQLCipher + Keystore/Keychain). Tanpa akun, plus tombol Hapus Semua Data dalam 1 ketukan.",
+      bento2Title: "EXIF dihapus, nol simpan di server",
       bento2Desc:
         "Lokasi GPS dan metadata kamera dihapus di HP sebelum AI berjalan. Proxy kami memakai rute Zero-Data-Retention dan menyimpan foto 0 detik.",
-      bento3Title: "Dibuat untuk HP sehari-hari",
+      bento3Title: "Tanpa iklan, tanpa tracker, Light & Dark",
       bento3Desc:
-        "Berjalan lancar di Android & iOS harian dalam mode Light atau Dark. Kelola stok dan catat penjualan kapan saja meski tanpa sinyal.",
+        "Berjalan lancar offline di Android & iOS harian dalam mode Light atau Dark — nol SDK iklan, nol IDFA/AAID, dan nol tracker di situs ini.",
       footerTrackers: "0 tracker di situs ini",
       footerPrivacy: "Kebijakan Privasi",
     },
@@ -295,21 +331,14 @@ const SITE_COPY = {
   },
 };
 
+const ASSET_VER = "20261215-4";
+
 const STUDIO_LOOKS = {
   editorial: {
-    emoji: "👜",
-    badge: "NEW IN",
-    handle: "@atelier.solo",
-    depthWord: "ARCHIVE",
-    product: "Structured Leather Tote",
-    price: "Rp 420k",
-    lutChip: "Auto Studio",
-    widget: "HANDPICKED · SINGLE PIECE · CLEAN DROP",
     en: {
       title: "Editorial",
       tag: "Alabaster · Serif Depth",
       desc: "Warm alabaster cyclorama with window-blind shadow caustics, Instrument Serif behind-subject typography, hairline inset frame, and crisp studio polish.",
-      metaTag: "Full-Grain · Mint Cond",
       lut: "Auto Studio · Crisp Tone",
       beat: "Minimal House · Clean Orbit",
     },
@@ -317,25 +346,15 @@ const STUDIO_LOOKS = {
       title: "Editorial",
       tag: "Alabaster · Serif Depth",
       desc: "Latar alabaster hangat dengan bayangan tirai, tipografi Instrument Serif di belakang produk, bingkai tipis, dan tone studio bersih.",
-      metaTag: "Kulit Asli · Kondisi Mulus",
       lut: "Auto Studio · Tone Bersih",
       beat: "Minimal House · Clean Orbit",
     },
   },
   streetDrop: {
-    emoji: "👟",
-    badge: "READY STOCK",
-    handle: "@kicks.vault",
-    depthWord: "DROP 09",
-    product: "90s Runner Deadstock",
-    price: "Rp 680k",
-    lutChip: "Street High-Contrast",
-    widget: "|||| || ||| |||| · CODE-128 · SIZE 42",
     en: {
       title: "Street Drop",
       tag: "Obsidian · Mint Rim Light",
       desc: "Obsidian concrete spotlight with halftone matrix, condensed Anton behind-subject headlines, neon-mint rim light, floor reflection, and Code-128 barcode tag.",
-      metaTag: "US 9 / 42 · OG Box",
       lut: "Street Contrast · +Rim Light",
       beat: "Street Phonk · Snap Drop",
     },
@@ -343,25 +362,15 @@ const STUDIO_LOOKS = {
       title: "Street Drop",
       tag: "Obsidian · Mint Rim Light",
       desc: "Lampu sorot beton gelap dengan matriks halftone, huruf Anton di belakang produk, rim light mint, pantulan lantai, dan tag barcode Code-128.",
-      metaTag: "Size 42 · Box Lengkap",
       lut: "Street Contrast · +Rim Light",
       beat: "Street Phonk · Snap Drop",
     },
   },
   y2kChrome: {
-    emoji: "🧥",
-    badge: "READY STOCK",
-    handle: "@yourshop",
-    depthWord: "Y2K DROP",
-    product: "Vintage Detroit Jacket",
-    price: "Rp 340k",
-    lutChip: "Velvia Pop",
-    widget: "★ NEW DROP · READY TO SHIP · DM TO CLAIM ★",
     en: {
       title: "Y2K Chrome",
       tag: "Iridescent Grid · Starburst",
       desc: "Liquid-chrome mesh, perspective grid, bold Syne behind-subject type, starburst price seal, and a repeating marquee ticker built for thrift & streetwear drops.",
-      metaTag: "Size L · 9/10 Vintage",
       lut: "Velvia Pop · +Grain",
       beat: "Y2K Hyper · Whip-Zoom",
     },
@@ -369,25 +378,15 @@ const STUDIO_LOOKS = {
       title: "Y2K Chrome",
       tag: "Grid Iridescent · Starburst",
       desc: "Mesh liquid-chrome, grid perspektif, tipografi Syne di belakang produk, segel harga starburst, dan marquee berjalan yang pas buat drop thrift & streetwear.",
-      metaTag: "Size L · Vintage 9/10",
       lut: "Velvia Pop · +Grain",
       beat: "Y2K Hyper · Whip-Zoom",
     },
   },
   film35mm: {
-    emoji: "📷",
-    badge: "01A · FILM",
-    handle: "@analog.corner",
-    depthWord: "35MM",
-    product: "Beaded Y2K Phone Charm",
-    price: "Rp 45k",
-    lutChip: "Disposable Flash",
-    widget: "26 '12 15   01A · ISO 400 · FLASH ON",
     en: {
       title: "35mm Film",
       tag: "Sprocket Rails · Halation",
       desc: "Darkroom backdrop, 35mm sprocket rails, orange Kodak-style timestamp & 01A frame counter, Disposable Flash LUT, film grain, and warm analog light leak.",
-      metaTag: "Handmade · Daily Stock",
       lut: "Disposable Flash · +Halation",
       beat: "Lo-Fi Velvet · Light-Leak",
     },
@@ -395,25 +394,15 @@ const STUDIO_LOOKS = {
       title: "35mm Film",
       tag: "Sprocket · Halation Hangat",
       desc: "Latar ruang gelap, bingkai rol film 35mm, cap tanggal oranye & nomor frame 01A, LUT Disposable Flash, grain organik, dan light leak hangat.",
-      metaTag: "Buatan Tangan · Ready",
       lut: "Disposable Flash · +Halation",
       beat: "Lo-Fi Velvet · Light-Leak",
     },
   },
   softLuxury: {
-    emoji: "🍵",
-    badge: "OPEN PO",
-    handle: "@matcha.house",
-    depthWord: "MATCHA",
-    product: "Iced Matcha Cream Latte",
-    price: "Rp 38k",
-    lutChip: "Portra 400",
-    widget: "FRESH BREW TODAY · GLASS BOTTLE 250ML",
     en: {
       title: "Soft Luxury",
       tag: "Travertine · Botanical Shadow",
       desc: "Sunlit travertine glow with soft botanical shadows, Instrument Serif italic display, arch photo window, frosted glass price pill, and Portra 400 warmth.",
-      metaTag: "250ml · Ceremonial",
       lut: "Portra 400 · Warm Glow",
       beat: "Lo-Fi Velvet · Luxury Slow-Mo",
     },
@@ -421,25 +410,15 @@ const STUDIO_LOOKS = {
       title: "Soft Luxury",
       tag: "Travertine · Bayangan Daun",
       desc: "Cahaya travertine hangat dengan bayangan daun lembut, serif miring Instrument Serif, bingkai lengkung, pil harga kaca buram, dan warna Portra 400.",
-      metaTag: "250ml · Fresh Brew",
       lut: "Portra 400 · Hangat",
       beat: "Lo-Fi Velvet · Luxury Slow-Mo",
     },
   },
   cyberBrutal: {
-    emoji: "🎧",
-    badge: "FLASH DROP",
-    handle: "@synth.archive",
-    depthWord: "BRUTAL",
-    product: "Retro Wired Headphones",
-    price: "Rp 275k",
-    lutChip: "Velvia Pop",
-    widget: "RECEIPT #042 // ITEM: 01 // STATUS: READY",
     en: {
       title: "Cyber Brutal",
       tag: "Swiss Grid · Thermal Receipt",
       desc: "Swiss neo-brutalist grid with hard-shadow offset blocks, Syne + JetBrains Mono thermal receipt spec block, and punchy high-saturation color.",
-      metaTag: "Tested · Crisp Audio",
       lut: "Velvia Pop · High Contrast",
       beat: "Y2K Hyper · Glitch RGB",
     },
@@ -447,25 +426,15 @@ const STUDIO_LOOKS = {
       title: "Cyber Brutal",
       tag: "Grid Swiss · Struk Thermal",
       desc: "Grid neo-brutalist Swiss dengan blok bayangan tegas, blok spesifikasi ala struk thermal Syne + JetBrains Mono, dan warna kontras tinggi.",
-      metaTag: "Teruji · Suara Jernih",
       lut: "Velvia Pop · Kontras Tinggi",
       beat: "Y2K Hyper · Glitch RGB",
     },
   },
   packshot: {
-    emoji: "🧴",
-    badge: "READY",
-    handle: "@daily.goods",
-    depthWord: "STUDIO",
-    product: "Minimalist Ceramic Diffuser",
-    price: "Rp 165k",
-    lutChip: "Clean Daylight",
-    widget: "CLEAN CATALOG · GROUNDED PLINTH · 1:1 / 9:16",
     en: {
       title: "Packshot",
       tag: "Studio Sweep · Plinth",
       desc: "Clean cyclorama studio sweep, subtle pedestal plinth, dual grounding shadows + floor reflection, and ultra-clean typography for marketplace catalogs.",
-      metaTag: "120ml · Box Included",
       lut: "Clean Daylight · True Color",
       beat: "Minimal House · Clean Orbit",
     },
@@ -473,18 +442,76 @@ const STUDIO_LOOKS = {
       title: "Packshot",
       tag: "Studio Sweep · Plinth",
       desc: "Latar cyclorama studio bersih, alas pedestal rapi, bayangan ganda + pantulan lantai, dan tipografi minimalis siap masuk katalog marketplace.",
-      metaTag: "120ml · Box Lengkap",
       lut: "Clean Daylight · Warna Asli",
       beat: "Minimal House · Clean Orbit",
     },
   },
 };
 
+const JOURNEY_STEPS = [
+  {
+    src: `/assets/screens/01-snap.png?v=${ASSET_VER}`,
+    en: {
+      alt: "SnapSL Snap and Auto-Tag screen",
+      caption: "01 / SNAP & AUTO-TAG — ON-DEVICE CUTOUT",
+    },
+    id: {
+      alt: "Layar Foto & Auto-Tag SnapSL",
+      caption: "01 / FOTO & AUTO-TAG — CUTOUT DI HP",
+    },
+  },
+  {
+    src: `/assets/screens/02-studio.png?v=${ASSET_VER}`,
+    en: {
+      alt: "SnapSL Pro Ad Studio screen",
+      caption: "02 / PRO AD STUDIO — 7 LOOKS, 10 LUTS & REELS",
+    },
+    id: {
+      alt: "Layar Pro Ad Studio SnapSL",
+      caption: "02 / PRO AD STUDIO — 7 TEMA, 10 LUT & REELS",
+    },
+  },
+  {
+    src: `/assets/screens/03-stock.png?v=${ASSET_VER}`,
+    en: {
+      alt: "SnapSL My Stock screen",
+      caption: "03 / MY STOCK — MULTI-QTY, SEARCH & 14D NUDGES",
+    },
+    id: {
+      alt: "Layar Stok Saya SnapSL",
+      caption: "03 / STOK SAYA — MULTI-STOK & PENGINGAT 14 HARI",
+    },
+  },
+  {
+    src: `/assets/screens/04-quicksale.png?v=${ASSET_VER}`,
+    en: {
+      alt: "SnapSL Quick Sale screen",
+      caption: "04 / QUICK SALE — QRIS & READY WHATSAPP INVOICE",
+    },
+    id: {
+      alt: "Layar Catat Terjual SnapSL",
+      caption: "04 / CATAT TERJUAL — QRIS & INVOICE WHATSAPP",
+    },
+  },
+  {
+    src: `/assets/screens/05-profit.png?v=${ASSET_VER}`,
+    en: {
+      alt: "SnapSL My Profit screen",
+      caption: "05 / MY PROFIT — REAL NET PROFIT & SPARKLINE",
+    },
+    id: {
+      alt: "Layar Cuan Saya SnapSL",
+      caption: "05 / CUAN SAYA — UNTUNG BERSIH & GRAFIK",
+    },
+  },
+];
+
 (function initSite() {
   const page = document.body.getAttribute("data-page") || "home";
   const pageCopy = SITE_COPY[page] || SITE_COPY.home;
   let currentLang = "en";
   let currentLook = "y2kChrome";
+  let currentStep = 0;
 
   function applyTheme(theme) {
     if (theme === "light") {
@@ -502,28 +529,22 @@ const STUDIO_LOOKS = {
   }
 
   function renderStudioLook(lookKey) {
-    const card = document.getElementById("studioCard");
     const spec = STUDIO_LOOKS[lookKey];
-    if (!card || !spec) return;
-
+    if (!spec) return;
     currentLook = lookKey;
     const copy = spec[currentLang] || spec.en;
-    card.setAttribute("data-look", lookKey);
+
+    const imgEl = document.getElementById("studioPreviewImg");
+    if (imgEl) {
+      imgEl.src = `/assets/looks/${lookKey}.png?v=${ASSET_VER}`;
+      imgEl.alt = `SnapSL Pro Ad Studio ${copy.title} theme export`;
+    }
 
     const setText = (id, value) => {
       const el = document.getElementById(id);
       if (el) el.textContent = value;
     };
 
-    setText("studioBadge", spec.badge);
-    setText("studioHandle", spec.handle);
-    setText("studioDepthWord", spec.depthWord);
-    setText("studioEmoji", spec.emoji);
-    setText("studioProduct", spec.product);
-    setText("studioMetaTag", copy.metaTag);
-    setText("studioPrice", spec.price);
-    setText("studioCardLut", spec.lutChip);
-    setText("studioWidget", spec.widget);
     setText("studioLookTitle", copy.title);
     setText("studioLookBadge", copy.tag);
     setText("studioLookDesc", copy.desc);
@@ -532,6 +553,29 @@ const STUDIO_LOOKS = {
 
     document.querySelectorAll("[data-look-btn]").forEach((btn) => {
       btn.classList.toggle("active", btn.getAttribute("data-look-btn") === lookKey);
+    });
+  }
+
+  function renderJourneyStep(index) {
+    const step = JOURNEY_STEPS[index];
+    if (!step) return;
+    currentStep = index;
+    const copy = step[currentLang] || step.en;
+
+    const imgEl = document.getElementById("storyboardImg");
+    if (imgEl) {
+      imgEl.src = step.src;
+      imgEl.alt = copy.alt;
+    }
+
+    const capEl = document.getElementById("storyboardCaption");
+    if (capEl) capEl.textContent = copy.caption;
+
+    document.querySelectorAll("[data-step-btn]").forEach((btn) => {
+      btn.classList.toggle(
+        "active",
+        Number(btn.getAttribute("data-step-btn")) === index
+      );
     });
   }
 
@@ -547,6 +591,7 @@ const STUDIO_LOOKS = {
       btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
     });
     renderStudioLook(currentLook);
+    renderJourneyStep(currentStep);
   }
 
   let savedTheme = null;
@@ -584,6 +629,12 @@ const STUDIO_LOOKS = {
   document.querySelectorAll("[data-look-btn]").forEach((btn) => {
     btn.addEventListener("click", () => {
       renderStudioLook(btn.getAttribute("data-look-btn"));
+    });
+  });
+
+  document.querySelectorAll("[data-step-btn]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      renderJourneyStep(Number(btn.getAttribute("data-step-btn")));
     });
   });
 

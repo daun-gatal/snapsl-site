@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
   <title>SnapSL — Shoot Raw. Drop Like a Brand.</title>
-  <meta name="description" content="SnapSL is the offline-first solo reseller studio: on-device cutout, 7 Pro Ad themes, 10 film LUTs, beat-synced Reels, Product-Lock AI, multi-stock tracking, QRIS & WhatsApp invoices, and real net profit." />
+  <meta name="description" content="Offline-first pocket studio for solo resellers, thrift flippers, and home-kitchen sellers: on-device cutout, 7 Pro Ad themes, 10 film LUTs, beat-synced Reels, Product-Lock AI, multi-stock, QRIS & WhatsApp invoices, and real net profit." />
   <meta property="og:title" content="SnapSL — Shoot Raw. Drop Like a Brand." />
   <meta property="og:description" content="Turn raw product photos into pro IG Story, TikTok Reels, or WhatsApp drops. 7 offline studio looks, Product-Lock AI, multi-stock & QRIS/WA invoices, zero watermark, no login." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://snapsl.dglabs-ai.dev/" />
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=20261215-2" />
+  <link rel="stylesheet" href="/styles.css?v=20261215-4" />
 </head>
 <body data-page="home">
-  <header class="nav">
-    <div class="container nav-inner">
+  <header class="nav-wrap">
+    <div class="nav-bar">
       <a class="brand" href="/">
         <img src="/assets/app-icon.png" alt="SnapSL icon" />
         <span>SnapSL</span>
@@ -38,47 +38,96 @@
   </header>
 
   <main>
+    <!-- Asymmetric Split Hero -->
     <section class="hero">
-      <div class="container">
-        <div class="pill-badge" data-i18n="heroBadge">No Login · Zero Watermark · Offline-First</div>
-        <h1>
-          <span data-i18n="heroTitlePrefix">Shoot raw.</span><br />
-          <span class="accent" data-i18n="heroTitleAccent">Drop like a brand.</span>
-        </h1>
-        <p class="lead" data-i18n="heroLead">
-          On-device cutout, 7 pro ad looks, beat-synced Reels, multi-stock tracking, QRIS &amp; WhatsApp invoices, and real net profit — built for solo resellers, thrift flippers, and home-kitchen sellers.
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#studio" data-i18n="ctaStudio">Explore Pro Ad Studio ↓</a>
-          <a class="btn btn-secondary" href="#journey" data-i18n="ctaJourney">See the 5-Step Loop</a>
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">NO LOGIN · ZERO WATERMARK · OFFLINE-FIRST</span>
+          </div>
+          <h1>
+            <span data-i18n="heroTitleLine1">Shoot raw.</span><br />
+            <span data-i18n="heroTitleLine2">Drop like</span>
+            <span class="serif-accent" data-i18n="heroTitleAccent">a brand.</span>
+          </h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            On-device cutout, 7 pro ad looks, beat-synced Reels, multi-stock tracking, QRIS &amp; WhatsApp invoices, and real net profit — built for solo resellers, thrift flippers, and home-kitchen sellers.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#studio" data-i18n="ctaStudio">Explore Pro Ad Studio ↓</a>
+            <a class="btn btn-secondary" href="#journey" data-i18n="ctaJourney">Walk the 5-Step Loop</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">7</div>
+              <div class="metric-lbl" data-i18n="metric1Lbl">Pro Ad Looks</div>
+            </div>
+            <div>
+              <div class="metric-val">10</div>
+              <div class="metric-lbl" data-i18n="metric2Lbl">Film LUTs</div>
+            </div>
+            <div>
+              <div class="metric-val">0</div>
+              <div class="metric-lbl" data-i18n="metric3Lbl">Watermarks</div>
+            </div>
+          </div>
         </div>
 
-        <div class="proof-strip">
-          <span class="proof-pill" data-i18n="proof1">7 Pro Ad Themes</span>
-          <span class="proof-pill" data-i18n="proof2">10 Built-in Film LUTs</span>
-          <span class="proof-pill" data-i18n="proof3">0 Watermarks · 0 Trackers</span>
-        </div>
-
-        <div class="hero-stage" aria-label="SnapSL real app screenshots">
-          <div class="phone-frame">
-            <img src="/assets/screens/03-stock.png" alt="SnapSL My Stock screen showing multi-stock badges and category filters" loading="eager" />
+        <div class="hero-stage" aria-label="SnapSL real app showcase">
+          <div class="hero-glow-orb" aria-hidden="true"></div>
+          <div class="float-chip float-chip-top" data-i18n="chipTop">PRODUCT LOCK · 0% AI SLOP</div>
+          <div class="phone-mock phone-side phone-left">
+            <img src="/assets/screens/03-stock.png?v=20261215-4" alt="SnapSL My Stock screen with multi-stock badges and search" loading="eager" />
           </div>
-          <div class="phone-frame featured">
-            <img src="/assets/screens/02-studio.png" alt="SnapSL Share Studio screen with social ad template and zero watermark" loading="eager" />
+          <div class="phone-mock phone-main">
+            <img src="/assets/screens/02-studio.png?v=20261215-4" alt="SnapSL Share Studio screen with Y2K Chrome look and zero watermark" loading="eager" />
           </div>
-          <div class="phone-frame">
-            <img src="/assets/screens/05-profit.png" alt="SnapSL My Profit screen with net profit sparkline and recent flips" loading="eager" />
+          <div class="phone-mock phone-side phone-right">
+            <img src="/assets/screens/05-profit.png?v=20261215-4" alt="SnapSL My Profit screen with net profit sparkline" loading="eager" />
           </div>
+          <div class="float-chip float-chip-bottom" data-i18n="chipBottom">OFFLINE SQLCIPHER · YOUR @HANDLE</div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="studio">
+    <!-- Pure CSS Kinetic Marquee -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>ON-DEVICE CUTOUT</span><span class="marquee-dot">✦</span>
+          <span>7 PRO AD LOOKS</span><span class="marquee-dot">✦</span>
+          <span>10 BUILT-IN FILM LUTS</span><span class="marquee-dot">✦</span>
+          <span>2.5D PARALLAX REELS</span><span class="marquee-dot">✦</span>
+          <span>PRODUCT-LOCK AI</span><span class="marquee-dot">✦</span>
+          <span>QRIS &amp; WHATSAPP INVOICE</span><span class="marquee-dot">✦</span>
+          <span>ZERO WATERMARK</span><span class="marquee-dot">✦</span>
+          <span>NO ACCOUNT NEEDED</span><span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span>ON-DEVICE CUTOUT</span><span class="marquee-dot">✦</span>
+          <span>7 PRO AD LOOKS</span><span class="marquee-dot">✦</span>
+          <span>10 BUILT-IN FILM LUTS</span><span class="marquee-dot">✦</span>
+          <span>2.5D PARALLAX REELS</span><span class="marquee-dot">✦</span>
+          <span>PRODUCT-LOCK AI</span><span class="marquee-dot">✦</span>
+          <span>QRIS &amp; WHATSAPP INVOICE</span><span class="marquee-dot">✦</span>
+          <span>ZERO WATERMARK</span><span class="marquee-dot">✦</span>
+          <span>NO ACCOUNT NEEDED</span><span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- High-Contrast Darkroom Pro Ad Studio -->
+    <section class="section studio-band" id="studio">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head centered">
           <div class="section-eyebrow" data-i18n="studioEyebrow">Pro Ad Studio · Runs 100% Offline</div>
-          <h2 data-i18n="studioTitle">7 studio looks. 10 film LUTs. Beat-synced Reels.</h2>
-          <p data-i18n="studioSub">Tap a look to preview the vibe. Every theme exports crisp 9:16 / 1:1 cards or 2.5D parallax Reels with your own @handle — zero SnapSL watermark.</p>
+          <h2>
+            <span data-i18n="studioTitlePrefix">7 studio looks.</span>
+            <span class="serif-accent" data-i18n="studioTitleAccent">10 film LUTs.</span>
+            <span data-i18n="studioTitleSuffix">Beat-synced Reels.</span>
+          </h2>
+          <p data-i18n="studioSub">Real 9:16 renders straight out of SnapSL's canvas engine. Tap any look to inspect the backdrop, LUT, and matched beat — exported with your own @handle and zero watermark.</p>
         </div>
 
         <div class="look-pills" role="tablist" aria-label="Pro Ad Studio Themes">
@@ -91,31 +140,11 @@
           <button class="look-pill" type="button" data-look-btn="packshot" data-i18n="lookPackshot">Packshot</button>
         </div>
 
-        <div class="studio-showcase">
+        <div class="studio-grid">
           <div class="studio-preview-col">
-            <span class="studio-preview-tag" data-i18n="studioPreviewLabel">Interactive Style Preview</span>
-            <div class="studio-card" id="studioCard" data-look="y2kChrome">
-              <div class="studio-card-top">
-                <span class="studio-status-pill" id="studioBadge">READY STOCK</span>
-                <span class="studio-handle" id="studioHandle">@yourshop</span>
-              </div>
-
-              <div class="studio-card-stage">
-                <div class="studio-depth-word" id="studioDepthWord">Y2K DROP</div>
-                <div class="studio-subject-card">
-                  <div class="studio-subject-emoji" id="studioEmoji">🧥</div>
-                  <div class="studio-subject-title" id="studioProduct">Vintage Detroit Jacket</div>
-                  <div class="studio-subject-meta" id="studioMetaTag">Size L · 9/10 Vintage</div>
-                </div>
-              </div>
-
-              <div class="studio-card-bottom">
-                <div class="studio-price-row">
-                  <span class="studio-price-pill" id="studioPrice">Rp 340k</span>
-                  <span class="studio-lut-chip" id="studioCardLut">Velvia Pop</span>
-                </div>
-                <div class="studio-widget-bar" id="studioWidget">★ NEW DROP · READY TO SHIP · DM TO CLAIM ★</div>
-              </div>
+            <span class="studio-preview-tag" data-i18n="studioPreviewLabel">Actual App Canvas Export</span>
+            <div class="studio-frame">
+              <img id="studioPreviewImg" src="/assets/looks/y2kChrome.png?v=20261215-4" alt="SnapSL Pro Ad Studio Y2K Chrome theme export" loading="lazy" />
             </div>
           </div>
 
@@ -125,7 +154,7 @@
               <span class="studio-badge-inline" id="studioLookBadge">Iridescent Grid · Starburst</span>
             </div>
             <p class="studio-look-desc" id="studioLookDesc">
-              Liquid-chrome mesh, perspective grid, bold behind-subject type, starburst price seal, and a repeating marquee ticker built for thrift &amp; streetwear drops.
+              Liquid-chrome mesh, perspective grid, bold Syne behind-subject type, starburst price seal, and a repeating marquee ticker built for thrift &amp; streetwear drops.
             </p>
 
             <div class="studio-specs">
@@ -150,124 +179,173 @@
       </div>
     </section>
 
+    <!-- Vision-Directed AI + Thermal Receipt Quota -->
     <section class="section" id="ai">
       <div class="container">
         <div class="section-head">
           <div class="section-eyebrow" data-i18n="aiEyebrow">Optional Vision-Directed AI</div>
-          <h2 data-i18n="aiTitle">AI sets the studio. Your real product stays untouched.</h2>
-          <p data-i18n="aiSub">Pick a seller goal — no prompt boxes. Compare Original vs. up to 3 AI takes in one strip before you export.</p>
+          <h2>
+            <span data-i18n="aiTitlePrefix">AI sets the studio.</span>
+            <span class="serif-accent" data-i18n="aiTitleAccent">Your real product stays untouched.</span>
+          </h2>
+          <p data-i18n="aiSub">Pick a seller goal instead of typing prompts. Compare Original vs. up to 3 AI takes in one strip before you export.</p>
         </div>
 
-        <div class="goal-pills" aria-label="AI Campaign Goals">
-          <span class="goal-pill" data-i18n="goal1">New Drop</span>
-          <span class="goal-pill" data-i18n="goal2">Flash Sale</span>
-          <span class="goal-pill" data-i18n="goal3">Clean Catalog</span>
-          <span class="goal-pill" data-i18n="goal4">Lifestyle Story</span>
-          <span class="goal-pill" data-i18n="goal5">Luxury Hero</span>
-        </div>
+        <div class="ai-split">
+          <div>
+            <div class="goal-pills" aria-label="AI Campaign Goals">
+              <span class="goal-pill" data-i18n="goal1">New Drop</span>
+              <span class="goal-pill" data-i18n="goal2">Flash Sale</span>
+              <span class="goal-pill" data-i18n="goal3">Clean Catalog</span>
+              <span class="goal-pill" data-i18n="goal4">Lifestyle Story</span>
+              <span class="goal-pill" data-i18n="goal5">Luxury Hero</span>
+            </div>
 
-        <div class="ai-grid">
-          <article class="ai-card">
-            <span class="ai-tag" data-i18n="aiCard1Tag">Product Lock · Default</span>
-            <h3 data-i18n="aiCard1Title">Zero warped logos or fake textures</h3>
-            <p data-i18n="aiCard1Desc">AI reads your product's lighting and palette, builds an empty studio set, and matches rim light + film LUT while keeping your real cutout 100% untouched. Optional AI Re-Shoot is there for food or flat-lays.</p>
-          </article>
+            <div class="ai-points">
+              <article class="ai-point">
+                <span class="ai-point-tag" data-i18n="aiCard1Tag">Product Lock · Default</span>
+                <h3 data-i18n="aiCard1Title">Zero warped logos or fake textures</h3>
+                <p data-i18n="aiCard1Desc">AI reads your product's lighting and palette, generates an empty studio set, and matches rim light + film LUT while keeping your real cutout 100% untouched. Optional AI Re-Shoot is there for food or flat-lays.</p>
+              </article>
 
-          <article class="ai-card">
-            <span class="ai-tag" data-i18n="aiCard2Tag">Cinema Motion &amp; Director Cut</span>
-            <h3 data-i18n="aiCard2Title">5 camera presets or beat-synced raw cuts</h3>
-            <p data-i18n="aiCard2Desc">Turn a clean studio frame into motion with Studio Orbit, Macro Dolly, Hero Reveal, Tabletop Glide, or Dramatic Sweep — or let AI Director Cut pick the sharpest hero moment from a raw clip.</p>
-          </article>
+              <article class="ai-point">
+                <span class="ai-point-tag" data-i18n="aiCard2Tag">Cinema Motion &amp; Director Cut</span>
+                <h3 data-i18n="aiCard2Title">5 camera presets or beat-synced raw cuts</h3>
+                <p data-i18n="aiCard2Desc">Animate a clean studio frame with Studio Orbit, Macro Dolly, Hero Reveal, Tabletop Glide, or Dramatic Sweep — or let AI Director Cut pick the sharpest hero moment from a raw clip.</p>
+              </article>
+            </div>
+          </div>
 
-          <article class="ai-card">
-            <span class="ai-tag" data-i18n="aiCard3Tag">Transparent Weekly Budget</span>
-            <h3 data-i18n="aiCard3Title">Free weekly AI, unlimited offline studio</h3>
-            <p data-i18n="aiCard3Desc">Every seller gets a free weekly AI budget (7 AI photos, 3 AI videos, 50 vision tags — resets Monday UTC). All 7 offline themes, LUTs, 2.5D parallax Reels, stock &amp; profit tools stay unlimited.</p>
-          </article>
+          <aside class="receipt-card" aria-label="Free weekly AI quota receipt">
+            <div class="receipt-head">
+              <div class="receipt-brand">SNAPSL // WEEKLY BUDGET</div>
+              <div class="receipt-sub" data-i18n="receiptSub">FREE TIER · NO CREDIT CARD · NO LOGIN</div>
+            </div>
+            <div class="receipt-rows">
+              <div class="receipt-row">
+                <span data-i18n="recRow1Lbl">AI STUDIO PHOTOS</span>
+                <strong data-i18n="recRow1Val">07 / WK</strong>
+              </div>
+              <div class="receipt-row">
+                <span data-i18n="recRow2Lbl">AI CINEMA VIDEOS</span>
+                <strong data-i18n="recRow2Val">03 / WK</strong>
+              </div>
+              <div class="receipt-row">
+                <span data-i18n="recRow3Lbl">AI VISION TAGS</span>
+                <strong data-i18n="recRow3Val">50 / WK</strong>
+              </div>
+              <div class="receipt-row highlight">
+                <span data-i18n="recRow4Lbl">OFFLINE PRO STUDIO</span>
+                <strong data-i18n="recRow4Val">UNLIMITED</strong>
+              </div>
+              <div class="receipt-row highlight">
+                <span data-i18n="recRow5Lbl">WATERMARK FEE</span>
+                <strong data-i18n="recRow5Val">NONE (0%)</strong>
+              </div>
+            </div>
+            <div class="receipt-foot">
+              <div class="receipt-reset" data-i18n="recReset">RESETS EVERY MONDAY 00:00 UTC</div>
+              <p data-i18n="recFoot">All 7 studio looks, 10 LUTs, 2.5D parallax Reels, stock tracking, QRIS/WA invoices, and profit math work unlimited offline.</p>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
+    <!-- Spacious 5-Step App Storyboard -->
     <section class="section" id="journey">
       <div class="container">
         <div class="section-head">
           <div class="section-eyebrow" data-i18n="journeyEyebrow">Real App Journey</div>
-          <h2 data-i18n="journeyTitle">5 apps replaced by 1 fast loop</h2>
-          <p data-i18n="journeySub">Actual screens from SnapSL. From snapping your drop to counting net profit — zero spreadsheets, zero login.</p>
+          <h2>
+            <span data-i18n="journeyTitlePrefix">5 apps replaced by</span>
+            <span class="serif-accent" data-i18n="journeyTitleAccent">one fast loop.</span>
+          </h2>
+          <p data-i18n="journeySub">Select any step to inspect the actual app screen — from snapping your drop to counting net profit.</p>
         </div>
 
-        <div class="journey-grid">
-          <article class="journey-card">
-            <span class="step-tag">01 · SNAP</span>
-            <div class="journey-shot">
-              <img src="/assets/screens/01-snap.png" alt="Snap and Auto-Tag screen with AI title, tags, and captions" loading="lazy" />
-            </div>
-            <h3 data-i18n="step1Title">Snap &amp; Auto-Tag</h3>
-            <p data-i18n="step1Desc">On-device cutout + AI fills title, tags, captions, price, and even picks a matching studio look.</p>
-          </article>
+        <div class="storyboard">
+          <div class="step-list" role="tablist" aria-label="SnapSL 5-step seller loop">
+            <button class="step-item active" type="button" data-step-btn="0">
+              <span class="step-num">01</span>
+              <span class="step-body">
+                <h3 data-i18n="step1Title">Snap &amp; Auto-Tag</h3>
+                <p data-i18n="step1Desc">On-device cutout + AI fills title, tags, captions, price, and picks a matching studio look.</p>
+              </span>
+            </button>
 
-          <article class="journey-card">
-            <span class="step-tag">02 · STUDIO</span>
-            <div class="journey-shot">
-              <img src="/assets/screens/02-studio.png" alt="Share Studio screen with 9:16 social ad card" loading="lazy" />
-            </div>
-            <h3 data-i18n="step2Title">Pro Ad Studio</h3>
-            <p data-i18n="step2Desc">7 offline looks, 10 film LUTs, beat-synced 2.5D Reels, optional Product-Lock AI, zero watermark.</p>
-          </article>
+            <button class="step-item" type="button" data-step-btn="1">
+              <span class="step-num">02</span>
+              <span class="step-body">
+                <h3 data-i18n="step2Title">Pro Ad Studio</h3>
+                <p data-i18n="step2Desc">7 offline looks, 10 film LUTs, beat-synced 2.5D Reels, optional Product-Lock AI, zero watermark.</p>
+              </span>
+            </button>
 
-          <article class="journey-card">
-            <span class="step-tag">03 · STOCK</span>
-            <div class="journey-shot">
-              <img src="/assets/screens/03-stock.png" alt="My Stock grid with multi-stock pills and aging indicator" loading="lazy" />
-            </div>
-            <h3 data-i18n="step3Title">My Stock</h3>
-            <p data-i18n="step3Desc">Offline inventory with x5/x12 badges, search, Sitting 14+ Days nudges, quick edits, and 1-tap Restock.</p>
-          </article>
+            <button class="step-item" type="button" data-step-btn="2">
+              <span class="step-num">03</span>
+              <span class="step-body">
+                <h3 data-i18n="step3Title">My Stock</h3>
+                <p data-i18n="step3Desc">Offline inventory with x5/x12 badges, search, Sitting 14+ Days nudges, quick edits, and 1-tap Restock.</p>
+              </span>
+            </button>
 
-          <article class="journey-card">
-            <span class="step-tag">04 · SALE</span>
-            <div class="journey-shot">
-              <img src="/assets/screens/04-quicksale.png" alt="Quick Sale screen with quantity stepper and WhatsApp invoice" loading="lazy" />
-            </div>
-            <h3 data-i18n="step4Title">Quick Sale</h3>
-            <p data-i18n="step4Desc">Pick qty sold, attach saved Static QRIS &amp; bank details, and share a ready-made WhatsApp invoice.</p>
-          </article>
+            <button class="step-item" type="button" data-step-btn="3">
+              <span class="step-num">04</span>
+              <span class="step-body">
+                <h3 data-i18n="step4Title">Quick Sale</h3>
+                <p data-i18n="step4Desc">Pick qty sold, attach saved Static QRIS &amp; bank details, and share a ready-made WhatsApp invoice.</p>
+              </span>
+            </button>
 
-          <article class="journey-card">
-            <span class="step-tag">05 · PROFIT</span>
-            <div class="journey-shot">
-              <img src="/assets/screens/05-profit.png" alt="My Profit dashboard with sparkline and recent flips" loading="lazy" />
+            <button class="step-item" type="button" data-step-btn="4">
+              <span class="step-num">05</span>
+              <span class="step-body">
+                <h3 data-i18n="step5Title">My Profit</h3>
+                <p data-i18n="step5Desc">Real net profit after cost &amp; shipping, total units sold, live sparkline, and recent flips.</p>
+              </span>
+            </button>
+          </div>
+
+          <div class="storyboard-stage">
+            <div class="storyboard-phone">
+              <img id="storyboardImg" src="/assets/screens/01-snap.png?v=20261215-4" alt="SnapSL Snap and Auto-Tag screen" loading="lazy" />
             </div>
-            <h3 data-i18n="step5Title">My Profit</h3>
-            <p data-i18n="step5Desc">Real net profit after cost &amp; shipping, total units sold, live sparkline, and recent flips.</p>
-          </article>
+            <div class="storyboard-caption" id="storyboardCaption">01 / SNAP &amp; AUTO-TAG — ON-DEVICE CUTOUT</div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Oversized-Stat Privacy & Craft Bento -->
     <section class="section" id="why">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head centered">
           <div class="section-eyebrow" data-i18n="whyEyebrow">Privacy &amp; Craft</div>
-          <h2 data-i18n="whyTitle">Fast, private, and yours</h2>
+          <h2>
+            <span data-i18n="whyTitlePrefix">Fast, private, and</span>
+            <span class="serif-accent" data-i18n="whyTitleAccent">genuinely yours.</span>
+          </h2>
         </div>
 
-        <div class="bento-grid">
-          <div class="bento-card">
-            <div class="bento-icon" aria-hidden="true">🔒</div>
-            <h3 data-i18n="bento1Title">Encrypted on your phone</h3>
-            <p data-i18n="bento1Desc">Inventory, profit, bank info, and QRIS stay encrypted locally (SQLCipher + Keystore/Keychain). No account needed, with 1-tap Delete All My Data.</p>
-          </div>
-          <div class="bento-card">
-            <div class="bento-icon" aria-hidden="true">✨</div>
-            <h3 data-i18n="bento2Title">EXIF stripped, zero retention</h3>
-            <p data-i18n="bento2Desc">GPS and camera metadata are scrubbed on-device before any AI request. Our proxy routes with Zero-Data-Retention and stores photos for 0 seconds.</p>
-          </div>
-          <div class="bento-card">
-            <div class="bento-icon" aria-hidden="true">📱</div>
-            <h3 data-i18n="bento3Title">Built for real phones</h3>
-            <p data-i18n="bento3Desc">Runs smoothly on everyday Android &amp; iOS devices in Light or Dark mode. Manage stock and close sales even with dead signal.</p>
-          </div>
+        <div class="trust-grid">
+          <article class="trust-card">
+            <div class="trust-stat">1-Tap</div>
+            <h3 data-i18n="bento1Title">Encrypted locally, wiped anytime</h3>
+            <p data-i18n="bento1Desc">Inventory, profit, bank info, and QRIS stay encrypted on your phone (SQLCipher + Keystore/Keychain). No account needed, with 1-tap Delete All My Data.</p>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-stat">0s</div>
+            <h3 data-i18n="bento2Title">EXIF stripped, zero server storage</h3>
+            <p data-i18n="bento2Desc">GPS and camera metadata are scrubbed on-device before any AI request. Our proxy uses Zero-Data-Retention routing and stores photos for 0 seconds.</p>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-stat">0</div>
+            <h3 data-i18n="bento3Title">No ads, no trackers, Light or Dark</h3>
+            <p data-i18n="bento3Desc">Runs smoothly offline on everyday Android &amp; iOS phones in Light or Dark mode — zero ad SDKs, zero IDFA/AAID, and zero trackers on this website.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -283,6 +361,6 @@
     </div>
   </footer>
 
-  <script src="/app.js?v=20261215-2" defer></script>
+  <script src="/app.js?v=20261215-4" defer></script>
 </body>
 </html>
