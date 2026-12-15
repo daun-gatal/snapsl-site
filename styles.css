@@ -3,14 +3,6 @@
    ========================================================================== */
 
 @font-face {
-  font-family: "Syne";
-  src: url("/assets/fonts/Syne-ExtraBold.ttf") format("truetype");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: "Instrument Serif";
   src: url("/assets/fonts/InstrumentSerif-Regular.ttf") format("truetype");
   font-weight: 400;
@@ -95,10 +87,15 @@
   --studio-border: rgba(255, 255, 255, 0.12);
   --studio-text: #f5f5f3;
   --studio-muted: #9aa2ac;
+  --studio-spec-bg: rgba(255, 255, 255, 0.04);
+  --studio-pill-active-bg: #f5f5f3;
+  --studio-pill-active-fg: #090a0b;
+  --studio-accent: #2ee59d;
+  --frame-bezel: #0c0d0e;
   --nav-bg: rgba(9, 10, 11, 0.78);
   --grid-line: rgba(255, 255, 255, 0.035);
   --shadow-phone: 0 30px 70px rgba(0, 0, 0, 0.65);
-  --font-display: "Syne", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -122,14 +119,19 @@
   --chip-fg: #f5f3ee;
   --receipt-bg: #fcfbf8;
   --receipt-border: rgba(17, 19, 21, 0.2);
-  --studio-bg: #111315;
-  --studio-surface: #191c20;
-  --studio-border: rgba(255, 255, 255, 0.13);
-  --studio-text: #f5f5f3;
-  --studio-muted: #9aa2ac;
+  --studio-bg: #ece9e1;
+  --studio-surface: #ffffff;
+  --studio-border: rgba(17, 19, 21, 0.11);
+  --studio-text: #111315;
+  --studio-muted: #5c636b;
+  --studio-spec-bg: #f5f3ee;
+  --studio-pill-active-bg: #111315;
+  --studio-pill-active-fg: #f5f3ee;
+  --studio-accent: #0d9f6e;
+  --frame-bezel: #ffffff;
   --nav-bg: rgba(245, 243, 238, 0.84);
   --grid-line: rgba(17, 19, 21, 0.04);
-  --shadow-phone: 0 24px 60px rgba(17, 19, 21, 0.18);
+  --shadow-phone: 0 24px 60px rgba(17, 19, 21, 0.14);
 }
 
 *,
@@ -344,8 +346,8 @@ img {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: clamp(2.55rem, 5.4vw, 4.35rem);
-  line-height: 0.98;
-  letter-spacing: -0.04em;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
   margin-bottom: 20px;
 }
 
@@ -460,7 +462,7 @@ img {
   position: relative;
   border-radius: 30px;
   padding: 8px;
-  background: #0c0d0e;
+  background: var(--frame-bezel);
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-phone);
 }
@@ -605,7 +607,7 @@ img {
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 4vw, 2.85rem);
   font-weight: 800;
-  line-height: 1.06;
+  line-height: 1.1;
   letter-spacing: -0.03em;
 }
 
@@ -657,15 +659,15 @@ img {
 }
 
 .look-pill:hover {
-  border-color: #2ee59d;
-  color: #f5f5f3;
+  border-color: var(--studio-accent);
+  color: var(--studio-text);
   transform: translateY(-1px);
 }
 
 .look-pill.active {
-  background: #f5f5f3;
-  color: #090a0b;
-  border-color: #f5f5f3;
+  background: var(--studio-pill-active-bg);
+  color: var(--studio-pill-active-fg);
+  border-color: var(--studio-pill-active-bg);
 }
 
 .studio-grid {
@@ -700,9 +702,9 @@ img {
   max-width: 282px;
   padding: 8px;
   border-radius: 24px;
-  background: #090a0b;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  background: var(--frame-bezel);
+  border: 1px solid var(--studio-border);
+  box-shadow: var(--shadow-phone);
 }
 
 .studio-frame img {
@@ -734,9 +736,9 @@ img {
 .studio-badge-inline {
   padding: 6px 12px;
   border-radius: var(--radius-pill);
-  background: rgba(46, 229, 157, 0.14);
-  border: 1px solid rgba(46, 229, 157, 0.32);
-  color: #2ee59d;
+  background: color-mix(in srgb, var(--studio-accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--studio-accent) 32%, transparent);
+  color: var(--studio-accent);
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 700;
@@ -755,7 +757,7 @@ img {
 }
 
 .spec-box {
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--studio-spec-bg);
   border: 1px solid var(--studio-border);
   border-radius: 14px;
   padding: 14px 16px;
@@ -795,7 +797,7 @@ img {
 .studio-bullets li::before {
   content: "+";
   font-family: var(--font-mono);
-  color: #2ee59d;
+  color: var(--studio-accent);
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -1022,7 +1024,7 @@ img {
   max-width: 296px;
   padding: 9px;
   border-radius: 32px;
-  background: #0c0d0e;
+  background: var(--frame-bezel);
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-phone);
 }
