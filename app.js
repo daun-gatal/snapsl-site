@@ -4,6 +4,7 @@ const SITE_COPY = {
       navStudio: "Pro Studio",
       navAi: "AI Studio",
       navJourney: "5-Step Loop",
+      navSupport: "Support",
       navPrivacy: "Privacy",
       heroBadge: "NO LOGIN · ZERO WATERMARK · OFFLINE-FIRST",
       heroTitleLine1: "Shoot raw.",
@@ -126,6 +127,7 @@ const SITE_COPY = {
       navStudio: "Pro Studio",
       navAi: "AI Studio",
       navJourney: "Alur 5 Langkah",
+      navSupport: "Dukung",
       navPrivacy: "Privasi",
       heroBadge: "TANPA LOGIN · TANPA WATERMARK · OFFLINE-FIRST",
       heroTitleLine1: "Foto seadanya.",
@@ -249,6 +251,7 @@ const SITE_COPY = {
   privacy: {
     en: {
       navHome: "Home",
+      navSupport: "Support",
       navPrivacy: "Privacy",
       badge: "🔒 Privacy by Design · Zero Server Retention",
       title: "SnapSL Privacy Policy",
@@ -307,6 +310,7 @@ const SITE_COPY = {
     },
     id: {
       navHome: "Beranda",
+      navSupport: "Dukung",
       navPrivacy: "Privasi",
       badge: "🔒 Privasi Utama · Nol Penyimpanan Server",
       title: "Kebijakan Privasi SnapSL",
