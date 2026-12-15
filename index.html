@@ -349,12 +349,73 @@
         </div>
       </div>
     </section>
+
+    <!-- Voluntary Indie Support Section -->
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support-card">
+          <div class="support-copy">
+            <div class="section-eyebrow" data-i18n="supportEyebrow">Indie-Built · Free Tier</div>
+            <h2>
+              <span data-i18n="supportTitlePrefix">Keep SnapSL AI</span>
+              <span class="serif-accent" data-i18n="supportTitleAccent">running free.</span>
+            </h2>
+            <p class="support-body" data-i18n="supportBody">
+              SnapSL has no ads and no paywall. AI photo &amp; video tools have ongoing usage costs, and as more sellers join we'll scale our servers too—any support helps keep the free tier alive.
+            </p>
+            <div class="support-pills">
+              <span class="support-pill" data-i18n="supportPill1">AI Auto-Tag</span>
+              <span class="support-pill" data-i18n="supportPill2">AI Photo &amp; Video</span>
+              <span class="support-pill" data-i18n="supportPill3">Server Scaling</span>
+            </div>
+            <p class="support-voluntary" data-i18n="supportFooterNote">
+              100% voluntary · All features stay free for everyone.
+            </p>
+          </div>
+
+          <div class="support-panel">
+            <div class="support-tabs" role="tablist" aria-label="Support methods">
+              <button class="support-tab active" type="button" data-support-tab="paypal" data-i18n="supportTabPaypal">
+                PayPal (Global)
+              </button>
+              <button class="support-tab" type="button" data-support-tab="bank" data-i18n="supportTabBank">
+                Indonesia Bank
+              </button>
+            </div>
+
+            <div class="support-method-box" id="supportPaypalPanel">
+              <div class="support-qr-frame">
+                <img src="/assets/paypal-qr.png?v=20261215-4" alt="PayPal QR code to support SnapSL" loading="lazy" />
+              </div>
+              <p class="support-hint" data-i18n="supportPaypalHint">
+                Scan with the PayPal app to support from anywhere
+              </p>
+            </div>
+
+            <div class="support-method-box" id="supportBankPanel" hidden>
+              <div class="support-bank-head">
+                <span class="support-bank-name">BANK JAGO SYARIAH</span>
+                <span class="support-bank-badge">BI-FAST · 542</span>
+              </div>
+              <div class="support-account-num">5057 4848 0534</div>
+              <p class="support-hint" data-i18n="supportBankHint">
+                Indonesia local transfer via BI-FAST (code 542) from any bank or e-wallet
+              </p>
+              <button class="support-copy-btn" id="supportCopyBtn" type="button" data-i18n="supportCopyBtn">
+                Copy Account Number
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
       <div>© <span id="year">2026</span> SnapSL · dglabs-ai.dev · <span data-i18n="footerTrackers">0 trackers on this site</span></div>
       <div class="footer-links">
+        <a href="#support" data-i18n="footerSupport">Support</a>
         <a href="/privacy" data-i18n="footerPrivacy">Privacy Policy</a>
         <a href="mailto:dglabsai.dev@gmail.com">dglabsai.dev@gmail.com</a>
       </div>

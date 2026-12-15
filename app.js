@@ -103,7 +103,24 @@ const SITE_COPY = {
       bento3Desc:
         "Runs smoothly offline on everyday Android & iOS phones in Light or Dark mode — zero ad SDKs, zero IDFA/AAID, and zero trackers on this website.",
       footerTrackers: "0 trackers on this site",
+      footerSupport: "Support",
       footerPrivacy: "Privacy Policy",
+      supportEyebrow: "Indie-Built · Free Tier",
+      supportTitlePrefix: "Keep SnapSL AI",
+      supportTitleAccent: "running free.",
+      supportBody:
+        "SnapSL has no ads and no paywall. AI photo & video tools have ongoing usage costs, and as more sellers join we'll scale our servers too—any support helps keep the free tier alive.",
+      supportPill1: "AI Auto-Tag",
+      supportPill2: "AI Photo & Video",
+      supportPill3: "Server Scaling",
+      supportTabPaypal: "PayPal (Global)",
+      supportTabBank: "Indonesia Bank",
+      supportPaypalHint: "Scan with the PayPal app to support from anywhere",
+      supportBankHint:
+        "Indonesia local transfer via BI-FAST (code 542) from any bank or e-wallet",
+      supportCopyBtn: "Copy Account Number",
+      supportCopied: "Copied!",
+      supportFooterNote: "100% voluntary · All features stay free for everyone.",
     },
     id: {
       navStudio: "Pro Studio",
@@ -208,7 +225,25 @@ const SITE_COPY = {
       bento3Desc:
         "Berjalan lancar offline di Android & iOS harian dalam mode Light atau Dark — nol SDK iklan, nol IDFA/AAID, dan nol tracker di situs ini.",
       footerTrackers: "0 tracker di situs ini",
+      footerSupport: "Dukung",
       footerPrivacy: "Kebijakan Privasi",
+      supportEyebrow: "Karya Indie · Gratis Tanpa Iklan",
+      supportTitlePrefix: "Bantu AI SnapSL",
+      supportTitleAccent: "tetap gratis.",
+      supportBody:
+        "SnapSL tanpa iklan & tanpa biaya langganan. Fitur AI foto & video punya biaya pemakaian rutin, dan seiring makin banyak penjual, kapasitas server juga perlu ditingkatkan—dukungan berapa pun sangat berarti.",
+      supportPill1: "AI Auto-Tag",
+      supportPill2: "AI Foto & Video",
+      supportPill3: "Skala Server",
+      supportTabPaypal: "PayPal (Global)",
+      supportTabBank: "Transfer Bank (ID)",
+      supportPaypalHint: "Scan QR ini lewat aplikasi PayPal dari mana saja",
+      supportBankHint:
+        "Transfer via BI-FAST (kode 542) dari bank atau e-wallet mana pun",
+      supportCopyBtn: "Salin Nomor Rekening",
+      supportCopied: "Tersalin!",
+      supportFooterNote:
+        "100% sukarela · Semua fitur tetap gratis untuk semua.",
     },
   },
   privacy: {
@@ -512,6 +547,23 @@ const JOURNEY_STEPS = [
   let currentLang = "en";
   let currentLook = "y2kChrome";
   let currentStep = 0;
+  let currentSupportTab = "paypal";
+  let supportTabManuallySelected = false;
+  let supportCopyTimer = null;
+
+  function renderSupportTab(tab) {
+    currentSupportTab = tab === "bank" ? "bank" : "paypal";
+    const paypalPanel = document.getElementById("supportPaypalPanel");
+    const bankPanel = document.getElementById("supportBankPanel");
+    if (paypalPanel) paypalPanel.hidden = currentSupportTab !== "paypal";
+    if (bankPanel) bankPanel.hidden = currentSupportTab !== "bank";
+    document.querySelectorAll("[data-support-tab]").forEach((btn) => {
+      btn.classList.toggle(
+        "active",
+        btn.getAttribute("data-support-tab") === currentSupportTab
+      );
+    });
+  }
 
   function applyTheme(theme) {
     if (theme === "light") {
@@ -592,6 +644,9 @@ const JOURNEY_STEPS = [
     });
     renderStudioLook(currentLook);
     renderJourneyStep(currentStep);
+    if (!supportTabManuallySelected) {
+      renderSupportTab(currentLang === "id" ? "bank" : "paypal");
+    }
   }
 
   let savedTheme = null;
@@ -637,6 +692,52 @@ const JOURNEY_STEPS = [
       renderJourneyStep(Number(btn.getAttribute("data-step-btn")));
     });
   });
+
+  document.querySelectorAll("[data-support-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      supportTabManuallySelected = true;
+      renderSupportTab(btn.getAttribute("data-support-tab"));
+    });
+  });
+
+  const supportCopyBtn = document.getElementById("supportCopyBtn");
+  if (supportCopyBtn) {
+    supportCopyBtn.addEventListener("click", async () => {
+      const account = "505748480534";
+      let copied = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(account);
+          copied = true;
+        }
+      } catch (_) {
+        copied = false;
+      }
+      if (!copied) {
+        const tmp = document.createElement("textarea");
+        tmp.value = account;
+        tmp.setAttribute("readonly", "");
+        tmp.style.position = "fixed";
+        tmp.style.opacity = "0";
+        document.body.appendChild(tmp);
+        tmp.select();
+        try {
+          document.execCommand("copy");
+        } catch (_) {
+          // Ignore clipboard errors
+        }
+        document.body.removeChild(tmp);
+      }
+      const dict = pageCopy[currentLang] || pageCopy.en;
+      supportCopyBtn.textContent = `✓ ${dict.supportCopied || "Copied!"}`;
+      if (supportCopyTimer) clearTimeout(supportCopyTimer);
+      supportCopyTimer = setTimeout(() => {
+        const activeDict = pageCopy[currentLang] || pageCopy.en;
+        supportCopyBtn.textContent =
+          activeDict.supportCopyBtn || "Copy Account Number";
+      }, 2000);
+    });
+  }
 
   if (navigator.language && navigator.language.toLowerCase().startsWith("id")) {
     applyLang("id");
