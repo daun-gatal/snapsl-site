@@ -117,6 +117,7 @@ const SITE_COPY = {
       supportTabPaypal: "PayPal (Global)",
       supportTabBank: "Indonesia Bank",
       supportPaypalHint: "Scan with the PayPal app to support from anywhere",
+      supportDownloadQr: "Download QR",
       supportBankHint:
         "Indonesia local transfer via BI-FAST (code 542) from any bank or e-wallet",
       supportCopyBtn: "Copy Account Number",
@@ -240,6 +241,7 @@ const SITE_COPY = {
       supportTabPaypal: "PayPal (Global)",
       supportTabBank: "Transfer Bank (ID)",
       supportPaypalHint: "Scan QR ini lewat aplikasi PayPal dari mana saja",
+      supportDownloadQr: "Unduh QR",
       supportBankHint:
         "Transfer via BI-FAST (kode 542) dari bank atau e-wallet mana pun",
       supportCopyBtn: "Salin Nomor Rekening",

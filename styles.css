@@ -1238,6 +1238,13 @@ img {
   background: var(--accent-pressed);
 }
 
+.support-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
 .support-voluntary {
   text-align: center;
   color: var(--text-muted);
