@@ -406,6 +406,11 @@ const SITE_COPY = {
       s3Desc:
         "Download SnapSL from Google Play and keep it installed for at least 14 consecutive days to help us qualify for public release.",
       s3Cta: "3. Download on Google Play →",
+      s3Note:
+        "When ready, Google Play shows \"SnapSL: Reseller Studio (Internal Early Access)\" with the Install button (~13 MB). Google's \"developer testing\" notice is standard for Play Store early access.",
+      s3PreviewLabel: "READY TO INSTALL ON GOOGLE PLAY",
+      s3PreviewCaption:
+        "What you'll see in Google Play once your tester invite is active.",
       tryTitle: "What to Try (Quick Checklist)",
       try1: "Snap a product photo, test the on-device cutout + touch-up brush, and run AI Auto-Tag.",
       try2: "Open Pro Ad Studio to export a 9:16 card or 3-slide carousel (and test a 4-beat Video Ad if you like).",
@@ -445,6 +450,11 @@ const SITE_COPY = {
       s3Desc:
         "Unduh SnapSL dari Google Play dan biarkan terpasang minimal 14 hari berturut-turut agar kami memenuhi syarat rilis publik.",
       s3Cta: "3. Unduh di Google Play →",
+      s3Note:
+        "Jika sudah siap, Google Play akan menampilkan \"SnapSL: Reseller Studio (Internal Early Access)\" dengan tombol Instal (~13 MB). Peringatan \"developer testing\" adalah pesan standar akses awal Google Play.",
+      s3PreviewLabel: "SIAP DIINSTAL DI GOOGLE PLAY",
+      s3PreviewCaption:
+        "Tampilan di Google Play setelah undangan tester kamu aktif.",
       tryTitle: "Yang Bisa Dicoba (Checklist Singkat)",
       try1: "Foto produk, coba cutout otomatis + kuas rapikan di HP, dan jalankan AI Auto-Tag.",
       try2: "Buka Pro Ad Studio untuk ekspor kartu 9:16 atau carousel 3 slide (coba juga Video Iklan 4-babak).",
