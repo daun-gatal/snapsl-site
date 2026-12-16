@@ -1339,6 +1339,69 @@ table.privacy-table td {
 }
 
 /* ==========================================================================
+   Closed Beta Page (/beta)
+   ========================================================================== */
+.beta-steps {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.beta-step-card {
+  margin-bottom: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.beta-step-card p {
+  margin-bottom: 0;
+}
+
+.beta-step-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+
+.beta-step-head h2 {
+  margin-bottom: 0;
+}
+
+.beta-step-num {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.beta-step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 2px;
+}
+
+.beta-step-note {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 720px) {
+  .beta-step-actions .btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 .footer {

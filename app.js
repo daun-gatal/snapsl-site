@@ -4,6 +4,7 @@ const SITE_COPY = {
       navStudio: "Pro Studio",
       navAi: "AI Studio",
       navJourney: "5-Step Loop",
+      navBeta: "Join Beta",
       navSupport: "Support",
       navPrivacy: "Privacy",
       heroBadge: "NO LOGIN · ZERO WATERMARK · OFFLINE-FIRST",
@@ -12,6 +13,7 @@ const SITE_COPY = {
       heroTitleAccent: "a brand.",
       heroLead:
         "On-device cutout & touch-up, 5 conversion ad formats, 7 studio looks, 3-slide carousels, Pro Video Ads with commercial voiceover, multi-stock, QRIS & WhatsApp invoices, and real net profit — built for solo resellers and thrift flippers.",
+      ctaBeta: "Join Android Beta →",
       ctaStudio: "Explore Pro Ad Studio ↓",
       ctaJourney: "Walk the 5-Step Loop",
       metric1Lbl: "Formats & Looks",
@@ -104,6 +106,7 @@ const SITE_COPY = {
       bento3Desc:
         "Runs smoothly offline on everyday Android & iOS phones in Light or Dark mode — zero ad SDKs, zero IDFA/AAID, and zero trackers on this website.",
       footerTrackers: "0 trackers on this site",
+      footerBeta: "Join Beta",
       footerSupport: "Support",
       footerPrivacy: "Privacy Policy",
       supportEyebrow: "Indie-Built · Free Tier",
@@ -128,6 +131,7 @@ const SITE_COPY = {
       navStudio: "Pro Studio",
       navAi: "AI Studio",
       navJourney: "Alur 5 Langkah",
+      navBeta: "Gabung Beta",
       navSupport: "Dukung",
       navPrivacy: "Privasi",
       heroBadge: "TANPA LOGIN · TANPA WATERMARK · OFFLINE-FIRST",
@@ -136,6 +140,7 @@ const SITE_COPY = {
       heroTitleAccent: "brand.",
       heroLead:
         "Cutout otomatis di HP + kuas rapikan, 5 format iklan konversi, 7 tema studio, carousel 3 slide, Video Iklan Pro dengan voiceover, multi-stok, invoice WA + QRIS, sampai cuan bersih — dibuat khusus buat solo reseller dan thrift seller.",
+      ctaBeta: "Gabung Beta Android →",
       ctaStudio: "Coba Pro Ad Studio ↓",
       ctaJourney: "Lihat Alur 5 Langkah",
       metric1Lbl: "Format & Tema",
@@ -228,6 +233,7 @@ const SITE_COPY = {
       bento3Desc:
         "Berjalan lancar offline di Android & iOS harian dalam mode Light atau Dark — nol SDK iklan, nol IDFA/AAID, dan nol tracker di situs ini.",
       footerTrackers: "0 tracker di situs ini",
+      footerBeta: "Gabung Beta",
       footerSupport: "Dukung",
       footerPrivacy: "Kebijakan Privasi",
       supportEyebrow: "Karya Indie · Gratis Tanpa Iklan",
@@ -253,6 +259,7 @@ const SITE_COPY = {
   privacy: {
     en: {
       navHome: "Home",
+      navBeta: "Join Beta",
       navSupport: "Support",
       navPrivacy: "Privacy",
       badge: "🔒 Privacy by Design · Zero Server Retention",
@@ -312,6 +319,7 @@ const SITE_COPY = {
     },
     id: {
       navHome: "Beranda",
+      navBeta: "Gabung Beta",
       navSupport: "Dukung",
       navPrivacy: "Privasi",
       badge: "🔒 Privasi Utama · Nol Penyimpanan Server",
@@ -368,6 +376,86 @@ const SITE_COPY = {
         "Hak Hapus Data Seketika: Buka SnapSL → Profil → Pengaturan Aplikasi → Hapus Semua Data Saya untuk menghapus permanen database SQLite terenkripsi, foto privat/QRIS, ekspor sementara, dan data Keystore/Keychain dalam satu tindakan.",
       s5Title: "5. Kontak",
       s5Lead: "Ada pertanyaan atau permintaan privasi? Hubungi kami di ",
+    },
+  },
+  beta: {
+    en: {
+      navHome: "Home",
+      navBeta: "Join Beta",
+      navSupport: "Support",
+      navPrivacy: "Privacy",
+      badge: "ANDROID CLOSED BETA · GOOGLE PLAY",
+      title: "Join the SnapSL Closed Beta",
+      lead: "Help test SnapSL on Android 8.0+ before public launch. 100% free, no account login, zero watermarks — onboarding takes ~30 seconds.",
+      s1Tag: "STEP 01",
+      s1Title: "Join the Google Group",
+      s1Desc:
+        "Join the official SnapSL tester group using the exact same Google account signed into your phone's Google Play Store.",
+      s1Cta: "1. Join Google Group →",
+      s1Note:
+        "Your email stays private — member lists are visible only to group managers, and the group is used strictly for Play Store testing access.",
+      s2Tag: "STEP 02",
+      s2Title: "Accept the Play Store Beta Invite",
+      s2Desc:
+        "Open the Google Play testing opt-in page and tap \"Become a tester\" to link your account to the closed testing track.",
+      s2Cta: "2. Opt In on Google Play →",
+      s2Note:
+        "If Google Play says the test isn't available yet right after Step 01, wait ~1 minute and refresh the opt-in page.",
+      s3Tag: "STEP 03",
+      s3Title: "Install & Try SnapSL for 14 Days",
+      s3Desc:
+        "Download SnapSL from Google Play and keep it installed for at least 14 consecutive days to help us qualify for public release.",
+      s3Cta: "3. Download on Google Play →",
+      tryTitle: "What to Try (Quick Checklist)",
+      try1: "Snap a product photo, test the on-device cutout + touch-up brush, and run AI Auto-Tag.",
+      try2: "Open Pro Ad Studio to export a 9:16 card or 3-slide carousel (and test a 4-beat Video Ad if you like).",
+      try3: "Add an item to My Stock and test Quick Sale to generate a ready-to-paste WhatsApp invoice.",
+      try4: "Check My Profit and switch between Light & Dark mode to spot any rough edges.",
+      helpTitle: "Troubleshooting & Feedback",
+      helpTip:
+        "Seeing \"App not available\" on Google Play? Make sure your browser and your Google Play Store app are signed into the exact same Gmail account you used to join the Google Group.",
+      helpEmailLead: "Found a bug or have feedback? Email us at ",
+      helpEmailTail: " (device model + screenshot really helps!).",
+      footerTrackers: "0 trackers on this site",
+    },
+    id: {
+      navHome: "Beranda",
+      navBeta: "Gabung Beta",
+      navSupport: "Dukung",
+      navPrivacy: "Privasi",
+      badge: "BETA TERTUTUP ANDROID · GOOGLE PLAY",
+      title: "Gabung Beta Tertutup SnapSL",
+      lead: "Ikut uji coba SnapSL di Android 8.0+ sebelum rilis publik. 100% gratis, tanpa login akun, tanpa watermark — daftar cuma ~30 detik.",
+      s1Tag: "LANGKAH 01",
+      s1Title: "Gabung Google Group Tester",
+      s1Desc:
+        "Masuk ke grup tester resmi SnapSL memakai akun Google yang sama persis dengan akun Google Play Store di HP kamu.",
+      s1Cta: "1. Gabung Google Group →",
+      s1Note:
+        "Email kamu aman — daftar anggota hanya terlihat oleh pengelola grup dan dipakai khusus untuk akses beta Play Store.",
+      s2Tag: "LANGKAH 02",
+      s2Title: "Terima Undangan Beta Play Store",
+      s2Desc:
+        "Buka halaman pendaftaran tester Google Play lalu ketuk \"Become a tester\" / \"Jadi penguji\" untuk menautkan akunmu.",
+      s2Cta: "2. Daftar di Google Play →",
+      s2Note:
+        "Jika Play Store belum menampilkan undangan tepat setelah Langkah 01, tunggu ~1 menit lalu muat ulang halaman.",
+      s3Tag: "LANGKAH 03",
+      s3Title: "Instal & Coba SnapSL Selama 14 Hari",
+      s3Desc:
+        "Unduh SnapSL dari Google Play dan biarkan terpasang minimal 14 hari berturut-turut agar kami memenuhi syarat rilis publik.",
+      s3Cta: "3. Unduh di Google Play →",
+      tryTitle: "Yang Bisa Dicoba (Checklist Singkat)",
+      try1: "Foto produk, coba cutout otomatis + kuas rapikan di HP, dan jalankan AI Auto-Tag.",
+      try2: "Buka Pro Ad Studio untuk ekspor kartu 9:16 atau carousel 3 slide (coba juga Video Iklan 4-babak).",
+      try3: "Tambahkan barang ke Stok Saya lalu coba Catat Terjual untuk membuat invoice WhatsApp siap kirim.",
+      try4: "Cek Cuan Saya dan ganti mode Light & Dark untuk melihat tampilannya.",
+      helpTitle: "Kendala & Masukan",
+      helpTip:
+        "Muncul tulisan \"Aplikasi tidak tersedia\" di Google Play? Pastikan browser dan aplikasi Google Play Store di HP memakai akun Gmail yang sama persis dengan yang dipakai bergabung ke Google Group.",
+      helpEmailLead: "Menemukan bug atau punya masukan? Kirim email ke ",
+      helpEmailTail: " (sertakan tipe HP + screenshot sangat membantu!).",
+      footerTrackers: "0 tracker di situs ini",
     },
   },
 };
