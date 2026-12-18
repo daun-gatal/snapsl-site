@@ -6,9 +6,9 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
   <title>SnapSL — From photo to paid</title>
-  <meta name="description" content="Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Free, no account, no watermark, and it works without signal." />
+  <meta name="description" content="Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
   <meta property="og:title" content="SnapSL — From photo to paid" />
-  <meta property="og:description" content="Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Free, no account, no watermark, and it works without signal." />
+  <meta property="og:description" content="Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://snapsl.dglabs-ai.dev/" />
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
@@ -41,7 +41,7 @@
         <div class="hero-copy">
           <span class="pill" data-i18n="heroPill">Free · No account · No watermark</span>
           <h1><span data-i18n="heroA">From photo</span><br /><span class="serif" data-i18n="heroB">to paid.</span></h1>
-          <p class="lead" data-i18n="heroLead">Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. It all runs on your phone, with or without signal.</p>
+          <p class="lead" data-i18n="heroLead">Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Ads, orders and profit work on your phone, with or without signal.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="/beta" data-i18n="ctaBeta">Join the Android beta</a>
             <a class="btn btn-secondary" href="#how" data-i18n="ctaHow">See how it works</a>
@@ -53,7 +53,7 @@
           <img class="ad ad-front" src="/assets/ads/fashion.png?v=20261218-1" alt="Sample ad for a work jacket at Rp 340k" />
           <span class="bubble bubble-chat">keep ya kak!</span>
           <span class="bubble bubble-held" data-i18n="bubbleHeld">Held until Sat 21:00</span>
-          <span class="bubble bubble-paid num" data-i18n="bubblePaid">Paid Rp 340.000 · you keep Rp 160.000</span>
+          <span class="bubble bubble-paid num" data-i18n="bubblePaid">Sold Rp 340.000 · you keep Rp 160.000</span>
         </div>
       </div>
     </section>
@@ -69,15 +69,15 @@
           <div class="steps">
             <button class="step" type="button" data-step="0" aria-pressed="true">
               <span class="step-n">1</span>
-              <span><h3 data-i18n="s1T">Snap it</h3><p data-i18n="s1D">Take a photo or a short clip of anything you sell. Or pick a whole batch from your gallery.</p></span>
+              <span><span class="step-t" data-i18n="s1T">Snap it</span><span class="step-d" data-i18n="s1D">Take a photo or a short clip of anything you sell. Or pick a whole batch from your gallery.</span></span>
             </button>
             <button class="step" type="button" data-step="1" aria-pressed="false">
               <span class="step-n">2</span>
-              <span><h3 data-i18n="s2T">Check the name and price</h3><p data-i18n="s2D">SnapSL fills in the name, a price idea and the details, and builds the ad. What you type always wins.</p></span>
+              <span><span class="step-t" data-i18n="s2T">Check the name and price</span><span class="step-d" data-i18n="s2D">SnapSL fills in the name, a price idea and the details, and builds the ad. What you type always wins.</span></span>
             </button>
             <button class="step" type="button" data-step="2" aria-pressed="false">
               <span class="step-n">3</span>
-              <span><h3 data-i18n="s3T">Share</h3><p data-i18n="s3D">Send it to Stories, TikTok or WhatsApp as an image, a video or slides. The caption is already copied.</p></span>
+              <span><span class="step-t" data-i18n="s3T">Share</span><span class="step-d" data-i18n="s3D">Send it to Stories, TikTok or WhatsApp as an image, a video or slides. The caption is already copied.</span></span>
             </button>
           </div>
           <div>
@@ -99,7 +99,7 @@
           <button class="round" type="button" id="adsPrev" aria-label="Previous ads">←</button>
           <button class="round" type="button" id="adsNext" aria-label="Next ads">→</button>
         </div>
-        <div class="ads" id="adsTrack" tabindex="0" aria-label="Sample ads"></div>
+        <div class="ads" id="adsTrack" role="region" tabindex="0" aria-label="Sample ads"></div>
         <p class="cap cap-left" data-i18n="adsCap">Sample ads made by the app. The products in them are drawn.</p>
         <div class="facts">
           <div class="fact"><b>7</b><span data-i18n="f1">layouts</span></div>
@@ -133,7 +133,7 @@
           <div class="points">
             <div class="point">
               <h3 data-i18n="r1T">New background, same product</h3>
-              <p data-i18n="r1D">Re-shoot puts your real photo in a better place. You compare before and after, your original is never touched, and the ad says Background by AI.</p>
+              <p data-i18n="r1D">New scene puts your real photo in a better place. You compare before and after, and your original is never touched. The app's ad check then shows Background by AI in place of Real photo.</p>
             </div>
             <div class="point">
               <h3 data-i18n="r2T">Enhance, with your say</h3>
@@ -141,7 +141,7 @@
             </div>
             <div class="point">
               <h3 data-i18n="r3T">Change anything by hand</h3>
-              <p data-i18n="r3D">Move, resize, recolour or retype any part of the ad. Add your own text, stickers, logo or price tag.</p>
+              <p data-i18n="r3D">Move, resize, recolour or retype any part of an image ad, a video scene or the cover slide. Add your own text, stickers, logo or price tag.</p>
             </div>
           </div>
         </div>
@@ -197,13 +197,13 @@
         <div class="head">
           <span class="eyebrow" data-i18n="freeEyebrow">Free</span>
           <h2 data-i18n="freeTitle">Limits you can see.</h2>
-          <p data-i18n="freeSub">The app shows what is left before you tap and counts only what worked. Everything also works with no AI at all.</p>
+          <p data-i18n="freeSub">The app shows what is left before you tap and counts only what worked. Making ads, orders, stock and money all work with no AI at all.</p>
         </div>
         <div class="free-grid">
           <aside class="receipt" aria-label="What is free every week">
             <div class="receipt-head">SNAPSL<small data-i18n="rcSub">FREE EVERY WEEK</small></div>
             <div class="r-row"><span data-i18n="rc1">AI FILLS, ENHANCE, STYLE READS</span><b>100</b></div>
-            <div class="r-row"><span data-i18n="rc2">AI NEW BACKGROUNDS</span><b data-i18n="rc2v">7 (3 A DAY)</b></div>
+            <div class="r-row"><span data-i18n="rc2">AI NEW SCENES</span><b data-i18n="rc2v">7 (3 A DAY)</b></div>
             <div class="r-row hi"><span data-i18n="rc3">ADS MADE ON YOUR PHONE</span><b data-i18n="noLimit">NO LIMIT</b></div>
             <div class="r-row hi"><span data-i18n="rc4">ORDERS, STOCK, MONEY</span><b data-i18n="noLimit">NO LIMIT</b></div>
             <div class="r-row hi"><span data-i18n="rc5">WATERMARK</span><b data-i18n="none">NONE</b></div>
@@ -231,7 +231,7 @@
           <h2 data-i18n="pvTitle">Your shop stays on your phone.</h2>
         </div>
         <div class="trio flush">
-          <div class="card"><h3 data-i18n="p1T">Locked on your phone</h3><p data-i18n="p1D">Stock, orders, buyers, profit, bank details and QRIS are encrypted and never leave your phone. No account. One button deletes everything.</p></div>
+          <div class="card"><h3 data-i18n="p1T">Locked on your phone</h3><p data-i18n="p1D">Orders, buyers, profit, bank details and QRIS never leave your phone, and your stock and sales are stored encrypted. No account. One button deletes everything.</p></div>
           <div class="card"><h3 data-i18n="p2T">What AI gets</h3><p data-i18n="p2D">A small copy of your photos with the location removed, plus the item's name, category and price. Never your cost price. Never your buyers.</p></div>
           <div class="card"><h3 data-i18n="p3T">No tracking</h3><p data-i18n="p3D">No ads, no analytics and no trackers, in the app or on this site.</p></div>
         </div>
@@ -248,7 +248,7 @@
             <p data-i18n="spBody">SnapSL has no ads and no paywall. The AI costs money to run, and more sellers means bigger servers. Any support helps keep it free.</p>
             <ul class="sup-goes" aria-label="Where support goes">
               <li data-i18n="spGo1">AI fills and Enhance</li>
-              <li data-i18n="spGo2">New backgrounds</li>
+              <li data-i18n="spGo2">New scenes</li>
               <li data-i18n="spGo3">Servers</li>
             </ul>
             <p class="sup-note" data-i18n="spNote">Voluntary. Everything stays free for everyone.</p>

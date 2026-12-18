@@ -184,8 +184,8 @@ h1 .serif { font-size: 1.08em; color: var(--accent); }
 .step[aria-pressed="true"] { border: 2px solid var(--accent); padding: 17px; }
 .step-n { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); display: grid; place-items: center; font-weight: 800; }
 .step[aria-pressed="true"] .step-n { background: var(--accent); color: var(--on-accent); }
-.step h3 { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
-.step p { color: var(--muted); font-size: 15px; }
+.step-t { display: block; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 4px; }
+.step-d { display: block; color: var(--muted); font-size: 15px; }
 .section-alt .step { background: var(--bg); }
 
 /* Ads gallery */
