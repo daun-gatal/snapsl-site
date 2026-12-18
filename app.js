@@ -35,7 +35,7 @@ const ID = {
   ordEyebrow: "Setelah posting", ordTitle: "Ikuti setiap keep sampai lunas.",
   ordSub: "Siapa yang keep duluan, siapa yang belum bayar, berapa untungmu sebenarnya. Chat AI melupakan semuanya. SnapSL menyimpannya.",
   stInvoice: "Tagihan", stPaid: "Lunas", ordItem: "Jaket kerja", ordReset: "Ulangi",
-  ordCap: "Pembeli minta keep, dan struk setelah terjual.",
+  ordCap: "Pembeli minta keep, dan Uang setelah lunas.",
   c1T: "Hari ini", c1D: "Yang perlu kamu urus dulu: keep belum dibayar, keep yang hampir habis, barang yang belum diposting.",
   c2T: "Stok", c2D: "Semua barangmu, mana yang sudah 14 hari lebih belum laku, dan beberapa foto per barang.",
   c3T: "Uang", c3D: "Untung bersih minggu ini, bulan ini dan sepanjang waktu. Ongkir yang dibayar pembeli tidak pernah dihitung sebagai untung.",
@@ -135,7 +135,7 @@ const ADS = [
 
 const STEP_SHOTS = [
   ["/assets/screens/today.jpg?v=20261218-1", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/editor.jpg?v=20261218-1", "SnapSL ad screen with the finished ad, its price and tools to change it"],
+  ["/assets/screens/details.jpg?v=20261218-1", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
   ["/assets/screens/share.jpg?v=20261218-1", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
 ];
 
