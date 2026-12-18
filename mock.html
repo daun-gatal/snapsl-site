@@ -242,27 +242,33 @@
 
     <section class="section section-alt" id="support">
       <div class="container">
-        <div class="head">
-          <span class="eyebrow" data-i18n="spEyebrow">Indie-made · free</span>
-          <h2 data-i18n="spTitle">Help keep the AI running.</h2>
-          <p data-i18n="spBody">SnapSL has no ads and no paywall. The AI costs money to run, and more sellers means bigger servers. Any support helps keep it free.</p>
-        </div>
-        <div class="support">
-          <div class="seg" role="group" aria-label="Ways to support" style="margin-bottom:12px">
-            <button type="button" data-support="paypal" aria-pressed="true" data-i18n="spPaypal">PayPal (Global)</button>
-            <button type="button" data-support="bank" aria-pressed="false" data-i18n="spBank">Indonesian bank</button>
+        <div class="sup">
+          <div class="sup-copy">
+            <span class="eyebrow" data-i18n="spEyebrow">Indie-made · free</span>
+            <h2 data-i18n="spTitle">Help keep the AI running.</h2>
+            <p data-i18n="spBody">SnapSL has no ads and no paywall. The AI costs money to run, and more sellers means bigger servers. Any support helps keep it free.</p>
+            <ul class="sup-goes" aria-label="Where support goes">
+              <li data-i18n="spGo1">AI fills and Enhance</li>
+              <li data-i18n="spGo2">New backgrounds</li>
+              <li data-i18n="spGo3">Servers</li>
+            </ul>
+            <p class="sup-note" data-i18n="spNote">Voluntary. Everything stays free for everyone.</p>
           </div>
-          <div class="support-box" id="supPaypal">
-            <img class="qr" src="assets/paypal-qr.png" alt="PayPal QR code to support SnapSL" loading="lazy" />
-            <p class="hint" data-i18n="spPaypalHint">Scan with the PayPal app, from anywhere.</p>
+          <div class="sup-ways">
+            <div class="way way-paypal">
+              <span class="way-label" data-i18n="spPaypal">PayPal · from anywhere</span>
+              <img class="qr" src="assets/paypal-qr.png" alt="PayPal QR code to support SnapSL" loading="lazy" />
+              <p class="hint" data-i18n="spPaypalHint">Scan it with the PayPal app. On this phone? Save it, then open it in PayPal.</p>
+              <a class="btn btn-secondary btn-small" href="assets/paypal-qr.png" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
+            </div>
+            <div class="way way-bank">
+              <span class="way-label" data-i18n="spBank">Bank transfer · Indonesia</span>
+              <b class="bank-name">Bank Jago Syariah</b>
+              <span class="acct num" id="acct">5057 4848 0534</span>
+              <p class="hint" data-i18n="spBankHint">BI-FAST code 542, from any bank or e-wallet.</p>
+              <button class="btn btn-primary btn-small" type="button" id="copyAcct" data-i18n="spCopy">Copy account number</button>
+            </div>
           </div>
-          <div class="support-box" id="supBank" hidden>
-            <b>BANK JAGO SYARIAH · BI-FAST 542</b>
-            <span class="acct num" id="acct">5057 4848 0534</span>
-            <p class="hint" data-i18n="spBankHint">Transfer by BI-FAST (code 542) from any bank or e-wallet.</p>
-            <button class="btn btn-secondary btn-small" type="button" id="copyAcct" data-i18n="spCopy">Copy account number</button>
-          </div>
-          <p class="hint" style="margin-top:12px" data-i18n="spNote">Voluntary. Everything stays free for everyone.</p>
         </div>
       </div>
     </section>

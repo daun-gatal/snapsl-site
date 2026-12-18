@@ -53,9 +53,10 @@ const ID = {
   pvLink: "Baca kebijakan privasi lengkap",
   spEyebrow: "Buatan indie · gratis", spTitle: "Bantu AI-nya tetap jalan.",
   spBody: "SnapSL tanpa iklan dan tanpa paywall. AI butuh biaya, dan makin banyak penjual berarti server makin besar. Dukungan sekecil apa pun membantu tetap gratis.",
-  spPaypal: "PayPal (Global)", spBank: "Bank Indonesia",
-  spPaypalHint: "Pindai dengan aplikasi PayPal, dari mana saja.",
-  spBankHint: "Transfer lewat BI-FAST (kode 542) dari bank atau e-wallet mana pun.",
+  spPaypal: "PayPal · dari mana saja", spBank: "Transfer bank · Indonesia",
+  spGo1: "AI isi dan Enhance", spGo2: "Latar baru", spGo3: "Server", spSave: "Simpan QR",
+  spPaypalHint: "Pindai dengan aplikasi PayPal. Di HP ini? Simpan dulu, lalu buka di PayPal.",
+  spBankHint: "BI-FAST kode 542, dari bank atau e-wallet mana pun.",
   spCopy: "Salin nomor rekening", spNote: "Sukarela. Semua fitur tetap gratis untuk semua orang.",
   clA: "Coba di", clB: "barang berikutnya.",
   ftTrack: "0 pelacak di situs ini", ftHome: "Beranda", ftSupport: "Dukung", ftPrivacy: "Kebijakan privasi",
@@ -198,7 +199,7 @@ const UI = {
 };
 
 const VIEWS = ["beta", "privacy"];
-const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, support: "paypal", supportPicked: false };
+const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0 };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
 
@@ -315,12 +316,6 @@ function renderAi() {
   });
 }
 
-function renderSupport() {
-  setPressed("[data-support]", "data-support", state.support);
-  $("supPaypal").hidden = state.support !== "paypal";
-  $("supBank").hidden = state.support !== "bank";
-}
-
 function renderAll() {
   renderText();
   renderTheme();
@@ -328,7 +323,6 @@ function renderAll() {
   renderAds();
   renderOrder();
   renderAi();
-  renderSupport();
 }
 
 /* One page in the mock; the real site keeps /beta and /privacy as their own pages. */
@@ -348,7 +342,6 @@ function route() {
 
 all("[data-lang]").forEach((b) => b.addEventListener("click", () => {
   state.lang = b.dataset.lang;
-  if (!state.supportPicked) state.support = state.lang === "id" ? "bank" : "paypal";
   try { localStorage.setItem("snapsl-lang", state.lang); } catch (_) { /* storage may be off */ }
   renderAll();
 }));
@@ -366,7 +359,6 @@ all("#track button").forEach((b) => b.addEventListener("click", () => { state.st
 $("ordNext").addEventListener("click", () => { state.stage = Math.min(3, state.stage + 1); renderOrder(); });
 $("ordReset").addEventListener("click", () => { state.stage = 0; renderOrder(); });
 all("[data-ai]").forEach((b) => b.addEventListener("click", () => { state.ai = b.dataset.ai; renderAi(); }));
-all("[data-support]").forEach((b) => b.addEventListener("click", () => { state.support = b.dataset.support; state.supportPicked = true; renderSupport(); }));
 $("adsPrev").addEventListener("click", () => goAd(state.ad - 1));
 $("adsNext").addEventListener("click", () => goAd(state.ad + 1));
 $("adsTrack").addEventListener("keydown", (e) => {
@@ -389,7 +381,7 @@ $("copyAcct").addEventListener("click", async () => {
 try {
   const theme = localStorage.getItem("snapsl-theme");
   if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
-  if (localStorage.getItem("snapsl-lang") === "id") { state.lang = "id"; state.support = "bank"; }
+  if (localStorage.getItem("snapsl-lang") === "id") state.lang = "id";
 } catch (_) { /* storage may be off */ }
 
 window.addEventListener("hashchange", route);
