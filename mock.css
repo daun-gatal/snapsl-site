@@ -285,7 +285,7 @@ h1 .serif { font-size: 1.08em; color: var(--accent); }
 .way { background: var(--surface); border-radius: 20px; padding: 20px; display: grid; gap: 12px; justify-items: start; align-content: start; box-shadow: 0 8px 24px rgba(6, 92, 61, 0.10); }
 .way .btn { width: 100%; margin-top: auto; }
 .way-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
-.qr { width: 100%; max-width: 150px; border-radius: 12%; background: #fff; justify-self: center; }
+.qr { width: 100%; max-width: 160px; border-radius: 12px; background: #fff; padding: 6px; justify-self: center; }
 .bank-name { font-size: 18px; }
 .acct { font-family: var(--font-mono); font-size: 21px; letter-spacing: 0.02em; background: var(--surface-2); border-radius: 12px; padding: 14px 10px; width: 100%; text-align: center; white-space: nowrap; }
 .hint { color: var(--muted); font-size: 14px; }
