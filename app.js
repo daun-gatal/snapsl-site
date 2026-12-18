@@ -1,856 +1,395 @@
-const SITE_COPY = {
-  home: {
-    en: {
-      navStudio: "Pro Studio",
-      navAi: "AI Studio",
-      navJourney: "5-Step Loop",
-      navBeta: "Join Beta",
-      navSupport: "Support",
-      navPrivacy: "Privacy",
-      heroBadge: "NO LOGIN · ZERO WATERMARK · OFFLINE-FIRST",
-      heroTitleLine1: "Shoot raw.",
-      heroTitleLine2: "Drop like",
-      heroTitleAccent: "a brand.",
-      heroLead:
-        "On-device cutout & touch-up, 5 conversion ad formats, 7 studio looks, 3-slide carousels, Pro Video Ads with commercial voiceover, multi-stock, QRIS & WhatsApp invoices, and real net profit — built for solo resellers and thrift flippers.",
-      ctaBeta: "Join Android Beta →",
-      ctaStudio: "Explore Pro Ad Studio ↓",
-      ctaJourney: "Walk the 5-Step Loop",
-      metric1Lbl: "Formats & Looks",
-      metric2Lbl: "Film LUTs",
-      metric3Lbl: "Watermarks",
-      chipTop: "PRODUCT LOCK · BRAND KIT LOCK",
-      chipBottom: "OFFLINE SQLCIPHER · YOUR @HANDLE",
-      studioEyebrow: "Pro Photo & Video Ad Studio · 100% Offline Ready",
-      studioTitlePrefix: "5 ad formats.",
-      studioTitleAccent: "7 studio looks.",
-      studioTitleSuffix: "Carousels & Pro Video Ads.",
-      studioSub:
-        "Real 9:16 renders straight out of SnapSL's canvas engine with true silhouette shadows & edge relighting. Switch 9:16, 4:5, or 1:1 with smart reflow — exported as single cards, 3-slide carousels, or 4-beat video commercials.",
-      lookEditorial: "Editorial",
-      lookStreetDrop: "Street Drop",
-      lookY2kChrome: "Y2K Chrome",
-      lookFilm35mm: "35mm Film",
-      lookSoftLuxury: "Soft Luxury",
-      lookCyberBrutal: "Cyber Brutal",
-      lookPackshot: "Packshot",
-      studioPreviewLabel: "Actual App Canvas Export",
-      specLutLabel: "Default Film LUT",
-      specBeatLabel: "Matched Beat Loop",
-      studioBullet1: "5 conversion archetypes (Flash Sale promo tags, Feature Callout pins) + 3-slide carousels",
-      studioBullet2: "True GPU silhouette shadows & rim-light edge spill + 1-tap Erase/Restore cutout brush",
-      studioBullet3: "Shop Brand Kit lock + 1-tap 9:16, 4:5 & 1:1 multi-size export pack",
-      studioBullet4: "4-beat Pro Video Ad Studio with kinetic text, transition SFX & auto-ducked audio mixer",
-      aiEyebrow: "Optional Vision-Directed AI",
-      aiTitlePrefix: "AI sets the studio.",
-      aiTitleAccent: "Your real product stays untouched.",
-      aiSub:
-        "Pick a seller goal instead of typing prompts. Switch between up to 3 persisted AI takes or trigger 1-tap Pro Video Ad Producer with natural voiceover.",
-      goal1: "New Drop",
-      goal2: "Flash Sale",
-      goal3: "Clean Catalog",
-      goal4: "Lifestyle Story",
-      goal5: "Luxury Hero",
-      aiCard1Tag: "Make Pro AI · Photo Studio",
-      aiCard1Title: "Staged set, matched shadow angle & factual callouts",
-      aiCard1Desc:
-        "AI inspects lighting direction, builds an empty studio stage under your untouched cutout, extracts 2–3 factual benefit pins, and saves your AI takes locally on device.",
-      aiCard2Tag: "Make Pro Ad · Video & Voiceover",
-      aiCard2Title: "4-beat commercial script, synced captions & SFX",
-      aiCard2Desc:
-        "Generate grounded ID/EN voiceover narration, karaoke-synced captions, animated price drops, beat-synced transition SFX, and B-roll hero cuts in one tap.",
-      receiptSub: "FREE TIER · NO CREDIT CARD · NO LOGIN",
-      recRow1Lbl: "AI STUDIO PHOTOS",
-      recRow1Val: "07 / WK",
-      recRow2Lbl: "AI CINEMA VIDEOS",
-      recRow2Val: "03 / WK",
-      recRow3Lbl: "AI VISION TAGS",
-      recRow3Val: "50 / WK",
-      recRow4Lbl: "OFFLINE PRO STUDIO",
-      recRow4Val: "UNLIMITED",
-      recRow5Lbl: "WATERMARK FEE",
-      recRow5Val: "NONE (0%)",
-      recReset: "RESETS EVERY MONDAY 00:00 UTC",
-      recFoot:
-        "All 5 ad formats, 7 studio looks, 10 LUTs, 3-slide carousels, Pro Video Reels, Brand Kit, stock, QRIS/WA invoices, and profit math work unlimited offline.",
-      journeyEyebrow: "Real App Journey",
-      journeyTitlePrefix: "5 apps replaced by",
-      journeyTitleAccent: "one fast loop.",
-      journeySub:
-        "Select any step to inspect the actual app screen — from snapping your drop to counting net profit.",
-      step1Title: "Snap & Auto-Tag",
-      step1Desc:
-        "Auto-trimmed cutout + optional Erase/Restore brush while AI fills title, tags, captions, price, and ad hook.",
-      step2Title: "Pro Photo & Video Studio",
-      step2Desc:
-        "5 conversion formats, 7 offline looks, 3-slide carousels, 9:16/4:5/1:1 export, Brand Kit & 4-beat Video Ads with voiceover.",
-      step3Title: "My Stock",
-      step3Desc:
-        "Offline inventory with x5/x12 badges, search, Sitting 14+ Days nudges, quick edits, and 1-tap Restock.",
-      step4Title: "Quick Sale",
-      step4Desc:
-        "Pick qty sold, attach saved Static QRIS & bank details, and share a ready-made WhatsApp invoice.",
-      step5Title: "My Profit",
-      step5Desc:
-        "Real net profit after cost & shipping, total units sold, live sparkline, and recent flips.",
-      whyEyebrow: "Privacy & Craft",
-      whyTitlePrefix: "Fast, private, and",
-      whyTitleAccent: "genuinely yours.",
-      bento1Title: "Encrypted locally, wiped anytime",
-      bento1Desc:
-        "Inventory, profit, bank info, and QRIS stay encrypted on your phone (SQLCipher + Keystore/Keychain). No account needed, with 1-tap Delete All My Data.",
-      bento2Title: "EXIF stripped, zero server storage",
-      bento2Desc:
-        "GPS and camera metadata are scrubbed on-device before any AI request. Our proxy uses Zero-Data-Retention routing and stores photos for 0 seconds.",
-      bento3Title: "No ads, no trackers, Light or Dark",
-      bento3Desc:
-        "Runs smoothly offline on everyday Android & iOS phones in Light or Dark mode — zero ad SDKs, zero IDFA/AAID, and zero trackers on this website.",
-      footerTrackers: "0 trackers on this site",
-      footerBeta: "Join Beta",
-      footerSupport: "Support",
-      footerPrivacy: "Privacy Policy",
-      supportEyebrow: "Indie-Built · Free Tier",
-      supportTitlePrefix: "Keep SnapSL AI",
-      supportTitleAccent: "running free.",
-      supportBody:
-        "SnapSL has no ads and no paywall. AI photo & video tools have ongoing usage costs, and as more sellers join we'll scale our servers too—any support helps keep the free tier alive.",
-      supportPill1: "AI Auto-Tag",
-      supportPill2: "AI Photo & Video",
-      supportPill3: "Server Scaling",
-      supportTabPaypal: "PayPal (Global)",
-      supportTabBank: "Indonesia Bank",
-      supportPaypalHint: "Scan with the PayPal app to support from anywhere",
-      supportDownloadQr: "Download QR",
-      supportBankHint:
-        "Indonesia local transfer via BI-FAST (code 542) from any bank or e-wallet",
-      supportCopyBtn: "Copy Account Number",
-      supportCopied: "Copied!",
-      supportFooterNote: "100% voluntary · All features stay free for everyone.",
-    },
-    id: {
-      navStudio: "Pro Studio",
-      navAi: "AI Studio",
-      navJourney: "Alur 5 Langkah",
-      navBeta: "Gabung Beta",
-      navSupport: "Dukung",
-      navPrivacy: "Privasi",
-      heroBadge: "TANPA LOGIN · TANPA WATERMARK · OFFLINE-FIRST",
-      heroTitleLine1: "Foto seadanya.",
-      heroTitleLine2: "Hasil kayak",
-      heroTitleAccent: "brand.",
-      heroLead:
-        "Cutout otomatis di HP + kuas rapikan, 5 format iklan konversi, 7 tema studio, carousel 3 slide, Video Iklan Pro dengan voiceover, multi-stok, invoice WA + QRIS, sampai cuan bersih — dibuat khusus buat solo reseller dan thrift seller.",
-      ctaBeta: "Gabung Beta Android →",
-      ctaStudio: "Coba Pro Ad Studio ↓",
-      ctaJourney: "Lihat Alur 5 Langkah",
-      metric1Lbl: "Format & Tema",
-      metric2Lbl: "Film LUT",
-      metric3Lbl: "Watermark",
-      chipTop: "PRODUCT LOCK · BRAND KIT TOKO",
-      chipBottom: "OFFLINE SQLCIPHER · @HANDLE KAMU",
-      studioEyebrow: "Pro Photo & Video Ad Studio · Jalan 100% Offline",
-      studioTitlePrefix: "5 format iklan.",
-      studioTitleAccent: "7 tema studio.",
-      studioTitleSuffix: "Carousel & Video Iklan Pro.",
-      studioSub:
-        "Render 9:16 asli langsung dari engine kanvas SnapSL dengan bayangan siluet akurat & rim light. Ubah 9:16, 4:5, atau 1:1 otomatis — ekspor kartu tunggal, carousel 3 slide, atau iklan video 4-babak.",
-      lookEditorial: "Editorial",
-      lookStreetDrop: "Street Drop",
-      lookY2kChrome: "Y2K Chrome",
-      lookFilm35mm: "35mm Film",
-      lookSoftLuxury: "Soft Luxury",
-      lookCyberBrutal: "Cyber Brutal",
-      lookPackshot: "Packshot",
-      studioPreviewLabel: "Ekspor Kanvas Asli Aplikasi",
-      specLutLabel: "Film LUT Bawaan",
-      specBeatLabel: "Beat Loop Pasangan",
-      studioBullet1: "5 format iklan konversi (Flash Sale harga coret, Pin Keunggulan) + Carousel 3 slide",
-      studioBullet2: "Bayangan siluet GPU sesuai arah cahaya + kuas Hapus/Pulihkan potongan di HP",
-      studioBullet3: "Kunci Brand Kit toko + ekspor paket 3 ukuran (9:16 · 4:5 · 1:1) dalam 1 ketukan",
-      studioBullet4: "Studio Video Iklan 4-babak dengan teks kinetik, SFX transisi & musik auto-ducking",
-      aiEyebrow: "AI Opsional Berbasis Visi",
-      aiTitlePrefix: "AI siapkan studio.",
-      aiTitleAccent: "Produk aslimu tetap utuh.",
-      aiSub:
-        "Pilih tujuan jualan tanpa ribet nulis prompt. Simpan hingga 3 hasil foto AI di HP atau buat Iklan Video Pro lengkap dengan voiceover dalam 1 ketukan.",
-      goal1: "New Drop",
-      goal2: "Flash Sale",
-      goal3: "Clean Catalog",
-      goal4: "Lifestyle Story",
-      goal5: "Luxury Hero",
-      aiCard1Tag: "Buat Pro AI · Studio Foto",
-      aiCard1Title: "Set studio, arah cahaya & poin keunggulan",
-      aiCard1Desc:
-        "AI membaca arah cahaya produkmu, menata latar studio di balik cutout aslimu, menulis 2–3 pin keunggulan produk, dan menyimpan hasilnya permanen di HP.",
-      aiCard2Tag: "Buat Iklan Pro · Video & Voiceover",
-      aiCard2Title: "Naskah komersial 4-babak, takarir & SFX",
-      aiCard2Desc:
-        "Buat narasi voiceover ID/EN natural, takarir sinkron ala karaoke, animasi harga coret, efek suara transisi, dan adegan B-roll dalam 1 ketukan.",
-      receiptSub: "PAKET GRATIS · TANPA KARTU · TANPA LOGIN",
-      recRow1Lbl: "FOTO STUDIO AI",
-      recRow1Val: "07 / MINGGU",
-      recRow2Lbl: "VIDEO CINEMA AI",
-      recRow2Val: "03 / MINGGU",
-      recRow3Lbl: "TAG VISI AI",
-      recRow3Val: "50 / MINGGU",
-      recRow4Lbl: "PRO STUDIO OFFLINE",
-      recRow4Val: "UNLIMITED",
-      recRow5Lbl: "BIAYA WATERMARK",
-      recRow5Val: "NOL (0%)",
-      recReset: "RESET TIAP SENIN 00:00 UTC",
-      recFoot:
-        "Semua 5 format iklan, 7 tema studio, 10 LUT, carousel 3 slide, Video Pro, Brand Kit, stok, invoice QRIS/WA, dan hitung cuan jalan unlimited offline.",
-      journeyEyebrow: "Alur Nyata Aplikasi",
-      journeyTitlePrefix: "5 aplikasi diringkas jadi",
-      journeyTitleAccent: "satu alur cepat.",
-      journeySub:
-        "Pilih langkah mana saja untuk melihat layar asli aplikasi — dari foto produk sampai hitung cuan bersih.",
-      step1Title: "Foto & Auto-Tag",
-      step1Desc:
-        "Cutout rapi otomatis + kuas Hapus/Pulihkan sambil AI isi judul, tag, caption, harga & hook iklan.",
-      step2Title: "Pro Photo & Video Studio",
-      step2Desc:
-        "5 format konversi, 7 tema offline, carousel 3 slide, ekspor 9:16/4:5/1:1, Brand Kit & Video Iklan Pro dengan voiceover.",
-      step3Title: "Stok Saya",
-      step3Desc:
-        "Inventori offline dengan badge x5/x12, pencarian, pengingat Mengendap 14+ Hari, edit cepat & 1-tap Restok.",
-      step4Title: "Catat Terjual",
-      step4Desc:
-        "Pilih jumlah terjual, lampirkan QRIS Statis & rekening tersimpan, lalu kirim invoice WhatsApp siap tempel.",
-      step5Title: "Cuan Saya",
-      step5Desc:
-        "Untung bersih nyata setelah modal & ongkir, total unit terjual, grafik cuan, dan riwayat flip terbaru.",
-      whyEyebrow: "Privasi & Performa",
-      whyTitlePrefix: "Cepat, privat, dan",
-      whyTitleAccent: "sepenuhnya milikmu.",
-      bento1Title: "Terenkripsi lokal, bisa dihapus kapan saja",
-      bento1Desc:
-        "Stok, cuan, info rekening, dan QRIS terenkripsi di HP kamu (SQLCipher + Keystore/Keychain). Tanpa akun, plus tombol Hapus Semua Data dalam 1 ketukan.",
-      bento2Title: "EXIF dihapus, nol simpan di server",
-      bento2Desc:
-        "Lokasi GPS dan metadata kamera dihapus di HP sebelum AI berjalan. Proxy kami memakai rute Zero-Data-Retention dan menyimpan foto 0 detik.",
-      bento3Title: "Tanpa iklan, tanpa tracker, Light & Dark",
-      bento3Desc:
-        "Berjalan lancar offline di Android & iOS harian dalam mode Light atau Dark — nol SDK iklan, nol IDFA/AAID, dan nol tracker di situs ini.",
-      footerTrackers: "0 tracker di situs ini",
-      footerBeta: "Gabung Beta",
-      footerSupport: "Dukung",
-      footerPrivacy: "Kebijakan Privasi",
-      supportEyebrow: "Karya Indie · Gratis Tanpa Iklan",
-      supportTitlePrefix: "Bantu AI SnapSL",
-      supportTitleAccent: "tetap gratis.",
-      supportBody:
-        "SnapSL tanpa iklan & tanpa biaya langganan. Fitur AI foto & video punya biaya pemakaian rutin, dan seiring makin banyak penjual, kapasitas server juga perlu ditingkatkan—dukungan berapa pun sangat berarti.",
-      supportPill1: "AI Auto-Tag",
-      supportPill2: "AI Foto & Video",
-      supportPill3: "Skala Server",
-      supportTabPaypal: "PayPal (Global)",
-      supportTabBank: "Transfer Bank (ID)",
-      supportPaypalHint: "Scan QR ini lewat aplikasi PayPal dari mana saja",
-      supportDownloadQr: "Unduh QR",
-      supportBankHint:
-        "Transfer via BI-FAST (kode 542) dari bank atau e-wallet mana pun",
-      supportCopyBtn: "Salin Nomor Rekening",
-      supportCopied: "Tersalin!",
-      supportFooterNote:
-        "100% sukarela · Semua fitur tetap gratis untuk semua.",
-    },
-  },
-  privacy: {
-    en: {
-      navHome: "Home",
-      navBeta: "Join Beta",
-      navSupport: "Support",
-      navPrivacy: "Privacy",
-      badge: "🔒 Privacy by Design · Zero Server Retention",
-      title: "SnapSL Privacy Policy",
-      meta: "Effective Date: December 2026 · Applies to SnapSL Android & iOS (dev.dglabsai.snapsl)",
-      s1Title: "1. Plain-Language Summary",
-      s1Body:
-        "SnapSL is built to run 90% on your device with no user account required. Your inventory, prices, profit records, buyer handles, bank details, and Static QRIS image stay locked privately on your phone — never stored on our servers and never sold to third parties.",
-      s2Title: "2. What Data Exists & Where It Lives",
-      thData: "Data Element",
-      thWhere: "Stored Where",
-      thLeaves: "Leaves Device?",
-      thRetention: "Retention",
-      r1Name: "Product Photos & Cutouts",
-      r1Where: "On-device private app sandbox (excluded from cloud backup)",
-      r1Leaves:
-        "Only compressed (≤1024px), EXIF/GPS-stripped JPEG if you trigger AI Auto-Tag or AI Scene",
-      r1Ret: "On device until deleted; 0 seconds on API server",
-      r2Name: "Product Videos",
-      r2Where: "On-device private app sandbox",
-      r2Leaves:
-        "Never. Videos are recorded & composited 100% on-device (optional AI Auto-Tag sends only 1 stripped keyframe)",
-      r2Ret: "On device until deleted",
-      r3Name: "Inventory & Sales History",
-      r3Where:
-        "On-device SQLCipher encrypted SQLite (key in hardware Keystore/Keychain)",
-      r3Leaves: "Never",
-      r3Ret: "Until deleted by you",
-      r4Name: "Bank Details & Static QRIS",
-      r4Where:
-        "Bank text in hardware Keystore/Keychain; QRIS image in private sandbox",
-      r4Leaves:
-        "Never (only shared when you manually copy WA text or share QRIS)",
-      r4Ret: "Until updated or wiped by you",
-      r5Name: "AI Vision / Scene Requests",
-      r5Where:
-        "Processed ephemerally in RAM via snapsl-api.dglabs-ai.dev (TLS 1.3)",
-      r5Leaves:
-        "Forwarded to configured AI inference provider without EXIF/GPS or user identity",
-      r5Ret: "0 seconds on SnapSL servers (zero disk/log retention)",
-      r6Name: "App Attestation & Anti-Replay",
-      r6Where: "Short-lived cryptographic hashes in Cloudflare Durable Objects",
-      r6Leaves:
-        "Google Play Integrity (Android) / Apple App Attest (iOS) tokens strictly to prevent API abuse",
-      r6Ret: "Auto-pruned within 180 seconds; zero PII, zero ad tracking",
-      s3Title: "3. Device Permissions",
-      p1: "Camera: Requested only when you snap a product photo or record a short product clip.",
-      p2: "Microphone: Requested only if you record a product video with audio.",
-      p3: "Photo Library / Gallery: Uses system Photo Picker (no full gallery read permission) and Add-Only save when you export cards or videos.",
-      s4Title: "4. Your Privacy Rights & Data Control",
-      s4Body:
-        "Wherever you use SnapSL in the world, you retain full ownership and control over your data. SnapSL is built on universal privacy principles — data minimization, on-device encryption, zero ad tracking (no IDFA/AAID), and no user accounts or cross-app profiling.",
-      s4Delete:
-        "Instant Right to Erasure: Open SnapSL → Profile → App Settings → Delete All My Data to permanently wipe your encrypted SQLite database, private photos/QRIS, ephemeral exports, and Keystore/Keychain entries in a single action.",
-      s5Title: "5. Contact",
-      s5Lead: "Questions or privacy requests? Email us at ",
-    },
-    id: {
-      navHome: "Beranda",
-      navBeta: "Gabung Beta",
-      navSupport: "Dukung",
-      navPrivacy: "Privasi",
-      badge: "🔒 Privasi Utama · Nol Penyimpanan Server",
-      title: "Kebijakan Privasi SnapSL",
-      meta: "Berlaku sejak: Desember 2026 · Berlaku untuk SnapSL Android & iOS (dev.dglabsai.snapsl)",
-      s1Title: "1. Ringkasan Sederhana",
-      s1Body:
-        "SnapSL dirancang berjalan 90% langsung di perangkat kamu tanpa perlu membuat akun. Stok, harga, catatan cuan, nama pembeli, info rekening, dan gambar QRIS Statis terkunci aman di HP kamu — tidak pernah disimpan di server kami dan tidak pernah dijual ke pihak ketiga.",
-      s2Title: "2. Jenis Data & Lokasi Penyimpanan",
-      thData: "Elemen Data",
-      thWhere: "Lokasi Simpan",
-      thLeaves: "Keluar dari HP?",
-      thRetention: "Masa Simpan",
-      r1Name: "Foto Produk & Cutout",
-      r1Where: "Sandbox privat di perangkat (dikecualikan dari backup cloud)",
-      r1Leaves:
-        "Hanya JPEG terkompresi (≤1024px) tanpa EXIF/GPS saat kamu memakai AI Auto-Tag atau AI Scene",
-      r1Ret: "Di HP sampai dihapus; 0 detik di server API",
-      r2Name: "Video Produk",
-      r2Where: "Sandbox privat di perangkat",
-      r2Leaves:
-        "Tidak pernah. Video direkam & dirender 100% di HP (AI Auto-Tag opsional hanya mengirim 1 frame tanpa EXIF)",
-      r2Ret: "Di HP sampai dihapus",
-      r3Name: "Inventori & Riwayat Penjualan",
-      r3Where:
-        "SQLite terenkripsi SQLCipher di perangkat (kunci di Keystore/Keychain)",
-      r3Leaves: "Tidak pernah",
-      r3Ret: "Sampai dihapus oleh kamu",
-      r4Name: "Info Rekening & QRIS Statis",
-      r4Where:
-        "Teks rekening di Keystore/Keychain; gambar QRIS di sandbox privat",
-      r4Leaves:
-        "Tidak pernah (hanya dibagikan saat kamu menyalin teks WA atau membagikan QRIS secara manual)",
-      r4Ret: "Sampai diperbarui atau dihapus oleh kamu",
-      r5Name: "Permintaan AI Vision / Scene",
-      r5Where:
-        "Diproses sementara di RAM melalui snapsl-api.dglabs-ai.dev (TLS 1.3)",
-      r5Leaves:
-        "Diteruskan ke penyedia AI tanpa EXIF/GPS maupun identitas pengguna",
-      r5Ret: "0 detik di server SnapSL (tanpa log/disk)",
-      r6Name: "Atestasi Aplikasi & Anti-Replay",
-      r6Where: "Hash kriptografi singkat di Cloudflare Durable Objects",
-      r6Leaves:
-        "Token Google Play Integrity (Android) / Apple App Attest (iOS) khusus untuk mencegah penyalahgunaan API",
-      r6Ret: "Otomatis dihapus dalam 180 detik; nol PII, nol pelacakan iklan",
-      s3Title: "3. Izin Perangkat",
-      p1: "Kamera: Hanya diminta saat kamu memotret produk atau merekam video produk singkat.",
-      p2: "Mikrofon: Hanya diminta jika kamu merekam video produk dengan audio.",
-      p3: "Galeri / Foto: Menggunakan Photo Picker sistem (tanpa izin baca seluruh galeri) dan izin simpan saja saat ekspor kartu/video.",
-      s4Title: "4. Hak Privasi & Kendali Data Kamu",
-      s4Body:
-        "Di mana pun kamu menggunakan SnapSL, kamu memegang kepemilikan dan kendali penuh atas datamu. SnapSL dibangun dengan prinsip privasi universal — minimalisasi data, enkripsi lokal di perangkat, nol pelacakan iklan (tanpa IDFA/AAID), serta tanpa akun pengguna maupun pelacakan lintas aplikasi.",
-      s4Delete:
-        "Hak Hapus Data Seketika: Buka SnapSL → Profil → Pengaturan Aplikasi → Hapus Semua Data Saya untuk menghapus permanen database SQLite terenkripsi, foto privat/QRIS, ekspor sementara, dan data Keystore/Keychain dalam satu tindakan.",
-      s5Title: "5. Kontak",
-      s5Lead: "Ada pertanyaan atau permintaan privasi? Hubungi kami di ",
-    },
-  },
-  beta: {
-    en: {
-      navHome: "Home",
-      navBeta: "Join Beta",
-      navSupport: "Support",
-      navPrivacy: "Privacy",
-      badge: "ANDROID CLOSED BETA · GOOGLE PLAY",
-      title: "Join the SnapSL Closed Beta",
-      lead: "Help test SnapSL on Android 8.0+ before public launch. 100% free, no account login, zero watermarks — onboarding takes ~30 seconds.",
-      s1Tag: "STEP 01",
-      s1Title: "Join the Google Group",
-      s1Desc:
-        "Join the official SnapSL tester group using the exact same Google account signed into your phone's Google Play Store.",
-      s1Cta: "1. Join Google Group →",
-      s1Note:
-        "Your email stays private — member lists are visible only to group managers, and the group is used strictly for Play Store testing access.",
-      s2Tag: "STEP 02",
-      s2Title: "Accept the Play Store Beta Invite",
-      s2Desc:
-        "Open the Google Play testing opt-in page and tap \"Become a tester\" to link your account to the closed testing track.",
-      s2Cta: "2. Opt In on Google Play →",
-      s2Note:
-        "If Google Play says the test isn't available yet right after Step 01, wait ~1 minute and refresh the opt-in page.",
-      s3Tag: "STEP 03",
-      s3Title: "Install & Try SnapSL for 14 Days",
-      s3Desc:
-        "Download SnapSL from Google Play and keep it installed for at least 14 consecutive days to help us qualify for public release.",
-      s3Cta: "3. Download on Google Play →",
-      s3Note:
-        "When ready, Google Play shows \"SnapSL: Reseller Studio (Internal Early Access)\" with the Install button (~13 MB). Google's \"developer testing\" notice is standard for Play Store early access.",
-      s3PreviewLabel: "READY TO INSTALL ON GOOGLE PLAY",
-      s3PreviewCaption:
-        "What you'll see in Google Play once your tester invite is active.",
-      tryTitle: "What to Try (Quick Checklist)",
-      try1: "Snap a product photo, test the on-device cutout + touch-up brush, and run AI Auto-Tag.",
-      try2: "Open Pro Ad Studio to export a 9:16 card or 3-slide carousel (and test a 4-beat Video Ad if you like).",
-      try3: "Add an item to My Stock and test Quick Sale to generate a ready-to-paste WhatsApp invoice.",
-      try4: "Check My Profit and switch between Light & Dark mode to spot any rough edges.",
-      helpTitle: "Troubleshooting & Feedback",
-      helpTip:
-        "Seeing \"App not available\" on Google Play? Make sure your browser and your Google Play Store app are signed into the exact same Gmail account you used to join the Google Group.",
-      helpEmailLead: "Found a bug or have feedback? Email us at ",
-      helpEmailTail: " (device model + screenshot really helps!).",
-      footerTrackers: "0 trackers on this site",
-    },
-    id: {
-      navHome: "Beranda",
-      navBeta: "Gabung Beta",
-      navSupport: "Dukung",
-      navPrivacy: "Privasi",
-      badge: "BETA TERTUTUP ANDROID · GOOGLE PLAY",
-      title: "Gabung Beta Tertutup SnapSL",
-      lead: "Ikut uji coba SnapSL di Android 8.0+ sebelum rilis publik. 100% gratis, tanpa login akun, tanpa watermark — daftar cuma ~30 detik.",
-      s1Tag: "LANGKAH 01",
-      s1Title: "Gabung Google Group Tester",
-      s1Desc:
-        "Masuk ke grup tester resmi SnapSL memakai akun Google yang sama persis dengan akun Google Play Store di HP kamu.",
-      s1Cta: "1. Gabung Google Group →",
-      s1Note:
-        "Email kamu aman — daftar anggota hanya terlihat oleh pengelola grup dan dipakai khusus untuk akses beta Play Store.",
-      s2Tag: "LANGKAH 02",
-      s2Title: "Terima Undangan Beta Play Store",
-      s2Desc:
-        "Buka halaman pendaftaran tester Google Play lalu ketuk \"Become a tester\" / \"Jadi penguji\" untuk menautkan akunmu.",
-      s2Cta: "2. Daftar di Google Play →",
-      s2Note:
-        "Jika Play Store belum menampilkan undangan tepat setelah Langkah 01, tunggu ~1 menit lalu muat ulang halaman.",
-      s3Tag: "LANGKAH 03",
-      s3Title: "Instal & Coba SnapSL Selama 14 Hari",
-      s3Desc:
-        "Unduh SnapSL dari Google Play dan biarkan terpasang minimal 14 hari berturut-turut agar kami memenuhi syarat rilis publik.",
-      s3Cta: "3. Unduh di Google Play →",
-      s3Note:
-        "Jika sudah siap, Google Play akan menampilkan \"SnapSL: Reseller Studio (Internal Early Access)\" dengan tombol Instal (~13 MB). Peringatan \"developer testing\" adalah pesan standar akses awal Google Play.",
-      s3PreviewLabel: "SIAP DIINSTAL DI GOOGLE PLAY",
-      s3PreviewCaption:
-        "Tampilan di Google Play setelah undangan tester kamu aktif.",
-      tryTitle: "Yang Bisa Dicoba (Checklist Singkat)",
-      try1: "Foto produk, coba cutout otomatis + kuas rapikan di HP, dan jalankan AI Auto-Tag.",
-      try2: "Buka Pro Ad Studio untuk ekspor kartu 9:16 atau carousel 3 slide (coba juga Video Iklan 4-babak).",
-      try3: "Tambahkan barang ke Stok Saya lalu coba Catat Terjual untuk membuat invoice WhatsApp siap kirim.",
-      try4: "Cek Cuan Saya dan ganti mode Light & Dark untuk melihat tampilannya.",
-      helpTitle: "Kendala & Masukan",
-      helpTip:
-        "Muncul tulisan \"Aplikasi tidak tersedia\" di Google Play? Pastikan browser dan aplikasi Google Play Store di HP memakai akun Gmail yang sama persis dengan yang dipakai bergabung ke Google Group.",
-      helpEmailLead: "Menemukan bug atau punya masukan? Kirim email ke ",
-      helpEmailTail: " (sertakan tipe HP + screenshot sangat membantu!).",
-      footerTrackers: "0 tracker di situs ini",
-    },
-  },
+/* SnapSL site. English lives in the HTML; Indonesian lives here. One file for all three pages. */
+
+const ID = {
+  navHow: "Cara kerja", navAds: "Iklan", navOrders: "Pesanan", navFree: "Gratis", navPrivacy: "Privasi", navBeta: "Ikut beta",
+  heroPill: "Gratis · Tanpa akun · Tanpa watermark",
+  heroA: "Dari foto", heroB: "sampai dibayar.",
+  heroLead: "Foto barang jualanmu. SnapSL membuat iklannya, mengingat siapa yang bilang keep, dan menunjukkan untung bersihmu. Iklan, pesanan dan untung jalan di HP-mu, ada sinyal atau tidak.",
+  ctaBeta: "Ikut beta Android", ctaHow: "Lihat cara kerjanya",
+  heroFoot: "Android 8.0 ke atas. Dibuat untuk HP biasa dan internet yang putus-nyambung.",
+  bubbleHeld: "Ditahan sampai Sab 21:00", bubblePaid: "Terjual Rp 340.000 · untungmu Rp 160.000",
+  howEyebrow: "Cara kerja", howTitle: "Tiga ketukan sampai terposting.",
+  howSub: "Posting harus lebih cepat daripada membuka chat AI dan menjelaskan produkmu dari awal lagi.",
+  s1T: "Foto", s1D: "Ambil foto atau klip pendek barang apa pun yang kamu jual. Atau pilih banyak sekaligus dari galeri.",
+  s2T: "Cek nama dan harga", s2D: "SnapSL mengisi nama, saran harga dan detailnya, lalu membuat iklannya. Yang kamu ketik selalu dipakai.",
+  s3T: "Bagikan", s3D: "Kirim ke Story, TikTok atau WhatsApp sebagai gambar, video atau slide. Caption sudah tersalin.",
+  adsEyebrow: "Iklan", adsTitle: "Cocok untuk apa pun jualanmu.",
+  adsSub: "Makanan, fashion, kecantikan, HP, sneakers, handmade. Setiap posting adalah iklan dengan satu tugas: membuat pembeli membalas keep.",
+  f1: "tata letak", f2: "alur video", f3: "gaya, plus gayamu sendiri", f4: "ukuran: 9:16, 4:5, 1:1",
+  t1: "Gambar, video atau slide dari barang yang sama.",
+  t2: "Video dibuat di HP-mu. Pilih musik bawaan, file suara pilihanmu, atau tanpa musik.",
+  t3: "Hanya angka asli. Harga coret, Sisa 1 dan jumlah terjual diambil dari stokmu sendiri.",
+  t4: "Drop banyak: nomori satu drop dari 1 sampai n dan posting dalam hitungan menit.",
+  t5: "@akunmu di setiap iklan, bukan nama kami.",
+  t6: "Acak lagi memberi tampilan baru untuk barang yang sama dalam satu ketukan.",
+  realEyebrow: "Produkmu", realTitle: "Produknya tetap asli.",
+  realSub: "AI boleh mengubah tempatnya, tidak pernah barangnya. Dan desainmu tetap milikmu.",
+  adsCap: "Contoh iklan buatan aplikasi. Produk di dalamnya digambar.",
+  realCap: "Punyamu dan hasil poles, berdampingan.",
+  r1T: "Latar baru, produk sama",
+  r1D: "Latar baru menaruh foto aslimu di tempat yang lebih bagus. Kamu bandingkan sebelum dan sesudah, dan foto asli tidak disentuh. Cek iklan di aplikasi lalu menulis Latar buatan AI, bukan Foto asli.",
+  r2T: "Poles, kamu yang memutuskan",
+  r2D: "AI menulis setiap perubahan beserta alasannya. Matikan yang tidak kamu mau, kunci yang sudah kamu atur, atau pakai versimu sendiri.",
+  r3T: "Ubah apa pun dengan tangan",
+  r3D: "Geser, ubah ukuran, warnai atau ketik ulang bagian mana pun dari iklan gambar, adegan video atau slide sampul. Tambah teks, stiker, logo atau label harga sendiri.",
+  ordEyebrow: "Setelah posting", ordTitle: "Ikuti setiap keep sampai lunas.",
+  ordSub: "Siapa yang keep duluan, siapa yang belum bayar, berapa untungmu sebenarnya. Chat AI melupakan semuanya. SnapSL menyimpannya.",
+  stInvoice: "Tagihan", stPaid: "Lunas", ordItem: "Jaket kerja", ordReset: "Ulangi",
+  ordCap: "Pembeli minta keep, dan Uang setelah lunas.",
+  c1T: "Hari ini", c1D: "Yang perlu kamu urus dulu: keep belum dibayar, keep yang hampir habis, barang yang belum diposting.",
+  c2T: "Stok", c2D: "Semua barangmu, mana yang sudah 14 hari lebih belum laku, dan beberapa foto per barang.",
+  c3T: "Uang", c3D: "Untung bersih minggu ini, bulan ini dan sepanjang waktu. Ongkir yang dibayar pembeli tidak pernah dihitung sebagai untung.",
+  freeEyebrow: "Gratis", freeTitle: "Batas yang kelihatan.",
+  freeSub: "Aplikasi menunjukkan sisa jatah sebelum kamu mengetuk dan hanya menghitung yang berhasil. Membuat iklan, pesanan, stok dan uang semuanya jalan tanpa AI sama sekali.",
+  rcSub: "GRATIS SETIAP MINGGU", rc1: "ISI OTOMATIS AI, POLES, BACA GAYA", rc2: "LATAR BARU OLEH AI", rc2v: "7 (3 SEHARI)",
+  rc3: "IKLAN DIBUAT DI HP", rc4: "PESANAN, STOK, UANG", rc5: "WATERMARK", rc6: "AKUN", noLimit: "TANPA BATAS", none: "TIDAK ADA",
+  rcFoot: "AI yang gagal dikembalikan jatahnya. Semua penjual berbagi satu anggaran AI harian yang kecil. Kalau habis, AI istirahat sampai 00:00 WIB dan sisanya tetap jalan.",
+  swLabel: "Lihat bedanya:", swOn: "AI nyala", swOff: "AI mati atau tanpa sinyal",
+  pvEyebrow: "Privasi", pvTitle: "Tokomu tetap di HP-mu.",
+  p1T: "Terkunci di HP-mu", p1D: "Pesanan, pembeli, untung, rekening dan QRIS tidak pernah keluar dari HP, dan stok serta penjualanmu disimpan terenkripsi. Tanpa akun. Satu tombol menghapus semuanya.",
+  p2T: "Yang diterima AI", p2D: "Salinan kecil fotomu tanpa data lokasi, plus nama, kategori dan harga barang. Tidak pernah harga modalmu. Tidak pernah pembelimu.",
+  p3T: "Tanpa pelacakan", p3D: "Tanpa iklan, tanpa analitik dan tanpa pelacak, di aplikasi maupun di situs ini.",
+  pvLink: "Baca kebijakan privasi lengkap",
+  spEyebrow: "Buatan indie · gratis", spTitle: "Bantu AI-nya tetap jalan.",
+  spBody: "SnapSL tanpa iklan dan tanpa paywall. AI butuh biaya, dan makin banyak penjual berarti server makin besar. Dukungan sekecil apa pun membantu SnapSL tetap gratis.",
+  spPaypal: "PayPal · dari mana saja", spBank: "Transfer bank · Indonesia",
+  spGo1: "Isi otomatis AI dan Poles", spGo2: "Latar baru", spGo3: "Server", spSave: "Simpan QR",
+  spPaypalHint: "Pindai dengan aplikasi PayPal. Di HP ini? Simpan dulu, lalu buka di PayPal.",
+  spBankHint: "BI-FAST kode 542, dari bank atau e-wallet mana pun.",
+  spCopy: "Salin nomor rekening", spNote: "Sukarela. Semua fitur tetap gratis untuk semua orang.",
+  clA: "Coba di", clB: "barang berikutnya.",
+  ftTrack: "0 pelacak di situs ini", ftHome: "Beranda", ftSupport: "Dukung", ftPrivacy: "Kebijakan privasi",
+
+  bPill: "Beta tertutup Android · Google Play", bTitle: "Ikut beta SnapSL",
+  bLead: "Bantu uji SnapSL di Android 8.0 ke atas sebelum rilis publik. Gratis, tanpa akun, tanpa watermark. Daftarnya sekitar satu menit.",
+  b1Tag: "LANGKAH 1", b1T: "Gabung Google Group", b1D: "Pakai akun Google yang sama dengan Play Store di HP-mu.", b1C: "Gabung Google Group",
+  b1N: "Daftar anggota hanya terlihat oleh pengelola grup. Grup ini hanya dipakai untuk akses uji Play Store.",
+  b2Tag: "LANGKAH 2", b2T: "Jadi penguji di Google Play", b2D: "Buka halaman uji dan ketuk Become a tester.", b2C: "Buka halaman uji",
+  b2N: "Kalau Google Play bilang uji belum tersedia, tunggu semenit lalu muat ulang.",
+  b3Tag: "LANGKAH 3", b3T: "Pasang dan jangan dihapus selama 14 hari",
+  b3D: "Google baru mengizinkan rilis publik setelah penguji memasang aplikasi 14 hari berturut-turut. Tetap terpasang adalah bantuan terbesar.",
+  b3C: "Unduh di Google Play",
+  b3N: "Ini tampilan Google Play setelah undanganmu aktif. Pemberitahuan developer testing itu wajar untuk akses awal.",
+  bTryT: "Yang bisa dicoba",
+  bTry1: "Foto satu barang, cek nama dan harga, lalu bagikan iklannya.",
+  bTry2: "Ubah sesuatu di iklan dengan tangan, lalu coba Poles atau Acak lagi.",
+  bTry3: "Catat satu keep, kirim tagihan, lalu tandai lunas.",
+  bTry4: "Lihat Hari ini dan Uang. Lalu nyalakan mode pesawat dan ulangi semuanya.",
+  bHelpT: "Masalah dan masukan",
+  bHelp1: "Muncul App not available? Browser dan aplikasi Play Store harus memakai akun Gmail yang sama dengan yang gabung ke Google Group.",
+  bHelp2: "Menemukan bug atau punya ide? Tulis ke", bHelp3: "Tipe HP dan tangkapan layar sangat membantu.",
+
+  yPill: "Berlaku Desember 2026", yTitle: "Kebijakan privasi SnapSL",
+  yMeta: "Untuk SnapSL di Android dan iOS (dev.dglabsai.snapsl).",
+  y1T: "1. Versi singkat",
+  y1D: "SnapSL jalan tanpa akun. Stok, pesanan, pembeli, untung, rekening dan QRIS tetap di HP-mu. Tidak pernah disimpan di server kami dan tidak pernah dijual. Saat kamu memakai AI, salinan kecil fotomu dan beberapa fakta barang keluar dari HP. Bagian 3 merinci semuanya.",
+  y2T: "2. Yang tetap di HP-mu",
+  y2a: "Stok, pesanan, pembeli dan penjualan: di database terenkripsi. Kuncinya ada di penyimpanan aman HP.",
+  y2b: "Foto, cutout, klip dan gaya tersimpan: di folder pribadi aplikasi, tidak ikut cadangan cloud.",
+  y2c: "Rekening: di penyimpanan aman HP. Gambar QRIS: di folder pribadi aplikasi. Keduanya hanya dibagikan saat kamu sendiri menyalin atau mengirimnya.",
+  y2d: "Suara yang kamu pilih untuk iklan video: dicampur di HP, tidak pernah dikirim.",
+  y2e: "Iklan jadi: disimpan di folder sementara dan dibersihkan setelah dibagikan.",
+  y3T: "3. Yang keluar dari HP, dan kapan",
+  yh1: "Apa", yh2: "Kapan", yh3: "Persisnya yang dikirim",
+  ya1: "Foto", ya2: "AI mengisi barang atau merancang iklan",
+  ya3: "Satu lembar berisi sampai 4 foto, atau sampai 16 frame dari klip, paling besar 1024 px, tanpa data lokasi dan kamera. Videonya sendiri tidak pernah keluar.",
+  yb1: "Satu foto", yb2: "Kamu mengetuk Latar baru",
+  yb3: "Foto itu, batas ukuran sama, plus nama barang, kategori, catatan singkatmu, dan tampilan yang kamu pilih beserta dua warnanya.",
+  yc1: "Desainmu sendiri", yc2: "Kamu minta SnapSL membaca gaya", yc3: "Sampai 3 gambar yang kamu pilih.",
+  yd1: "Fakta barang", yd2: "Setiap permintaan AI",
+  yd3: "Nama, kategori, harga, harga sebelumnya yang asli, jumlah, petunjuk singkatmu, jumlah terjual di kategori itu bulan ini, waktu tutup PO dan sisa slotnya, bahasa dan mata uangmu, serta tata letak dan gaya dari 5 iklan terakhirmu. Tidak pernah harga modal, caption atau tag.",
+  ye1: "Desain iklanmu", ye2: "Kamu mengetuk Poles, atau iklan punya bagian yang kamu tambah",
+  ye3: "Tata letak, gaya, alur dan tulisan di iklan, termasuk yang kamu ketik, plus apa yang kamu kunci dan seberapa jauh AI boleh mengubah. Gambar yang kamu tambah tidak pernah dikirim, hanya posisinya.",
+  yf1: "Nomor instalasi", yf2: "Setiap permintaan AI, dan saat aplikasi mengecek sisa jatah AI-mu (sekitar sekali sehari)",
+  yf3: "Angka acak buatan aplikasi untuk menghitung jatah mingguanmu. Server hanya menyimpan versi tersandinya (hash) di samping penghitung.",
+  yg1: "Cek aplikasi", yg2: "Setiap permintaan AI, dan saat aplikasi mengecek sisa jatah AI-mu (sekitar sekali sehari)",
+  yg3: "Token singkat yang diperiksa Google (Play Integrity) atau Apple (App Attest), untuk membuktikan permintaan datang dari aplikasi asli. Nilai cek sekali pakai dihapus dalam 180 detik. Di iPhone, kunci publik aplikasi disimpan agar permintaan berikutnya bisa diperiksa.",
+  y3N: "Pembeli, pesanan, penjualan, rekening dan QRIS tidak pernah ada dalam permintaan apa pun.",
+  y4T: "4. Siapa yang menangani permintaan AI",
+  y4a: "Server kami (snapsl-api.dglabs-ai.dev, di Cloudflare) memegang permintaan di memori hanya selama dijawab. Tidak menyimpan foto atau fakta barang, dan log-nya hanya berisi kode error.",
+  y4b: "Server meneruskan permintaan ke OpenRouter, yang mengirimnya ke model AI. Saat ini kami tidak memakai opsi tanpa-penyimpanan OpenRouter, karena model gambarnya tidak menyediakannya. Jadi ketentuan penyedia itu yang menentukan berapa lama mereka menyimpan yang diterimanya. Permintaan tidak membawa nama, akun atau lokasi.",
+  y5T: "5. Izin",
+  y5a: "Kamera: hanya saat kamu memotret atau merekam klip.",
+  y5b: "Mikrofon: hanya saat kamu merekam klip dengan suara.",
+  y5c: "Foto dan file: kamu memilihnya lewat pemilih sistem. SnapSL tidak bisa membaca sisa galerimu.",
+  y5e: "Simpan ke Foto (iPhone): hanya untuk menyimpan iklan yang kamu pilih. SnapSL tidak bisa membaca fotomu.",
+  y5d: "Internet: untuk AI, dan untuk mengecek jatah AI-mu.",
+  y6T: "6. Tanpa pelacakan",
+  y6D: "Tanpa analitik, tanpa ID iklan, tanpa perangkat lunak iklan, di aplikasi maupun di situs ini. Masukan adalah pesan yang kamu tulis dan kirim sendiri.",
+  y7T: "7. Hapus semuanya",
+  y7D: "Di Hari ini, ketuk foto tokomu untuk membuka Toko & pengaturan, lalu ketuk Hapus semua data saya. Database, foto, gaya, suara, data pembayaran tersimpan dan nomor instalasi terhapus dalam satu langkah. Server masih menyimpan versi tersandi nomor instalasi beserta penghitung mingguannya dan, di iPhone, kunci publik aplikasi. Isinya tidak memuat apa pun tentang kamu atau tokomu.",
+  y8T: "8. Kontak", y8D: "Pertanyaan atau permintaan soal datamu:",
 };
 
-const ASSET_VER = "20261215-9";
-
-const STUDIO_LOOKS = {
-  editorial: {
-    en: {
-      title: "Editorial",
-      tag: "Alabaster · Serif Depth",
-      desc: "Warm alabaster cyclorama with window-blind shadow caustics, Instrument Serif behind-subject typography, hairline inset frame, and crisp studio polish.",
-      lut: "Auto Studio · Crisp Tone",
-      beat: "Minimal House · Clean Orbit",
-    },
-    id: {
-      title: "Editorial",
-      tag: "Alabaster · Serif Depth",
-      desc: "Latar alabaster hangat dengan bayangan tirai, tipografi Instrument Serif di belakang produk, bingkai tipis, dan tone studio bersih.",
-      lut: "Auto Studio · Tone Bersih",
-      beat: "Minimal House · Clean Orbit",
-    },
-  },
-  streetDrop: {
-    en: {
-      title: "Street Drop",
-      tag: "Obsidian · Mint Rim Light",
-      desc: "Obsidian concrete spotlight with halftone matrix, condensed Anton behind-subject headlines, neon-mint rim light, floor reflection, and Code-128 barcode tag.",
-      lut: "Street Contrast · +Rim Light",
-      beat: "Street Phonk · Snap Drop",
-    },
-    id: {
-      title: "Street Drop",
-      tag: "Obsidian · Mint Rim Light",
-      desc: "Lampu sorot beton gelap dengan matriks halftone, huruf Anton di belakang produk, rim light mint, pantulan lantai, dan tag barcode Code-128.",
-      lut: "Street Contrast · +Rim Light",
-      beat: "Street Phonk · Snap Drop",
-    },
-  },
-  y2kChrome: {
-    en: {
-      title: "Y2K Chrome",
-      tag: "Iridescent Grid · Starburst",
-      desc: "Liquid-chrome mesh, perspective grid, bold Syne behind-subject type, starburst price seal, and a repeating marquee ticker built for thrift & streetwear drops.",
-      lut: "Velvia Pop · +Grain",
-      beat: "Y2K Hyper · Whip-Zoom",
-    },
-    id: {
-      title: "Y2K Chrome",
-      tag: "Grid Iridescent · Starburst",
-      desc: "Mesh liquid-chrome, grid perspektif, tipografi Syne di belakang produk, segel harga starburst, dan marquee berjalan yang pas buat drop thrift & streetwear.",
-      lut: "Velvia Pop · +Grain",
-      beat: "Y2K Hyper · Whip-Zoom",
-    },
-  },
-  film35mm: {
-    en: {
-      title: "35mm Film",
-      tag: "Sprocket Rails · Halation",
-      desc: "Darkroom backdrop, 35mm sprocket rails, orange Kodak-style timestamp & 01A frame counter, Disposable Flash LUT, film grain, and warm analog light leak.",
-      lut: "Disposable Flash · +Halation",
-      beat: "Lo-Fi Velvet · Light-Leak",
-    },
-    id: {
-      title: "35mm Film",
-      tag: "Sprocket · Halation Hangat",
-      desc: "Latar ruang gelap, bingkai rol film 35mm, cap tanggal oranye & nomor frame 01A, LUT Disposable Flash, grain organik, dan light leak hangat.",
-      lut: "Disposable Flash · +Halation",
-      beat: "Lo-Fi Velvet · Light-Leak",
-    },
-  },
-  softLuxury: {
-    en: {
-      title: "Soft Luxury",
-      tag: "Travertine · Botanical Shadow",
-      desc: "Sunlit travertine glow with soft botanical shadows, Instrument Serif italic display, arch photo window, frosted glass price pill, and Portra 400 warmth.",
-      lut: "Portra 400 · Warm Glow",
-      beat: "Lo-Fi Velvet · Luxury Slow-Mo",
-    },
-    id: {
-      title: "Soft Luxury",
-      tag: "Travertine · Bayangan Daun",
-      desc: "Cahaya travertine hangat dengan bayangan daun lembut, serif miring Instrument Serif, bingkai lengkung, pil harga kaca buram, dan warna Portra 400.",
-      lut: "Portra 400 · Hangat",
-      beat: "Lo-Fi Velvet · Luxury Slow-Mo",
-    },
-  },
-  cyberBrutal: {
-    en: {
-      title: "Cyber Brutal",
-      tag: "Swiss Grid · Thermal Receipt",
-      desc: "Swiss neo-brutalist grid with hard-shadow offset blocks, Syne + JetBrains Mono thermal receipt spec block, and punchy high-saturation color.",
-      lut: "Velvia Pop · High Contrast",
-      beat: "Y2K Hyper · Glitch RGB",
-    },
-    id: {
-      title: "Cyber Brutal",
-      tag: "Grid Swiss · Struk Thermal",
-      desc: "Grid neo-brutalist Swiss dengan blok bayangan tegas, blok spesifikasi ala struk thermal Syne + JetBrains Mono, dan warna kontras tinggi.",
-      lut: "Velvia Pop · Kontras Tinggi",
-      beat: "Y2K Hyper · Glitch RGB",
-    },
-  },
-  packshot: {
-    en: {
-      title: "Packshot",
-      tag: "Studio Sweep · Plinth",
-      desc: "Clean cyclorama studio sweep, subtle pedestal plinth, dual grounding shadows + floor reflection, and ultra-clean typography for marketplace catalogs.",
-      lut: "Clean Daylight · True Color",
-      beat: "Minimal House · Clean Orbit",
-    },
-    id: {
-      title: "Packshot",
-      tag: "Studio Sweep · Plinth",
-      desc: "Latar cyclorama studio bersih, alas pedestal rapi, bayangan ganda + pantulan lantai, dan tipografi minimalis siap masuk katalog marketplace.",
-      lut: "Clean Daylight · Warna Asli",
-      beat: "Minimal House · Clean Orbit",
-    },
-  },
-};
-
-const JOURNEY_STEPS = [
-  {
-    src: `/assets/screens/01-snap.png?v=${ASSET_VER}`,
-    en: {
-      alt: "SnapSL Snap and Auto-Tag screen",
-      caption: "01 / SNAP & AUTO-TAG — ON-DEVICE CUTOUT",
-    },
-    id: {
-      alt: "Layar Foto & Auto-Tag SnapSL",
-      caption: "01 / FOTO & AUTO-TAG — CUTOUT DI HP",
-    },
-  },
-  {
-    src: `/assets/screens/02-studio.png?v=${ASSET_VER}`,
-    en: {
-      alt: "SnapSL Pro Photo & Video Ad Studio screen",
-      caption: "02 / PRO AD STUDIO — 5 FORMATS, 3-SLIDE CAROUSEL & VOICEOVER VIDEO",
-    },
-    id: {
-      alt: "Layar Pro Photo & Video Ad Studio SnapSL",
-      caption: "02 / PRO AD STUDIO — 5 FORMAT, CAROUSEL 3 SLIDE & VIDEO VOICEOVER",
-    },
-  },
-  {
-    src: `/assets/screens/03-stock.png?v=${ASSET_VER}`,
-    en: {
-      alt: "SnapSL My Stock screen",
-      caption: "03 / MY STOCK — MULTI-QTY, SEARCH & 14D NUDGES",
-    },
-    id: {
-      alt: "Layar Stok Saya SnapSL",
-      caption: "03 / STOK SAYA — MULTI-STOK & PENGINGAT 14 HARI",
-    },
-  },
-  {
-    src: `/assets/screens/04-quicksale.png?v=${ASSET_VER}`,
-    en: {
-      alt: "SnapSL Quick Sale screen",
-      caption: "04 / QUICK SALE — QRIS & READY WHATSAPP INVOICE",
-    },
-    id: {
-      alt: "Layar Catat Terjual SnapSL",
-      caption: "04 / CATAT TERJUAL — QRIS & INVOICE WHATSAPP",
-    },
-  },
-  {
-    src: `/assets/screens/05-profit.png?v=${ASSET_VER}`,
-    en: {
-      alt: "SnapSL My Profit screen",
-      caption: "05 / MY PROFIT — REAL NET PROFIT & SPARKLINE",
-    },
-    id: {
-      alt: "Layar Cuan Saya SnapSL",
-      caption: "05 / CUAN SAYA — UNTUNG BERSIH & GRAFIK",
-    },
-  },
+/* Content that script draws, in both languages. */
+const ADS = [
+  { key: "food", en: ["Food and drinks", "Pre-order with slots left"], id: ["Makanan & minuman", "PO dengan sisa slot"] },
+  { key: "fashion", en: ["Fashion", "A real price drop"], id: ["Fashion", "Turun harga asli"] },
+  { key: "beauty", en: ["Beauty", "Sealed, BPOM listed"], id: ["Kecantikan", "Segel, terdaftar BPOM"] },
+  { key: "phones", en: ["Phones", "Specs pinned on the photo"], id: ["HP", "Spek ditempel di foto"] },
+  { key: "sneakers", en: ["Sneakers", "Size and price first"], id: ["Sneakers", "Ukuran dan harga dulu"] },
+  { key: "handmade", en: ["Handmade", "Calm and simple"], id: ["Handmade", "Tenang dan sederhana"] },
+  { key: "home", en: ["Home", "Works without a cutout"], id: ["Rumah", "Jalan tanpa cutout"] },
+  { key: "kpop", en: ["K-pop cards", "Rare card, first come"], id: ["Kartu K-pop", "Kartu langka, siapa cepat"] },
+  { key: "bag", en: ["Anything else", "New in, with a long name"], id: ["Lainnya", "Baru masuk, nama panjang"] },
 ];
 
-(function initSite() {
-  const page = document.body.getAttribute("data-page") || "home";
-  const pageCopy = SITE_COPY[page] || SITE_COPY.home;
-  let currentLang = "en";
-  let currentLook = "y2kChrome";
-  let currentStep = 0;
-  let currentSupportTab = "paypal";
-  let supportTabManuallySelected = false;
-  let supportCopyTimer = null;
+const STEP_SHOTS = [
+  ["/assets/screens/today.jpg?v=20261218-1", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261218-1", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
+  ["/assets/screens/share.jpg?v=20261218-1", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
+];
 
-  function renderSupportTab(tab) {
-    currentSupportTab = tab === "bank" ? "bank" : "paypal";
-    const paypalPanel = document.getElementById("supportPaypalPanel");
-    const bankPanel = document.getElementById("supportBankPanel");
-    if (paypalPanel) paypalPanel.hidden = currentSupportTab !== "paypal";
-    if (bankPanel) bankPanel.hidden = currentSupportTab !== "bank";
-    document.querySelectorAll("[data-support-tab]").forEach((btn) => {
-      btn.classList.toggle(
-        "active",
-        btn.getAttribute("data-support-tab") === currentSupportTab
-      );
-    });
-  }
+const STAGES = {
+  en: [
+    { tag: "Keep · held until Sat 21:00", tone: "warn", next: "Send the invoice",
+      note: "Dita said keep first. The jacket is held for her, so nobody else can take it.",
+      lines: [["Work jacket", "Rp 340.000"], ["Shipping, buyer pays", "Rp 12.500"], ["Total", "Rp 352.500", "total"]] },
+    { tag: "Invoice sent", tone: "", next: "Buyer paid a DP",
+      note: "One tap sends the invoice on WhatsApp, with your saved bank details or QRIS.",
+      lines: [["Work jacket", "Rp 340.000"], ["Shipping, buyer pays", "Rp 12.500"], ["Total", "Rp 352.500", "total"]] },
+    { tag: "DP paid · Rp 252.500 to go", tone: "warn", next: "Mark it paid",
+      note: "Today keeps the rest in front of you until it arrives.",
+      lines: [["Total", "Rp 352.500"], ["DP paid", "− Rp 100.000"], ["Still to pay", "Rp 252.500", "total"]] },
+    { tag: "Paid", tone: "good", next: "",
+      note: "The sale is written down. Shipping went to the courier, so it is not counted as profit.",
+      lines: [["Sold price", "Rp 340.000"], ["Your cost", "− Rp 180.000"], ["Net profit", "+ Rp 160.000", "profit"]] },
+  ],
+  id: [
+    { tag: "Keep · ditahan sampai Sab 21:00", tone: "warn", next: "Kirim tagihan",
+      note: "Dita keep duluan. Jaketnya ditahan untuk dia, jadi tidak bisa diambil orang lain.",
+      lines: [["Jaket kerja", "Rp 340.000"], ["Ongkir, dibayar pembeli", "Rp 12.500"], ["Total", "Rp 352.500", "total"]] },
+    { tag: "Tagihan terkirim", tone: "", next: "Pembeli bayar DP",
+      note: "Satu ketukan mengirim tagihan lewat WhatsApp, lengkap dengan rekening atau QRIS-mu.",
+      lines: [["Jaket kerja", "Rp 340.000"], ["Ongkir, dibayar pembeli", "Rp 12.500"], ["Total", "Rp 352.500", "total"]] },
+    { tag: "DP masuk · kurang Rp 252.500", tone: "warn", next: "Tandai lunas",
+      note: "Hari ini terus menampilkan sisanya sampai dibayar.",
+      lines: [["Total", "Rp 352.500"], ["DP masuk", "− Rp 100.000"], ["Sisa bayar", "Rp 252.500", "total"]] },
+    { tag: "Lunas", tone: "good", next: "",
+      note: "Penjualan tercatat. Ongkir diteruskan ke kurir, jadi tidak dihitung sebagai untung.",
+      lines: [["Harga jual", "Rp 340.000"], ["Modalmu", "− Rp 180.000"], ["Untung bersih", "+ Rp 160.000", "profit"]] },
+  ],
+};
 
-  function applyTheme(theme) {
-    if (theme === "light") {
-      document.documentElement.setAttribute("data-theme", "light");
-    } else {
-      document.documentElement.removeAttribute("data-theme");
-    }
-    document.querySelectorAll(".theme-btn").forEach((btn) => {
-      btn.textContent = theme === "light" ? "🌙" : "☀️";
-      btn.setAttribute(
-        "aria-label",
-        theme === "light" ? "Switch to Dark mode" : "Switch to Light mode"
-      );
-    });
-  }
+/* Each row: job, with AI, without AI, and whether the job is lost without AI. */
+const AI_ROWS = {
+  en: [
+    ["Name, category, price idea", "AI reads your photos and fills them in.", "You type the name and price. The phone fills in the rest.", false],
+    ["The ad", "Planned by AI from your photos.", "Planned on your phone. An ad always comes out.", false],
+    ["Cutout, video, slides, music", "Made on your phone.", "Made on your phone.", false],
+    ["Editing by hand, Remix", "On your phone.", "On your phone.", false],
+    ["Enhance", "AI suggests changes. You pick.", "Rests until AI is back. Remix and editing by hand still work.", true],
+    ["New scene", "7 a week, 3 a day at most.", "Rests until AI is back. Your real photo is used.", true],
+    ["Orders, stock, money", "On your phone.", "On your phone.", false],
+  ],
+  id: [
+    ["Nama, kategori, saran harga", "AI membaca fotomu dan mengisinya.", "Kamu ketik nama dan harga. HP mengisi sisanya.", false],
+    ["Iklannya", "Dirancang AI dari fotomu.", "Dirancang di HP-mu. Iklan selalu jadi.", false],
+    ["Cutout, video, slide, musik", "Dibuat di HP-mu.", "Dibuat di HP-mu.", false],
+    ["Edit dengan tangan, Acak lagi", "Di HP-mu.", "Di HP-mu.", false],
+    ["Poles", "AI memberi saran. Kamu yang memilih.", "Istirahat sampai AI kembali. Acak lagi dan edit tangan tetap jalan.", true],
+    ["Latar baru", "7 seminggu, paling banyak 3 sehari.", "Istirahat sampai AI kembali. Foto aslimu yang dipakai.", true],
+    ["Pesanan, stok, uang", "Di HP-mu.", "Di HP-mu.", false],
+  ],
+};
 
-  function renderStudioLook(lookKey) {
-    const spec = STUDIO_LOOKS[lookKey];
-    if (!spec) return;
-    currentLook = lookKey;
-    const copy = spec[currentLang] || spec.en;
+const UI = {
+  en: { light: "Light", dark: "Dark", copied: "Copied", copyFail: "Select the number to copy it" },
+  id: { light: "Terang", dark: "Gelap", copied: "Tersalin", copyFail: "Pilih nomornya untuk menyalin" },
+};
 
-    const imgEl = document.getElementById("studioPreviewImg");
-    if (imgEl) {
-      imgEl.src = `/assets/looks/${lookKey}.png?v=${ASSET_VER}`;
-      imgEl.alt = `SnapSL Pro Ad Studio ${copy.title} theme export`;
-    }
+const ASSET_VER = "20261218-1";
+const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0 };
+const $ = (id) => document.getElementById(id);
+const all = (sel) => Array.from(document.querySelectorAll(sel));
+const on = (id, type, fn) => { const el = $(id); if (el) el.addEventListener(type, fn); };
 
-    const setText = (id, value) => {
-      const el = document.getElementById(id);
-      if (el) el.textContent = value;
-    };
+/* English is whatever the HTML shipped with. */
+const EN = {};
+all("[data-i18n]").forEach((el) => { EN[el.dataset.i18n] = el.textContent; });
 
-    setText("studioLookTitle", copy.title);
-    setText("studioLookBadge", copy.tag);
-    setText("studioLookDesc", copy.desc);
-    setText("studioLutValue", copy.lut);
-    setText("studioBeatValue", copy.beat);
+function setPressed(sel, attr, value) {
+  all(sel).forEach((b) => b.setAttribute("aria-pressed", String(b.getAttribute(attr) === String(value))));
+}
 
-    document.querySelectorAll("[data-look-btn]").forEach((btn) => {
-      btn.classList.toggle("active", btn.getAttribute("data-look-btn") === lookKey);
-    });
-  }
+function renderText() {
+  const dict = state.lang === "id" ? ID : EN;
+  document.documentElement.lang = state.lang;
+  all("[data-i18n]").forEach((el) => {
+    const k = el.dataset.i18n;
+    el.textContent = dict[k] || EN[k];
+  });
+  setPressed("[data-lang]", "data-lang", state.lang);
+}
 
-  function renderJourneyStep(index) {
-    const step = JOURNEY_STEPS[index];
-    if (!step) return;
-    currentStep = index;
-    const copy = step[currentLang] || step.en;
+function renderTheme() {
+  const dark = getComputedStyle(document.documentElement).colorScheme.includes("dark");
+  $("themeBtn").textContent = dark ? UI[state.lang].light : UI[state.lang].dark;
+}
 
-    const imgEl = document.getElementById("storyboardImg");
-    if (imgEl) {
-      imgEl.src = step.src;
-      imgEl.alt = copy.alt;
-    }
+function renderStep() {
+  if (!$("stepImg")) return;
+  setPressed("[data-step]", "data-step", state.step);
+  $("stepImg").src = STEP_SHOTS[state.step][0];
+  $("stepImg").alt = STEP_SHOTS[state.step][1];
+}
 
-    const capEl = document.getElementById("storyboardCaption");
-    if (capEl) capEl.textContent = copy.caption;
+function renderAds() {
+  if (!$("adsTrack")) return;
+  const chips = $("adChips");
+  const track = $("adsTrack");
+  chips.textContent = "";
+  track.textContent = "";
+  ADS.forEach((ad, i) => {
+    const [kind, what] = ad[state.lang];
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.textContent = kind;
+    chip.setAttribute("aria-pressed", String(i === state.ad));
+    chip.addEventListener("click", () => goAd(i));
+    chips.appendChild(chip);
 
-    document.querySelectorAll("[data-step-btn]").forEach((btn) => {
-      btn.classList.toggle(
-        "active",
-        Number(btn.getAttribute("data-step-btn")) === index
-      );
-    });
-  }
+    const fig = document.createElement("figure");
+    fig.className = "ad-card";
+    const img = document.createElement("img");
+    img.src = `/assets/ads/${ad.key}.png?v=${ASSET_VER}`;
+    img.alt = `${kind}: ${what}`;
+    img.loading = "lazy";
+    const cap = document.createElement("figcaption");
+    const b = document.createElement("strong");
+    b.textContent = kind;
+    const s = document.createElement("span");
+    s.textContent = what;
+    cap.append(b, s);
+    fig.append(img, cap);
+    track.appendChild(fig);
+  });
+}
 
-  function applyLang(lang) {
-    currentLang = lang === "id" ? "id" : "en";
-    const dict = pageCopy[currentLang] || pageCopy.en;
-    document.documentElement.lang = currentLang;
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.getAttribute("data-i18n");
-      if (dict[key]) el.textContent = dict[key];
-    });
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
-    });
-    renderStudioLook(currentLook);
-    renderJourneyStep(currentStep);
-    if (!supportTabManuallySelected) {
-      renderSupportTab(currentLang === "id" ? "bank" : "paypal");
-    }
-  }
+function goAd(i) {
+  if (!$("adsTrack")) return;
+  state.ad = Math.max(0, Math.min(ADS.length - 1, i));
+  const track = $("adsTrack");
+  const card = track.children[state.ad];
+  if (card) track.scrollTo({ left: card.offsetLeft - track.offsetLeft, behavior: "smooth" });
+  Array.from($("adChips").children).forEach((c, n) => c.setAttribute("aria-pressed", String(n === state.ad)));
+}
 
-  let savedTheme = null;
+function renderOrder() {
+  if (!$("ordTag")) return;
+  const st = STAGES[state.lang][state.stage];
+  all("#track button").forEach((b) => {
+    const n = Number(b.dataset.stage);
+    b.setAttribute("aria-pressed", String(n === state.stage));
+    b.classList.toggle("done", n < state.stage);
+  });
+  const tag = $("ordTag");
+  tag.textContent = st.tag;
+  tag.className = "tag" + (st.tone ? " " + st.tone : "");
+  const lines = $("ordLines");
+  lines.textContent = "";
+  st.lines.forEach(([label, value, kind]) => {
+    const row = document.createElement("div");
+    row.className = "line" + (kind ? " " + kind : "");
+    const a = document.createElement("span");
+    a.textContent = label;
+    const b = document.createElement("span");
+    b.textContent = value;
+    row.append(a, b);
+    lines.appendChild(row);
+  });
+  $("ordNote").textContent = st.note;
+  $("ordNext").textContent = st.next;
+  $("ordNext").hidden = !st.next;
+  $("ordReset").hidden = state.stage === 0;
+}
+
+function renderAi() {
+  if (!$("aiTable")) return;
+  setPressed("[data-ai]", "data-ai", state.ai);
+  const table = $("aiTable");
+  table.textContent = "";
+  AI_ROWS[state.lang].forEach(([job, on, off, lost]) => {
+    const row = document.createElement("div");
+    row.className = "ai-row" + (state.ai === "off" && lost ? " off" : "");
+    const b = document.createElement("b");
+    b.textContent = job;
+    const s = document.createElement("span");
+    s.textContent = state.ai === "on" ? on : off;
+    row.append(b, s);
+    table.appendChild(row);
+  });
+}
+
+function renderAll() {
+  renderText();
+  renderTheme();
+  renderStep();
+  renderAds();
+  renderOrder();
+  renderAi();
+}
+
+all("[data-lang]").forEach((b) => b.addEventListener("click", () => {
+  state.lang = b.dataset.lang;
+  try { localStorage.setItem("snapsl-lang", state.lang); } catch (_) { /* storage may be off */ }
+  renderAll();
+}));
+
+$("themeBtn").addEventListener("click", () => {
+  const dark = getComputedStyle(document.documentElement).colorScheme.includes("dark");
+  const next = dark ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", next);
+  try { localStorage.setItem("snapsl-theme", next); } catch (_) { /* storage may be off */ }
+  renderTheme();
+});
+
+all("[data-step]").forEach((b) => b.addEventListener("click", () => { state.step = Number(b.dataset.step); renderStep(); }));
+all("#track button").forEach((b) => b.addEventListener("click", () => { state.stage = Number(b.dataset.stage); renderOrder(); }));
+on("ordNext", "click", () => {
+  state.stage = Math.min(3, state.stage + 1);
+  renderOrder();
+  if (state.stage === 3) $("ordReset").focus();
+});
+on("ordReset", "click", () => { state.stage = 0; renderOrder(); });
+all("[data-ai]").forEach((b) => b.addEventListener("click", () => { state.ai = b.dataset.ai; renderAi(); }));
+on("adsPrev", "click", () => goAd(state.ad - 1));
+on("adsNext", "click", () => goAd(state.ad + 1));
+/* Keep the pressed chip and Next/Previous in step when the strip is swiped by hand. */
+let adScrollTimer = null;
+on("adsTrack", "scroll", () => {
+  clearTimeout(adScrollTimer);
+  adScrollTimer = setTimeout(() => {
+    const track = $("adsTrack");
+    const cards = Array.from(track.children);
+    if (!cards.length) return;
+    const at = track.scrollLeft + track.offsetLeft;
+    let best = 0;
+    cards.forEach((c, n) => { if (Math.abs(c.offsetLeft - at) < Math.abs(cards[best].offsetLeft - at)) best = n; });
+    state.ad = best;
+    Array.from($("adChips").children).forEach((c, n) => c.setAttribute("aria-pressed", String(n === best)));
+  }, 120);
+});
+on("adsTrack", "keydown", (e) => {
+  if (e.key === "ArrowRight") { e.preventDefault(); goAd(state.ad + 1); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); goAd(state.ad - 1); }
+});
+
+on("copyAcct", "click", async () => {
+  const btn = $("copyAcct");
+  const label = (state.lang === "id" ? ID : EN).spCopy;
   try {
-    savedTheme = localStorage.getItem("snapsl-theme");
+    await navigator.clipboard.writeText($("acct").textContent.replace(/\s/g, ""));
+    btn.textContent = UI[state.lang].copied;
   } catch (_) {
-    savedTheme = null;
+    btn.textContent = UI[state.lang].copyFail;
   }
-  const prefersLight =
-    window.matchMedia &&
-    window.matchMedia("(prefers-color-scheme: light)").matches;
-  applyTheme(savedTheme || (prefersLight ? "light" : "dark"));
+  setTimeout(() => { btn.textContent = label; }, 1800);
+});
 
-  document.querySelectorAll(".theme-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const next =
-        document.documentElement.getAttribute("data-theme") === "light"
-          ? "dark"
-          : "light";
-      applyTheme(next);
-      try {
-        localStorage.setItem("snapsl-theme", next);
-      } catch (_) {
-        // Ignore storage restrictions
-      }
-    });
-  });
+try {
+  if (localStorage.getItem("snapsl-lang") === "id") state.lang = "id";
+} catch (_) { /* storage may be off */ }
 
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      applyLang(btn.getAttribute("data-lang"));
-    });
-  });
-
-  document.querySelectorAll("[data-look-btn]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      renderStudioLook(btn.getAttribute("data-look-btn"));
-    });
-  });
-
-  document.querySelectorAll("[data-step-btn]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      renderJourneyStep(Number(btn.getAttribute("data-step-btn")));
-    });
-  });
-
-  document.querySelectorAll("[data-support-tab]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      supportTabManuallySelected = true;
-      renderSupportTab(btn.getAttribute("data-support-tab"));
-    });
-  });
-
-  const supportCopyBtn = document.getElementById("supportCopyBtn");
-  if (supportCopyBtn) {
-    supportCopyBtn.addEventListener("click", async () => {
-      const account = "505748480534";
-      let copied = false;
-      try {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          await navigator.clipboard.writeText(account);
-          copied = true;
-        }
-      } catch (_) {
-        copied = false;
-      }
-      if (!copied) {
-        const tmp = document.createElement("textarea");
-        tmp.value = account;
-        tmp.setAttribute("readonly", "");
-        tmp.style.position = "fixed";
-        tmp.style.opacity = "0";
-        document.body.appendChild(tmp);
-        tmp.select();
-        try {
-          document.execCommand("copy");
-        } catch (_) {
-          // Ignore clipboard errors
-        }
-        document.body.removeChild(tmp);
-      }
-      const dict = pageCopy[currentLang] || pageCopy.en;
-      supportCopyBtn.textContent = `✓ ${dict.supportCopied || "Copied!"}`;
-      if (supportCopyTimer) clearTimeout(supportCopyTimer);
-      supportCopyTimer = setTimeout(() => {
-        const activeDict = pageCopy[currentLang] || pageCopy.en;
-        supportCopyBtn.textContent =
-          activeDict.supportCopyBtn || "Copy Account Number";
-      }, 2000);
-    });
-  }
-
-  if (navigator.language && navigator.language.toLowerCase().startsWith("id")) {
-    applyLang("id");
-  } else {
-    applyLang("en");
-  }
-
-  const yearEl = document.getElementById("year");
-  if (yearEl) {
-    yearEl.textContent = String(new Date().getFullYear());
-  }
-})();
+renderAll();
