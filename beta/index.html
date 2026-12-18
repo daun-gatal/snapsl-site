@@ -5,146 +5,92 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
-  <title>Join Closed Beta — SnapSL</title>
-  <meta name="description" content="Join the SnapSL Android Closed Beta on Google Play. 3 quick steps: join the tester Google Group, accept the Play Store opt-in, and try SnapSL free with zero login and zero watermark." />
-  <meta property="og:title" content="Join the SnapSL Android Closed Beta" />
-  <meta property="og:description" content="Help test SnapSL on Android (free, no login, zero watermark). Join the Google Group, opt in on Google Play, and install in 30 seconds." />
+  <title>Join the SnapSL beta</title>
+  <meta name="description" content="Help test SnapSL on Android before the public launch. Free, no account, no watermark." />
+  <meta property="og:title" content="Join the SnapSL beta" />
+  <meta property="og:description" content="Help test SnapSL on Android before the public launch. Free, no account, no watermark." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://snapsl.dglabs-ai.dev/beta" />
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=20261216-2" />
+  <link rel="stylesheet" href="/styles.css?v=20261218-1" />
+  <script src="/theme.js?v=20261218-1"></script>
 </head>
 <body data-page="beta">
-  <header class="nav-wrap">
-    <div class="nav-bar">
-      <a class="brand" href="/">
-        <img src="/assets/app-icon.png" alt="SnapSL icon" />
-        <span>SnapSL</span>
-      </a>
+  <header class="nav">
+    <div class="container nav-bar">
+      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261218-1" alt="" /><span>SnapSL</span></a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="/" data-i18n="navHome">Home</a>
-        <a class="active" href="/beta" data-i18n="navBeta">Join Beta</a>
-        <a class="hide-sm" href="/#support" data-i18n="navSupport">Support</a>
-        <a href="/privacy" data-i18n="navPrivacy">Privacy</a>
-        <div class="nav-controls">
-          <button class="theme-btn" type="button" aria-label="Toggle Light or Dark theme" title="Toggle theme">☀️</button>
-          <div class="lang-switch" role="group" aria-label="Language">
-            <button class="lang-btn active" type="button" data-lang="en">EN</button>
-            <button class="lang-btn" type="button" data-lang="id">ID</button>
-          </div>
+        <a class="hide-sm" href="/#how" data-i18n="navHow">How it works</a>
+        <a class="hide-sm" href="/#ads" data-i18n="navAds">Ads</a>
+        <a class="hide-sm" href="/#orders" data-i18n="navOrders">Orders</a>
+        <a class="hide-sm" href="/#free" data-i18n="navFree">Free</a>
+        <a class="hide-sm" href="/privacy" data-i18n="navPrivacy">Privacy</a>
+        <a class="nav-cta" href="/beta" aria-current="page" data-i18n="navBeta">Join beta</a>
+        <button class="theme-btn" type="button" id="themeBtn">Dark</button>
+        <div class="seg" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
         </div>
       </nav>
     </div>
   </header>
 
-  <main class="doc-wrap">
-    <div class="doc-hero">
-      <div class="eyebrow-pill">
-        <span class="eyebrow-dot" aria-hidden="true"></span>
-        <span data-i18n="badge">ANDROID CLOSED BETA · GOOGLE PLAY</span>
-      </div>
-      <h1 data-i18n="title">Join the SnapSL Closed Beta</h1>
-      <p class="doc-meta" data-i18n="lead">
-        Help test SnapSL on Android 8.0+ before public launch. 100% free, no account login, zero watermarks — onboarding takes ~30 seconds.
-      </p>
+  <main class="doc">
+    <span class="pill" data-i18n="bPill">Android closed beta · Google Play</span>
+    <h1 data-i18n="bTitle">Join the SnapSL beta</h1>
+    <p class="meta" data-i18n="bLead">Help test SnapSL on Android 8.0 and newer before the public launch. Free, no account, no watermark. Joining takes about a minute.</p>
+
+    <div class="card">
+      <span class="step-tag" data-i18n="b1Tag">STEP 1</span>
+      <h2 data-i18n="b1T">Join the Google Group</h2>
+      <p data-i18n="b1D">Use the same Google account that is signed in to the Play Store on your phone.</p>
+      <p><a class="btn btn-primary btn-small" href="https://groups.google.com/g/snapsl-tester" target="_blank" rel="noopener noreferrer" data-i18n="b1C">Join the Google Group</a></p>
+      <p class="note" data-i18n="b1N">Only the group managers can see the member list. The group is used for Play Store test access and nothing else.</p>
     </div>
-
-    <section class="beta-steps" aria-label="3 steps to join the SnapSL Closed Beta">
-      <article class="doc-card beta-step-card">
-        <div class="beta-step-head">
-          <span class="beta-step-num" data-i18n="s1Tag">STEP 01</span>
-          <h2 data-i18n="s1Title">Join the Google Group</h2>
-        </div>
-        <p data-i18n="s1Desc">
-          Join the official SnapSL tester group using the exact same Google account signed into your phone's Google Play Store.
-        </p>
-        <div class="beta-step-actions">
-          <a class="btn btn-primary" href="https://groups.google.com/g/snapsl-tester" target="_blank" rel="noopener noreferrer" data-i18n="s1Cta">1. Join Google Group →</a>
-        </div>
-        <p class="beta-step-note" data-i18n="s1Note">
-          Your email stays private — member lists are visible only to group managers, and the group is used strictly for Play Store testing access.
-        </p>
-      </article>
-
-      <article class="doc-card beta-step-card">
-        <div class="beta-step-head">
-          <span class="beta-step-num" data-i18n="s2Tag">STEP 02</span>
-          <h2 data-i18n="s2Title">Accept the Play Store Beta Invite</h2>
-        </div>
-        <p data-i18n="s2Desc">
-          Open the Google Play testing opt-in page and tap "Become a tester" to link your account to the closed testing track.
-        </p>
-        <div class="beta-step-actions">
-          <a class="btn btn-secondary" href="https://play.google.com/apps/testing/dev.dglabsai.snapsl" target="_blank" rel="noopener noreferrer" data-i18n="s2Cta">2. Opt In on Google Play →</a>
-        </div>
-        <p class="beta-step-note" data-i18n="s2Note">
-          If Google Play says the test isn't available yet right after Step 01, wait ~1 minute and refresh the opt-in page.
-        </p>
-      </article>
-
-      <article class="doc-card beta-step-card beta-step-card-ready">
-        <div class="beta-step-content">
-          <div class="beta-step-head">
-            <span class="beta-step-num" data-i18n="s3Tag">STEP 03</span>
-            <h2 data-i18n="s3Title">Install &amp; Try SnapSL for 14 Days</h2>
-          </div>
-          <p data-i18n="s3Desc">
-            Download SnapSL from Google Play and keep it installed for at least 14 consecutive days to help us qualify for public release.
-          </p>
-          <div class="beta-step-actions">
-            <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=dev.dglabsai.snapsl" target="_blank" rel="noopener noreferrer" data-i18n="s3Cta">3. Download on Google Play →</a>
-          </div>
-          <p class="beta-step-note" data-i18n="s3Note">
-            When ready, Google Play shows "SnapSL: Reseller Studio (Internal Early Access)" with the Install button (~13 MB). Google's "developer testing" notice is standard for Play Store early access.
-          </p>
-        </div>
-
-        <figure class="beta-ready-preview">
-          <span class="beta-ready-badge" data-i18n="s3PreviewLabel">READY TO INSTALL ON GOOGLE PLAY</span>
-          <div class="beta-ready-frame">
-            <img src="/assets/play-store-ready.jpg?v=20261216-2" alt="Google Play Store showing SnapSL: Reseller Studio (Internal Early Access) ready to install" width="1080" height="1201" loading="lazy" />
-          </div>
-          <figcaption class="beta-ready-caption" data-i18n="s3PreviewCaption">
-            What you'll see in Google Play once your tester invite is active.
-          </figcaption>
-        </figure>
-      </article>
-    </section>
-
-    <section class="doc-card">
-      <h2 data-i18n="tryTitle">What to Try (Quick Checklist)</h2>
+    <div class="card">
+      <span class="step-tag" data-i18n="b2Tag">STEP 2</span>
+      <h2 data-i18n="b2T">Become a tester on Google Play</h2>
+      <p data-i18n="b2D">Open the test page and tap Become a tester.</p>
+      <p><a class="btn btn-secondary btn-small" href="https://play.google.com/apps/testing/dev.dglabsai.snapsl" target="_blank" rel="noopener noreferrer" data-i18n="b2C">Open the test page</a></p>
+      <p class="note" data-i18n="b2N">If Google Play says the test is not available yet, wait a minute and reload the page.</p>
+    </div>
+    <div class="card">
+      <span class="step-tag" data-i18n="b3Tag">STEP 3</span>
+      <h2 data-i18n="b3T">Install it and keep it for 14 days</h2>
+      <p data-i18n="b3D">Google only lets an app launch publicly after testers have kept it installed for 14 days in a row. Staying installed is the biggest help.</p>
+      <p><a class="btn btn-secondary btn-small" href="https://play.google.com/store/apps/details?id=dev.dglabsai.snapsl" target="_blank" rel="noopener noreferrer" data-i18n="b3C">Get it on Google Play</a></p>
+      <img class="play-shot" src="/assets/play-store-ready.jpg?v=20261218-1" alt="Google Play showing SnapSL: Reseller Studio (Internal Early Access) with an Install button" loading="lazy" />
+      <p class="note" data-i18n="b3N">This is what Google Play shows once your invite is active. The developer testing notice is normal for early access.</p>
+    </div>
+    <div class="card">
+      <h2 data-i18n="bTryT">What to try</h2>
       <ul>
-        <li data-i18n="try1">Snap a product photo, test the on-device cutout + touch-up brush, and run AI Auto-Tag.</li>
-        <li data-i18n="try2">Open Pro Ad Studio to export a 9:16 card or 3-slide carousel (and test a 4-beat Video Ad if you like).</li>
-        <li data-i18n="try3">Add an item to My Stock and test Quick Sale to generate a ready-to-paste WhatsApp invoice.</li>
-        <li data-i18n="try4">Check My Profit and switch between Light &amp; Dark mode to spot any rough edges.</li>
+        <li data-i18n="bTry1">Snap an item, check the name and price, and share the ad.</li>
+        <li data-i18n="bTry2">Change something on the ad by hand, then try Enhance or Remix.</li>
+        <li data-i18n="bTry3">Record a keep, send the invoice, and mark it paid.</li>
+        <li data-i18n="bTry4">Look at Today and Money. Then switch to airplane mode and do it all again.</li>
       </ul>
-    </section>
-
-    <section class="doc-card">
-      <h2 data-i18n="helpTitle">Troubleshooting &amp; Feedback</h2>
-      <p data-i18n="helpTip">
-        Seeing "App not available" on Google Play? Make sure your browser and your Google Play Store app are signed into the exact same Gmail account you used to join the Google Group.
-      </p>
-      <p>
-        <span data-i18n="helpEmailLead">Found a bug or have feedback? Email us at </span>
-        <a class="mint-link" href="mailto:dglabsai.dev@gmail.com?subject=SnapSL%20Beta%20Feedback">dglabsai.dev@gmail.com</a>
-        <span data-i18n="helpEmailTail"> (device model + screenshot really helps!).</span>
-      </p>
-    </section>
+    </div>
+    <div class="card">
+      <h2 data-i18n="bHelpT">Problems and feedback</h2>
+      <p data-i18n="bHelp1">Seeing App not available? Your browser and the Play Store app must use the same Gmail account that joined the Google Group.</p>
+      <p><span data-i18n="bHelp2">Found a bug or have an idea? Write to</span> <a href="mailto:dglabsai.dev@gmail.com?subject=SnapSL%20beta">dglabsai.dev@gmail.com</a>. <span data-i18n="bHelp3">Your phone model and a screenshot help a lot.</span></p>
+    </div>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>© <span id="year">2026</span> SnapSL · dglabs-ai.dev · <span data-i18n="footerTrackers">0 trackers on this site</span></div>
-      <div class="footer-links">
-        <a href="/" data-i18n="navHome">Home</a>
-        <a href="/privacy" data-i18n="navPrivacy">Privacy Policy</a>
+    <div class="container footer-in">
+      <div>© 2026 SnapSL · dglabs-ai.dev · <span data-i18n="ftTrack">0 trackers on this site</span></div>
+      <div>
+        <a href="/" data-i18n="ftHome">Home</a>
+        <a href="/beta" data-i18n="navBeta">Join beta</a>
+        <a href="/#support" data-i18n="ftSupport">Support</a>
+        <a href="/privacy" data-i18n="ftPrivacy">Privacy policy</a>
         <a href="mailto:dglabsai.dev@gmail.com">dglabsai.dev@gmail.com</a>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js?v=20261216-2" defer></script>
+  <script src="/app.js?v=20261218-1" defer></script>
 </body>
 </html>

@@ -5,141 +5,121 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
-  <title>Privacy Policy — SnapSL</title>
-  <meta name="description" content="SnapSL Privacy Policy: offline-first encrypted storage, EXIF/GPS stripping, zero-retention AI proxy, global privacy-by-design standards, and 1-tap Delete All My Data." />
+  <title>SnapSL privacy policy</title>
+  <meta name="description" content="What stays on your phone, what leaves it when you use AI, and how to delete everything." />
+  <meta property="og:title" content="SnapSL privacy policy" />
+  <meta property="og:description" content="What stays on your phone, what leaves it when you use AI, and how to delete everything." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://snapsl.dglabs-ai.dev/privacy" />
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=20261216-1" />
+  <link rel="stylesheet" href="/styles.css?v=20261218-1" />
+  <script src="/theme.js?v=20261218-1"></script>
 </head>
 <body data-page="privacy">
-  <header class="nav-wrap">
-    <div class="nav-bar">
-      <a class="brand" href="/">
-        <img src="/assets/app-icon.png" alt="SnapSL icon" />
-        <span>SnapSL</span>
-      </a>
+  <header class="nav">
+    <div class="container nav-bar">
+      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261218-1" alt="" /><span>SnapSL</span></a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="/" data-i18n="navHome">Home</a>
-        <a href="/beta" data-i18n="navBeta">Join Beta</a>
-        <a class="hide-sm" href="/#support" data-i18n="navSupport">Support</a>
-        <a class="active" href="/privacy" data-i18n="navPrivacy">Privacy</a>
-        <div class="nav-controls">
-          <button class="theme-btn" type="button" aria-label="Toggle Light or Dark theme" title="Toggle theme">☀️</button>
-          <div class="lang-switch" role="group" aria-label="Language">
-            <button class="lang-btn active" type="button" data-lang="en">EN</button>
-            <button class="lang-btn" type="button" data-lang="id">ID</button>
-          </div>
+        <a class="hide-sm" href="/#how" data-i18n="navHow">How it works</a>
+        <a class="hide-sm" href="/#ads" data-i18n="navAds">Ads</a>
+        <a class="hide-sm" href="/#orders" data-i18n="navOrders">Orders</a>
+        <a class="hide-sm" href="/#free" data-i18n="navFree">Free</a>
+        <a class="hide-sm" href="/privacy" aria-current="page" data-i18n="navPrivacy">Privacy</a>
+        <a class="nav-cta" href="/beta" data-i18n="navBeta">Join beta</a>
+        <button class="theme-btn" type="button" id="themeBtn">Dark</button>
+        <div class="seg" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
         </div>
       </nav>
     </div>
   </header>
 
-  <main class="doc-wrap">
-    <div class="doc-hero">
-      <div class="eyebrow-pill" data-i18n="badge">🔒 Privacy by Design · Zero Server Retention</div>
-      <h1 data-i18n="title">SnapSL Privacy Policy</h1>
-      <p class="doc-meta" data-i18n="meta">Effective Date: December 2026 · Applies to SnapSL Android &amp; iOS (dev.dglabsai.snapsl)</p>
+  <main class="doc">
+    <span class="pill" data-i18n="yPill">Effective December 2026</span>
+    <h1 data-i18n="yTitle">SnapSL privacy policy</h1>
+    <p class="meta" data-i18n="yMeta">For SnapSL on Android and iOS (dev.dglabsai.snapsl).</p>
+
+    <div class="card">
+      <h2 data-i18n="y1T">1. The short version</h2>
+      <p data-i18n="y1D">SnapSL works without an account. Your stock, orders, buyers, profit, bank details and QRIS stay on your phone, encrypted. They are never stored on our servers and never sold. Only when you use AI does a small copy of your photos, and a few facts about the item, leave your phone.</p>
     </div>
 
-    <section class="doc-card">
-      <h2 data-i18n="s1Title">1. Plain-Language Summary</h2>
-      <p data-i18n="s1Body">
-        SnapSL is built to run 90% on your device with no user account required. Your inventory, prices, profit records, buyer handles, bank details, and Static QRIS image stay locked privately on your phone — never stored on our servers and never sold to third parties.
-      </p>
-    </section>
+    <div class="card">
+      <h2 data-i18n="y2T">2. What stays on your phone</h2>
+      <ul>
+        <li data-i18n="y2a">Stock, orders, buyers and sales: in an encrypted database. The key sits in the phone's secure hardware store.</li>
+        <li data-i18n="y2b">Photos, cutouts, clips and your saved styles: in the app's private folder, left out of cloud backup.</li>
+        <li data-i18n="y2c">Bank details and your QRIS picture: shared only when you copy or send them yourself.</li>
+        <li data-i18n="y2d">The sound you pick for video ads: mixed in on the phone, never sent.</li>
+        <li data-i18n="y2e">Finished ads: kept in a temporary folder and cleaned up after sharing.</li>
+      </ul>
+    </div>
 
-    <section class="doc-card">
-      <h2 data-i18n="s2Title">2. What Data Exists &amp; Where It Lives</h2>
-      <div class="table-scroll">
-        <table class="privacy-table">
-          <thead>
-            <tr>
-              <th data-i18n="thData">Data Element</th>
-              <th data-i18n="thWhere">Stored Where</th>
-              <th data-i18n="thLeaves">Leaves Device?</th>
-              <th data-i18n="thRetention">Retention</th>
-            </tr>
-          </thead>
+    <div class="card">
+      <h2 data-i18n="y3T">3. What leaves your phone, and when</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th data-i18n="yh1">What</th><th data-i18n="yh2">When</th><th data-i18n="yh3">Exactly what is sent</th></tr></thead>
           <tbody>
-            <tr>
-              <td><strong data-i18n="r1Name">Product Photos &amp; Cutouts</strong></td>
-              <td data-i18n="r1Where">On-device private app sandbox (excluded from cloud backup)</td>
-              <td data-i18n="r1Leaves">Only compressed (≤1024px), EXIF/GPS-stripped JPEG if you trigger AI Auto-Tag or AI Scene</td>
-              <td data-i18n="r1Ret">On device until deleted; 0 seconds on API server</td>
-            </tr>
-            <tr>
-              <td><strong data-i18n="r2Name">Product Videos</strong></td>
-              <td data-i18n="r2Where">On-device private app sandbox</td>
-              <td data-i18n="r2Leaves">Never. Videos are recorded &amp; composited 100% on-device (optional AI Auto-Tag sends only 1 stripped keyframe)</td>
-              <td data-i18n="r2Ret">On device until deleted</td>
-            </tr>
-            <tr>
-              <td><strong data-i18n="r3Name">Inventory &amp; Sales History</strong></td>
-              <td data-i18n="r3Where">On-device SQLCipher encrypted SQLite (key in hardware Keystore/Keychain)</td>
-              <td data-i18n="r3Leaves">Never</td>
-              <td data-i18n="r3Ret">Until deleted by you</td>
-            </tr>
-            <tr>
-              <td><strong data-i18n="r4Name">Bank Details &amp; Static QRIS</strong></td>
-              <td data-i18n="r4Where">Bank text in hardware Keystore/Keychain; QRIS image in private sandbox</td>
-              <td data-i18n="r4Leaves">Never (only shared when you manually copy WA text or share QRIS)</td>
-              <td data-i18n="r4Ret">Until updated or wiped by you</td>
-            </tr>
-            <tr>
-              <td><strong data-i18n="r5Name">AI Vision / Scene Requests</strong></td>
-              <td data-i18n="r5Where">Processed ephemerally in RAM via snapsl-api.dglabs-ai.dev (TLS 1.3)</td>
-              <td data-i18n="r5Leaves">Forwarded to configured AI inference provider without EXIF/GPS or user identity</td>
-              <td data-i18n="r5Ret">0 seconds on SnapSL servers (zero disk/log retention)</td>
-            </tr>
-            <tr>
-              <td><strong data-i18n="r6Name">App Attestation &amp; Anti-Replay</strong></td>
-              <td data-i18n="r6Where">Short-lived cryptographic hashes in Cloudflare Durable Objects</td>
-              <td data-i18n="r6Leaves">Google Play Integrity (Android) / Apple App Attest (iOS) tokens strictly to prevent API abuse</td>
-              <td data-i18n="r6Ret">Auto-pruned within 180 seconds; zero PII, zero ad tracking</td>
-            </tr>
+            <tr><td data-i18n="ya1">Photos</td><td data-i18n="ya2">AI fills in an item or plans an ad</td><td data-i18n="ya3">One sheet of up to 4 photos, or up to 16 frames of a clip, at most 1024 px, with location and camera data removed. The video itself never leaves.</td></tr>
+            <tr><td data-i18n="yb1">One photo</td><td data-i18n="yb2">You ask for a new background</td><td data-i18n="yb3">That photo, same size limit, plus the item's name, category, your short note and the look you picked.</td></tr>
+            <tr><td data-i18n="yc1">Your own designs</td><td data-i18n="yc2">You ask SnapSL to read a style</td><td data-i18n="yc3">Up to 3 pictures you choose.</td></tr>
+            <tr><td data-i18n="yd1">Item facts</td><td data-i18n="yd2">Any AI request</td><td data-i18n="yd3">Name, category, price, a real earlier price, quantity, your short hint, how many you sold in that category this month, and the pre-order closing time. Never your cost price, captions or tags.</td></tr>
+            <tr><td data-i18n="ye1">Your ad design</td><td data-i18n="ye2">You tap Enhance, or the ad has parts you added</td><td data-i18n="ye3">Layout, style and the words on the ad, including words you typed. Pictures you added are never sent, only where they sit.</td></tr>
+            <tr><td data-i18n="yf1">Install number</td><td data-i18n="yf2">Any AI request</td><td data-i18n="yf3">A random number made by the app, used to count your weekly allowance. The server keeps only a scrambled form of it next to a counter.</td></tr>
+            <tr><td data-i18n="yg1">App check</td><td data-i18n="yg2">Any AI request</td><td data-i18n="yg3">A short-lived token from Google Play Integrity or Apple App Attest that proves the request comes from the real app. Removed within 180 seconds.</td></tr>
           </tbody>
         </table>
       </div>
-    </section>
+      <p data-i18n="y3N">Buyers, orders, sales, bank details and QRIS are never part of any request.</p>
+    </div>
 
-    <section class="doc-card">
-      <h2 data-i18n="s3Title">3. Device Permissions</h2>
+    <div class="card">
+      <h2 data-i18n="y4T">4. Who handles AI requests</h2>
+      <p data-i18n="y4a">Our server (snapsl-api.dglabs-ai.dev, on Cloudflare) holds a request in memory only while it is answered. It stores no photos and no item facts, and its logs hold error codes only.</p>
+      <p data-i18n="y4b">The server passes the request to OpenRouter, which sends it to the AI model. We do not use OpenRouter's zero-retention option today, because the image model does not offer it. So the provider's own terms decide how long it keeps what it receives. The request carries no name, account or location.</p>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="y5T">5. Permissions</h2>
       <ul>
-        <li data-i18n="p1"><strong>Camera:</strong> Requested only when you snap a product photo or record a short product clip.</li>
-        <li data-i18n="p2"><strong>Microphone:</strong> Requested only if you record a product video with audio.</li>
-        <li data-i18n="p3"><strong>Photo Library / Gallery:</strong> Uses system Photo Picker (no full gallery read permission) and Add-Only save when you export cards or videos.</li>
+        <li data-i18n="y5a">Camera: only when you take a photo or record a clip.</li>
+        <li data-i18n="y5b">Microphone: only when you record a clip with sound.</li>
+        <li data-i18n="y5c">Photos and files: you choose them in the system picker. SnapSL cannot read the rest of your gallery.</li>
+        <li data-i18n="y5d">Internet: for AI requests only.</li>
       </ul>
-    </section>
+    </div>
 
-    <section class="doc-card">
-      <h2 data-i18n="s4Title">4. Your Privacy Rights &amp; Data Control</h2>
-      <p data-i18n="s4Body">
-        Wherever you use SnapSL in the world, you retain full ownership and control over your data. SnapSL is built on universal privacy principles — data minimization, on-device encryption, zero ad tracking (no IDFA/AAID), and no user accounts or cross-app profiling.
-      </p>
-      <p data-i18n="s4Delete">
-        <strong>Instant Right to Erasure:</strong> Open SnapSL → <strong>Profile → App Settings → Delete All My Data</strong> to permanently wipe your encrypted SQLite database, private photos/QRIS, ephemeral exports, and Keystore/Keychain entries in a single action.
-      </p>
-    </section>
+    <div class="card">
+      <h2 data-i18n="y6T">6. No tracking</h2>
+      <p data-i18n="y6D">No analytics, no advertising ID, no ad software, in the app or on this website. Feedback is a message you write and send yourself.</p>
+    </div>
 
-    <section class="doc-card">
-      <h2 data-i18n="s5Title">5. Contact</h2>
-      <p>
-        <span data-i18n="s5Lead">Questions or privacy requests? Email us at </span>
-        <a class="mint-link" href="mailto:dglabsai.dev@gmail.com">dglabsai.dev@gmail.com</a>.
-      </p>
-    </section>
+    <div class="card">
+      <h2 data-i18n="y7T">7. Delete everything</h2>
+      <p data-i18n="y7D">Profile, then Settings, then Delete All My Data removes the database, photos, styles, sound, saved payment details and the install number in one step.</p>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="y8T">8. Contact</h2>
+      <p><span data-i18n="y8D">Questions or requests about your data:</span> <a href="mailto:dglabsai.dev@gmail.com">dglabsai.dev@gmail.com</a></p>
+    </div>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>© <span id="year">2026</span> SnapSL · dglabs-ai.dev</div>
-      <div class="footer-links">
-        <a href="/" data-i18n="navHome">Home</a>
-        <a href="/beta" data-i18n="navBeta">Join Beta</a>
+    <div class="container footer-in">
+      <div>© 2026 SnapSL · dglabs-ai.dev · <span data-i18n="ftTrack">0 trackers on this site</span></div>
+      <div>
+        <a href="/" data-i18n="ftHome">Home</a>
+        <a href="/beta" data-i18n="navBeta">Join beta</a>
+        <a href="/#support" data-i18n="ftSupport">Support</a>
+        <a href="/privacy" data-i18n="ftPrivacy">Privacy policy</a>
         <a href="mailto:dglabsai.dev@gmail.com">dglabsai.dev@gmail.com</a>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js?v=20261216-1" defer></script>
+  <script src="/app.js?v=20261218-1" defer></script>
 </body>
 </html>
