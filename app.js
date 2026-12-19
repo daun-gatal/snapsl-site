@@ -76,8 +76,10 @@ const ID = {
   spPaypalHint: "Pindai dengan aplikasi PayPal. Di HP ini? Simpan dulu, lalu buka di PayPal.",
   spBankHint: "BI-FAST kode 542, dari bank atau e-wallet mana pun.",
   spCopy: "Salin nomor rekening", spNote: "Sukarela. Semua fitur tetap gratis untuk semua orang.",
+  clFb: "Ada pertanyaan atau ide?", clFbL: "Sampaikan di grup Masukan",
+  bFbBtn: "Buka grup Masukan SnapSL",
   clA: "Coba di", clB: "barang berikutnya.",
-  ftTrack: "0 pelacak di situs ini", ftHome: "Beranda", ftSupport: "Dukung", ftPrivacy: "Kebijakan privasi",
+  ftTrack: "0 pelacak di situs ini", ftHome: "Beranda", ftSupport: "Dukung", ftFeedback: "Masukan", ftPrivacy: "Kebijakan privasi",
 
   bPill: "Beta tertutup Android · Google Play", bTitle: "Ikut beta SnapSL",
   bLead: "Bantu uji SnapSL di Android 8.0 ke atas sebelum rilis publik. Gratis, tanpa akun, tanpa watermark. Daftarnya sekitar satu menit.",
@@ -98,7 +100,7 @@ const ID = {
   bTry4: "Lihat Hari ini dan Uang. Lalu nyalakan mode pesawat dan ulangi semuanya.",
   bHelpT: "Masalah dan masukan",
   bHelp1: "Muncul App not available? Browser dan aplikasi Play Store harus memakai akun Gmail yang sama dengan yang gabung ke Google Group.",
-  bHelp2: "Menemukan bug atau punya ide? Tulis ke", bHelp3: "Tipe HP dan tangkapan layar sangat membantu.",
+  bHelp2: "Lebih suka email? Tulis ke", bHelp3: "Tipe HP dan tangkapan layar sangat membantu.",
 
   yPill: "Berlaku Desember 2026", yTitle: "Kebijakan privasi SnapSL",
   yMeta: "Untuk SnapSL di Android dan iOS (dev.dglabsai.snapsl).",
@@ -138,7 +140,7 @@ const ID = {
   y5e: "Simpan ke Foto (iPhone): hanya untuk menyimpan iklan yang kamu pilih. SnapSL tidak bisa membaca fotomu.",
   y5d: "Internet: untuk AI, dan untuk mengecek jatah AI-mu.",
   y6T: "6. Tanpa pelacakan",
-  y6D: "Tanpa analitik, tanpa ID iklan, tanpa perangkat lunak iklan, di aplikasi maupun di situs ini. Masukan adalah pesan yang kamu tulis dan kirim sendiri.",
+  y6D: "Tanpa analitik, tanpa ID iklan, tanpa perangkat lunak iklan, di aplikasi maupun di situs ini. Masukan adalah pesan yang kamu tulis dan kirim sendiri. Jika kamu menulis di Google Group Masukan SnapSL, anggota grup lain bisa membacanya, dan nama akun Google kamu terlihat.",
   y7T: "7. Hapus semuanya",
   y7D: "Di Hari ini, ketuk foto tokomu untuk membuka Toko & pengaturan, lalu ketuk Hapus semua data saya. Database, foto, gaya, suara, data pembayaran tersimpan dan nomor instalasi terhapus dalam satu langkah. Server masih menyimpan versi tersandi nomor instalasi beserta penghitung mingguannya dan, di iPhone, kunci publik aplikasi. Isinya tidak memuat apa pun tentang kamu atau tokomu.",
   y8T: "8. Kontak", y8D: "Pertanyaan atau permintaan soal datamu:",
@@ -195,9 +197,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261219-1", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/details.jpg?v=20261219-1", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
-  ["/assets/screens/share.jpg?v=20261219-1", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
+  ["/assets/screens/today.jpg?v=20261219-2", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261219-2", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
+  ["/assets/screens/share.jpg?v=20261219-2", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
 ];
 
 const STAGES = {
@@ -266,7 +268,7 @@ const UI = {
     seasonal: "Hanya kalau kamu ketuk. Acak dan AI tidak pernah memilihnya.", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261219-1";
+const ASSET_VER = "20261219-2";
 const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", mood: "all", shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
