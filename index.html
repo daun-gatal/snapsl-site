@@ -6,22 +6,23 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
   <title>SnapSL — From photo to paid</title>
-  <meta name="description" content="Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
+  <meta name="description" content="Snap what you sell. SnapSL makes the ad in 20 looks, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
   <meta property="og:title" content="SnapSL — From photo to paid" />
-  <meta property="og:description" content="Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
+  <meta property="og:description" content="Snap what you sell. SnapSL makes the ad in 20 looks, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://snapsl.dglabs-ai.dev/" />
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=20261218-1" />
-  <script src="/theme.js?v=20261218-1"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261219-1" />
+  <script src="/theme.js?v=20261219-1"></script>
 </head>
 <body data-page="home">
   <header class="nav">
     <div class="container nav-bar">
-      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261218-1" alt="" /><span>SnapSL</span></a>
+      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261219-1" alt="" /><span>SnapSL</span></a>
       <nav class="nav-links" aria-label="Primary">
         <a class="hide-sm" href="#how" data-i18n="navHow">How it works</a>
-        <a class="hide-sm" href="#ads" data-i18n="navAds">Ads</a>
+        <a class="hide-sm" href="#looks" data-i18n="navLooks">Looks</a>
+        <a class="hide-sm" href="#video" data-i18n="navVideo">Video</a>
         <a class="hide-sm" href="#orders" data-i18n="navOrders">Orders</a>
         <a class="hide-sm" href="#free" data-i18n="navFree">Free</a>
         <a class="hide-sm" href="/privacy" data-i18n="navPrivacy">Privacy</a>
@@ -41,16 +42,16 @@
         <div class="hero-copy">
           <span class="pill" data-i18n="heroPill">Free · No account · No watermark</span>
           <h1><span data-i18n="heroA">From photo</span><br /><span class="serif" data-i18n="heroB">to paid.</span></h1>
-          <p class="lead" data-i18n="heroLead">Snap what you sell. SnapSL makes the ad, remembers who said keep, and shows your real profit. Ads, orders and profit work on your phone, with or without signal.</p>
+          <p class="lead" data-i18n="heroLead">Snap what you sell. SnapSL makes the ad in a look that fits your shop, remembers who said keep, and shows your real profit. Ads, orders and profit work on your phone, with or without signal.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="/beta" data-i18n="ctaBeta">Join the Android beta</a>
-            <a class="btn btn-secondary" href="#how" data-i18n="ctaHow">See how it works</a>
+            <a class="btn btn-secondary" href="#looks" data-i18n="ctaLooks">See the 20 looks</a>
           </div>
           <p class="hero-foot" data-i18n="heroFoot">Android 8.0 and newer. Made for budget phones and patchy internet.</p>
         </div>
-        <div class="stage" aria-label="An ad made by SnapSL, then the buyer's keep and the payment">
-          <img class="ad ad-back" src="/assets/ads/food.png?v=20261218-1" alt="Sample ad for an iced matcha pre-order at Rp 38k" />
-          <img class="ad ad-front" src="/assets/ads/fashion.png?v=20261218-1" alt="Sample ad for a work jacket at Rp 340k" />
+        <div class="stage" aria-label="Two ads made by SnapSL, then the buyer's keep and the payment">
+          <img class="ad ad-back" src="/assets/ads/food.webp?v=20261219-1" alt="Sample ad in the Picnic look for an iced matcha pre-order at Rp 38k" />
+          <img class="ad ad-front" src="/assets/vibes/scrap.webp?v=20261219-1" alt="Sample ad in the Scrapbook look for a work jacket at Rp 340k" />
           <span class="bubble bubble-chat">keep ya kak!</span>
           <span class="bubble bubble-held" data-i18n="bubbleHeld">Held until Sat 21:00</span>
           <span class="bubble bubble-paid num" data-i18n="bubblePaid">Sold Rp 340.000 · you keep Rp 160.000</span>
@@ -73,7 +74,7 @@
             </button>
             <button class="step" type="button" data-step="1" aria-pressed="false">
               <span class="step-n">2</span>
-              <span><span class="step-t" data-i18n="s2T">Check the name and price</span><span class="step-d" data-i18n="s2D">SnapSL fills in the name, a price idea and the details, and builds the ad. What you type always wins.</span></span>
+              <span><span class="step-t" data-i18n="s2T">Check the name and price</span><span class="step-d" data-i18n="s2D">SnapSL fills in the name, a price idea and the details, and builds the ad in a look that fits the item. What you type always wins.</span></span>
             </button>
             <button class="step" type="button" data-step="2" aria-pressed="false">
               <span class="step-n">3</span>
@@ -81,18 +82,56 @@
             </button>
           </div>
           <div>
-            <div class="phone"><img id="stepImg" src="/assets/screens/today.jpg?v=20261218-1" alt="SnapSL Today screen with Snap an item and Batch drop" /></div>
+            <div class="phone"><img id="stepImg" src="/assets/screens/today.jpg?v=20261219-1" alt="SnapSL Today screen with Snap an item and Batch drop" /></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="ads">
+    <section class="section" id="looks">
+      <div class="container">
+        <div class="head">
+          <span class="eyebrow" data-i18n="lkEyebrow">Looks</span>
+          <h2 data-i18n="lkTitle">One item. Twenty looks.</h2>
+          <p data-i18n="lkSub">Ten ads in a row should look like ten different shops. A vibe sets the whole look in one tap. Then change any one part of it, and keep the rest.</p>
+        </div>
+        <div class="looks-grid">
+          <figure class="look-view">
+            <img id="vibeImg" src="/assets/vibes/scrap.webp?v=20261219-1" alt="Work jacket ad in the Scrapbook look" />
+            <figcaption aria-live="polite"><strong id="vibeName">Scrapbook</strong><span id="vibeNote"></span></figcaption>
+          </figure>
+          <div class="look-pick">
+            <div class="look-bar">
+              <div class="chips" id="moodChips" role="group" aria-label="Mood"></div>
+              <button class="btn btn-primary btn-small" type="button" id="vibeShuffle" data-i18n="lkShuffle">Shuffle</button>
+            </div>
+            <div class="vibes" id="vibeGrid" role="group" aria-label="Vibes"></div>
+            <p class="cap cap-left" data-i18n="lkCap">The same jacket and the same facts in every picture, drawn by the app's own ad engine. The jacket is an illustration.</p>
+          </div>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>20</b><span data-i18n="lf1">vibes</span></div>
+          <div class="fact"><b>40</b><span data-i18n="lf2">colour sets</span></div>
+          <div class="fact"><b>17</b><span data-i18n="lf3">type voices</span></div>
+          <div class="fact"><b>12</b><span data-i18n="lf4">photo frames, and 12 shapes</span></div>
+        </div>
+        <ul class="ticks">
+          <li data-i18n="lt1">Change one thing at a time: colours, type, photo frame, shapes, backdrop or doodles.</li>
+          <li data-i18n="lt2">What you set by hand stays. Shuffle, Remix and Enhance leave it alone.</li>
+          <li data-i18n="lt3">Heart the vibes you like. New ads pick them more often, and your hearts stay on your phone.</li>
+          <li data-i18n="lt4">Save a mix as your shop look: exactly this on every ad, or your colours and type with the rest varied.</li>
+          <li data-i18n="lt5">From my design: SnapSL reads up to 3 of your own designs and shows your product in that look before anything changes.</li>
+          <li data-i18n="lt6">Frames are drawn around the product. The product itself is never recoloured or filtered.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ads">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="adsEyebrow">Ads</span>
           <h2 data-i18n="adsTitle">Works for what you sell.</h2>
-          <p data-i18n="adsSub">Food, fashion, beauty, phones, sneakers, handmade. Every post is an ad with one job: get a buyer to reply keep.</p>
+          <p data-i18n="adsSub">Food, fashion, beauty, phones, sneakers, handmade. SnapSL picks from the looks that fit the item, and every ad has one job: get a buyer to reply keep.</p>
         </div>
         <div class="chips" id="adChips" role="group" aria-label="Kind of product"></div>
         <div class="ads-nav">
@@ -102,18 +141,42 @@
         <div class="ads" id="adsTrack" role="region" tabindex="0" aria-label="Sample ads"></div>
         <p class="cap cap-left" data-i18n="adsCap">Sample ads made by the app. The products in them are drawn.</p>
         <div class="facts">
-          <div class="fact"><b>7</b><span data-i18n="f1">layouts</span></div>
-          <div class="fact"><b>8</b><span data-i18n="f2">video stories</span></div>
-          <div class="fact"><b>28</b><span data-i18n="f3">styles, plus your own</span></div>
+          <div class="fact"><b>3</b><span data-i18n="f1">kinds: image, video, slides</span></div>
+          <div class="fact"><b>10</b><span data-i18n="f2">layouts</span></div>
           <div class="fact"><b>3</b><span data-i18n="f4">sizes: 9:16, 4:5, 1:1</span></div>
+          <div class="fact"><b>0</b><span data-i18n="f3">watermarks</span></div>
         </div>
         <ul class="ticks">
-          <li data-i18n="t1">Image, video or slides from the same item.</li>
-          <li data-i18n="t2">Videos are made on your phone. Pick built-in music, your own sound, or none.</li>
           <li data-i18n="t3">Only real numbers. Was-price, Only 1 and sold counts come from your own stock.</li>
-          <li data-i18n="t4">Batch drop: number a whole drop 1 to n and post it in minutes.</li>
+          <li data-i18n="t4">Batch drop: number a whole drop 1 to n, in one look or a mix, and post it in minutes.</li>
           <li data-i18n="t5">Your @handle on every ad, never ours.</li>
-          <li data-i18n="t6">Remix gives the same item a new look in one tap.</li>
+          <li data-i18n="t6">Remix gives the same item a new angle and look in one tap.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="video">
+      <div class="container">
+        <div class="head">
+          <span class="eyebrow" data-i18n="vdEyebrow">Video</span>
+          <h2 data-i18n="vdTitle">A video ad from the same photos.</h2>
+          <p data-i18n="vdSub">No editing app. Pick a story and SnapSL cuts the scenes, moves the text and adds the music, all on your phone.</p>
+        </div>
+        <div class="chips" id="storyChips" role="group" aria-label="Story"></div>
+        <p class="story-sub" id="storySub" aria-live="polite"></p>
+        <div class="film" id="film" role="region" tabindex="0" aria-label="Scenes of the story"></div>
+        <p class="cap cap-left" data-i18n="vdCap">Scenes from the app's ad engine, in order. The products are drawn.</p>
+        <div class="facts">
+          <div class="fact"><b>14</b><span data-i18n="vf1">stories</span></div>
+          <div class="fact"><b>18</b><span data-i18n="vf2">transitions</span></div>
+          <div class="fact"><b>9</b><span data-i18n="vf3">cut sets, or a pick per scene</span></div>
+          <div class="fact"><b>60 s</b><span data-i18n="vf4">longest clip you can snap</span></div>
+        </div>
+        <ul class="ticks">
+          <li data-i18n="vt1">Text stays clear of the top and the bottom of the frame, where Instagram and TikTok put their own buttons.</li>
+          <li data-i18n="vt2">Last call only shows a real limit: one left in stock, or a pre-order closing time.</li>
+          <li data-i18n="vt3">Built-in music, your own sound, or none.</li>
+          <li data-i18n="vt4">Every scene can be edited by hand, like an image ad.</li>
         </ul>
       </div>
     </section>
@@ -127,8 +190,8 @@
         </div>
         <div class="real-grid">
           <div class="phone-col">
-            <div class="phone"><img src="/assets/screens/enhance.jpg?v=20261218-1" alt="SnapSL screen comparing the seller's ad with the enhanced one, with a switch for each change" /></div>
-            <p class="cap" data-i18n="realCap">Yours and enhanced, side by side.</p>
+            <div class="phone"><img src="/assets/screens/style.jpg?v=20261219-1" alt="SnapSL Make ad screen: the ad fills the screen, with the Style tool and its row of vibes below" loading="lazy" /></div>
+            <p class="cap" data-i18n="realCap">The ad takes the screen, the tools sit below. Emulator, test data.</p>
           </div>
           <div class="points">
             <div class="point">
@@ -141,7 +204,11 @@
             </div>
             <div class="point">
               <h3 data-i18n="r3T">Change anything by hand</h3>
-              <p data-i18n="r3D">Move, resize, recolour or retype any part of an image ad, a video scene or the cover slide. Add your own text, stickers, logo or price tag.</p>
+              <p data-i18n="r3D">Tap any part of an image ad, a video scene or the cover slide to move, resize, recolour or retype it. Add your own text, stickers, logo or price tag.</p>
+            </div>
+            <div class="point">
+              <h3 data-i18n="r4T">Ad check before you post</h3>
+              <p data-i18n="r4D">One chip tells you if something needs fixing, such as a price that is hard to read in a fancy font, and fixes it in one tap.</p>
             </div>
           </div>
         </div>
@@ -178,8 +245,8 @@
           </div>
           <div>
             <div class="phones">
-              <div class="phone"><img src="/assets/screens/keep.jpg?v=20261218-1" alt="SnapSL Buyer said keep screen with the buyer's handle and how long to hold" loading="lazy" /></div>
-              <div class="phone"><img src="/assets/screens/money.jpg?v=20261218-1" alt="SnapSL Money screen with net profit this week and recent flips" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/screens/keep.jpg?v=20261219-1" alt="SnapSL Buyer said keep screen with the buyer's handle and how long to hold" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/screens/money.jpg?v=20261219-1" alt="SnapSL Money screen with net profit this week and recent flips" loading="lazy" /></div>
             </div>
             <p class="cap" data-i18n="ordCap">Buyer said keep, and Money after it is paid.</p>
           </div>
@@ -256,9 +323,9 @@
           <div class="sup-ways">
             <div class="way way-paypal">
               <span class="way-label" data-i18n="spPaypal">PayPal · from anywhere</span>
-              <img class="qr" src="/assets/paypal-qr.png?v=20261218-1" alt="PayPal QR code to support SnapSL" loading="lazy" />
+              <img class="qr" src="/assets/paypal-qr.png?v=20261219-1" alt="PayPal QR code to support SnapSL" loading="lazy" />
               <p class="hint" data-i18n="spPaypalHint">Scan it with the PayPal app. On this phone? Save it, then open it in PayPal.</p>
-              <a class="btn btn-secondary btn-small" href="/assets/paypal-qr.png?v=20261218-1" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
+              <a class="btn btn-secondary btn-small" href="/assets/paypal-qr.png?v=20261219-1" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
             </div>
             <div class="way way-bank">
               <span class="way-label" data-i18n="spBank">Bank transfer · Indonesia</span>
@@ -293,6 +360,6 @@
     </div>
   </footer>
 
-  <script src="/app.js?v=20261218-1" defer></script>
+  <script src="/app.js?v=20261219-1" defer></script>
 </body>
 </html>

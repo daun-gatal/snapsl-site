@@ -1,37 +1,56 @@
 /* SnapSL site. English lives in the HTML; Indonesian lives here. One file for all three pages. */
 
 const ID = {
-  navHow: "Cara kerja", navAds: "Iklan", navOrders: "Pesanan", navFree: "Gratis", navPrivacy: "Privasi", navBeta: "Ikut beta",
+  navHow: "Cara kerja", navLooks: "Tampilan", navVideo: "Video", navOrders: "Pesanan", navFree: "Gratis", navPrivacy: "Privasi", navBeta: "Ikut beta",
   heroPill: "Gratis · Tanpa akun · Tanpa watermark",
   heroA: "Dari foto", heroB: "sampai dibayar.",
-  heroLead: "Foto barang jualanmu. SnapSL membuat iklannya, mengingat siapa yang bilang keep, dan menunjukkan untung bersihmu. Iklan, pesanan dan untung jalan di HP-mu, ada sinyal atau tidak.",
-  ctaBeta: "Ikut beta Android", ctaHow: "Lihat cara kerjanya",
+  heroLead: "Foto barang jualanmu. SnapSL membuat iklannya dengan tampilan yang cocok untuk tokomu, mengingat siapa yang bilang keep, dan menunjukkan untung bersihmu. Iklan, pesanan dan untung jalan di HP-mu, ada sinyal atau tidak.",
+  ctaBeta: "Ikut beta Android", ctaLooks: "Lihat 20 tampilannya",
   heroFoot: "Android 8.0 ke atas. Dibuat untuk HP biasa dan internet yang putus-nyambung.",
   bubbleHeld: "Ditahan sampai Sab 21:00", bubblePaid: "Terjual Rp 340.000 · untungmu Rp 160.000",
   howEyebrow: "Cara kerja", howTitle: "Tiga ketukan sampai terposting.",
   howSub: "Posting harus lebih cepat daripada membuka chat AI dan menjelaskan produkmu dari awal lagi.",
   s1T: "Foto", s1D: "Ambil foto atau klip pendek barang apa pun yang kamu jual. Atau pilih banyak sekaligus dari galeri.",
-  s2T: "Cek nama dan harga", s2D: "SnapSL mengisi nama, saran harga dan detailnya, lalu membuat iklannya. Yang kamu ketik selalu dipakai.",
+  s2T: "Cek nama dan harga", s2D: "SnapSL mengisi nama, saran harga dan detailnya, lalu membuat iklannya dengan tampilan yang cocok. Yang kamu ketik selalu dipakai.",
   s3T: "Bagikan", s3D: "Kirim ke Story, TikTok atau WhatsApp sebagai gambar, video atau slide. Caption sudah tersalin.",
   adsEyebrow: "Iklan", adsTitle: "Cocok untuk apa pun jualanmu.",
-  adsSub: "Makanan, fashion, kecantikan, HP, sneakers, handmade. Setiap posting adalah iklan dengan satu tugas: membuat pembeli membalas keep.",
-  f1: "tata letak", f2: "alur video", f3: "gaya, plus gayamu sendiri", f4: "ukuran: 9:16, 4:5, 1:1",
-  t1: "Gambar, video atau slide dari barang yang sama.",
-  t2: "Video dibuat di HP-mu. Pilih musik bawaan, file suara pilihanmu, atau tanpa musik.",
+  lkEyebrow: "Tampilan", lkTitle: "Satu barang. Dua puluh tampilan.",
+  lkSub: "Sepuluh iklan berturut-turut seharusnya terlihat seperti sepuluh toko berbeda. Satu vibe mengatur seluruh tampilan dalam satu ketukan. Lalu ubah satu bagian saja, sisanya tetap.",
+  lkShuffle: "Acak",
+  lkCap: "Jaket dan fakta yang sama di setiap gambar, dibuat oleh mesin iklan aplikasinya sendiri. Jaketnya ilustrasi.",
+  lf1: "vibe", lf2: "set warna", lf3: "gaya huruf", lf4: "bingkai foto, dan 12 bentuk",
+  lt1: "Ubah satu hal saja: warna, huruf, bingkai foto, bentuk, latar atau doodle.",
+  lt2: "Yang kamu atur sendiri tidak diubah. Acak, Acak lagi dan Poles membiarkannya.",
+  lt3: "Beri hati pada vibe yang kamu suka. Iklan baru lebih sering memakainya, dan tanda hati tetap di HP-mu.",
+  lt4: "Simpan campuran sebagai tampilan tokomu: persis sama di setiap iklan, atau warna dan hurufmu tetap dan sisanya diganti-ganti.",
+  lt5: "Dari desainku: SnapSL membaca sampai 3 desain milikmu sendiri dan menampilkan produkmu dengan tampilan itu sebelum ada yang berubah.",
+  lt6: "Bingkai digambar di sekeliling produk. Produknya sendiri tidak pernah diwarnai ulang atau diberi filter.",
+  adsSub: "Makanan, fashion, kecantikan, HP, sneakers, handmade. SnapSL memilih dari tampilan yang cocok dengan barangnya, dan setiap iklan punya satu tugas: membuat pembeli membalas keep.",
+  f1: "jenis: gambar, video, slide", f2: "tata letak", f3: "watermark", f4: "ukuran: 9:16, 4:5, 1:1",
   t3: "Hanya angka asli. Harga coret, Sisa 1 dan jumlah terjual diambil dari stokmu sendiri.",
-  t4: "Drop banyak: nomori satu drop dari 1 sampai n dan posting dalam hitungan menit.",
+  t4: "Drop banyak: nomori satu drop dari 1 sampai n, dengan satu tampilan atau campuran, dan posting dalam hitungan menit.",
   t5: "@akunmu di setiap iklan, bukan nama kami.",
-  t6: "Acak lagi memberi tampilan baru untuk barang yang sama dalam satu ketukan.",
+  t6: "Acak lagi memberi sudut dan tampilan baru untuk barang yang sama dalam satu ketukan.",
+  vdEyebrow: "Video", vdTitle: "Iklan video dari foto yang sama.",
+  vdSub: "Tanpa aplikasi edit. Pilih cerita, lalu SnapSL memotong adegan, menggerakkan teks dan menambah musik, semuanya di HP-mu.",
+  vdCap: "Adegan dari mesin iklan aplikasinya, berurutan. Produknya digambar.",
+  vf1: "cerita", vf2: "transisi", vf3: "set transisi, atau pilih per adegan", vf4: "klip terpanjang yang bisa direkam",
+  vt1: "Teks tidak menutupi bagian atas dan bawah layar, tempat Instagram dan TikTok menaruh tombolnya sendiri.",
+  vt2: "Last call hanya menampilkan batas asli: stok sisa satu, atau waktu tutup PO.",
+  vt3: "Musik bawaan, suara pilihanmu, atau tanpa musik.",
+  vt4: "Setiap adegan bisa diedit dengan tangan, seperti iklan gambar.",
   realEyebrow: "Produkmu", realTitle: "Produknya tetap asli.",
   realSub: "AI boleh mengubah tempatnya, tidak pernah barangnya. Dan desainmu tetap milikmu.",
   adsCap: "Contoh iklan buatan aplikasi. Produk di dalamnya digambar.",
-  realCap: "Punyamu dan hasil poles, berdampingan.",
+  realCap: "Iklan memenuhi layar, alatnya di bawah. Emulator, data uji.",
   r1T: "Latar baru, produk sama",
   r1D: "Latar baru menaruh foto aslimu di tempat yang lebih bagus. Kamu bandingkan sebelum dan sesudah, dan foto asli tidak disentuh. Cek iklan di aplikasi lalu menulis Latar buatan AI, bukan Foto asli.",
   r2T: "Poles, kamu yang memutuskan",
   r2D: "AI menulis setiap perubahan beserta alasannya. Matikan yang tidak kamu mau, kunci yang sudah kamu atur, atau pakai versimu sendiri.",
   r3T: "Ubah apa pun dengan tangan",
-  r3D: "Geser, ubah ukuran, warnai atau ketik ulang bagian mana pun dari iklan gambar, adegan video atau slide sampul. Tambah teks, stiker, logo atau label harga sendiri.",
+  r3D: "Ketuk bagian mana pun dari iklan gambar, adegan video atau slide sampul untuk menggeser, mengubah ukuran, mewarnai atau mengetik ulang. Tambah teks, stiker, logo atau label harga sendiri.",
+  r4T: "Cek iklan sebelum posting",
+  r4D: "Satu chip memberi tahu kalau ada yang perlu diperbaiki, misalnya harga yang sulit dibaca dengan huruf hias, dan memperbaikinya dalam satu ketukan.",
   ordEyebrow: "Setelah posting", ordTitle: "Ikuti setiap keep sampai lunas.",
   ordSub: "Siapa yang keep duluan, siapa yang belum bayar, berapa untungmu sebenarnya. Chat AI melupakan semuanya. SnapSL menyimpannya.",
   stInvoice: "Tagihan", stPaid: "Lunas", ordItem: "Jaket kerja", ordReset: "Ulangi",
@@ -72,7 +91,9 @@ const ID = {
   b3N: "Ini tampilan Google Play setelah undanganmu aktif. Pemberitahuan developer testing itu wajar untuk akses awal.",
   bTryT: "Yang bisa dicoba",
   bTry1: "Foto satu barang, cek nama dan harga, lalu bagikan iklannya.",
-  bTry2: "Ubah sesuatu di iklan dengan tangan, lalu coba Poles atau Acak lagi.",
+  bTry2: "Buka Gaya, ketuk beberapa vibe, lalu Acak. Ubah hurufnya saja atau bingkai fotonya saja.",
+  bTry5: "Pindah ke Video dan coba cerita seperti Hitung mundur atau Daftar centang.",
+  bTry6: "Ubah sesuatu di iklan dengan tangan, lalu coba Poles atau Acak lagi.",
   bTry3: "Catat satu keep, kirim tagihan, lalu tandai lunas.",
   bTry4: "Lihat Hari ini dan Uang. Lalu nyalakan mode pesawat dan ulangi semuanya.",
   bHelpT: "Masalah dan masukan",
@@ -85,7 +106,9 @@ const ID = {
   y1D: "SnapSL jalan tanpa akun. Stok, pesanan, pembeli, untung, rekening dan QRIS tetap di HP-mu. Tidak pernah disimpan di server kami dan tidak pernah dijual. Saat kamu memakai AI, salinan kecil fotomu dan beberapa fakta barang keluar dari HP. Bagian 3 merinci semuanya.",
   y2T: "2. Yang tetap di HP-mu",
   y2a: "Stok, pesanan, pembeli dan penjualan: di database terenkripsi. Kuncinya ada di penyimpanan aman HP.",
-  y2b: "Foto, cutout, klip dan gaya tersimpan: di folder pribadi aplikasi, tidak ikut cadangan cloud.",
+  y2b: "Foto, cutout dan klip: di folder pribadi aplikasi, tidak ikut cadangan cloud.",
+  y2f: "Gaya tersimpan, vibe yang kamu beri hati dan tampilan tokomu: di database terenkripsi. Tanda hati dan tampilan toko tidak pernah dikirim.",
+  y2g: "Tips hari pertama mana yang sudah kamu lihat: di folder pribadi aplikasi.",
   y2c: "Rekening: di penyimpanan aman HP. Gambar QRIS: di folder pribadi aplikasi. Keduanya hanya dibagikan saat kamu sendiri menyalin atau mengirimnya.",
   y2d: "Suara yang kamu pilih untuk iklan video: dicampur di HP, tidak pernah dikirim.",
   y2e: "Iklan jadi: disimpan di folder sementara dan dibersihkan setelah dibagikan.",
@@ -95,11 +118,11 @@ const ID = {
   ya3: "Satu lembar berisi sampai 4 foto, atau sampai 16 frame dari klip, paling besar 1024 px, tanpa data lokasi dan kamera. Videonya sendiri tidak pernah keluar.",
   yb1: "Satu foto", yb2: "Kamu mengetuk Latar baru",
   yb3: "Foto itu, batas ukuran sama, plus nama barang, kategori, catatan singkatmu, dan tampilan yang kamu pilih beserta dua warnanya.",
-  yc1: "Desainmu sendiri", yc2: "Kamu minta SnapSL membaca gaya", yc3: "Sampai 3 gambar yang kamu pilih.",
+  yc1: "Desainmu sendiri", yc2: "Kamu minta SnapSL membaca gaya (Dari desainku, atau Gayaku)", yc3: "Sampai 3 gambar desain milikmu sendiri yang kamu pilih.",
   yd1: "Fakta barang", yd2: "Setiap permintaan AI",
-  yd3: "Nama, kategori, harga, harga sebelumnya yang asli, jumlah, petunjuk singkatmu, jumlah terjual di kategori itu bulan ini, waktu tutup PO dan sisa slotnya, bahasa dan mata uangmu, serta tata letak dan gaya dari 5 iklan terakhirmu. Tidak pernah harga modal, caption atau tag.",
+  yd3: "Nama, kategori, harga, harga sebelumnya yang asli, jumlah, petunjuk singkatmu, jumlah terjual di kategori itu bulan ini, waktu tutup PO dan sisa slotnya, bahasa dan mata uangmu, tata letak dan gaya dari 5 iklan terakhirmu, serta nama vibe yang dipakainya (nama tampilan seperti Scrapbook), dengan nomor versi daftar tampilan aplikasi. Tidak pernah harga modal, caption atau tag.",
   ye1: "Desain iklanmu", ye2: "Kamu mengetuk Poles, atau iklan punya bagian yang kamu tambah",
-  ye3: "Tata letak, gaya, alur dan tulisan di iklan, termasuk yang kamu ketik, plus apa yang kamu kunci dan seberapa jauh AI boleh mengubah. Gambar yang kamu tambah tidak pernah dikirim, hanya posisinya.",
+  ye3: "Tata letak, gaya, vibe, alur dan tulisan di iklan, termasuk yang kamu ketik, plus apa yang kamu kunci dan seberapa jauh AI boleh mengubah. Gambar yang kamu tambah tidak pernah dikirim, hanya posisinya.",
   yf1: "Nomor instalasi", yf2: "Setiap permintaan AI, dan saat aplikasi mengecek sisa jatah AI-mu (sekitar sekali sehari)",
   yf3: "Angka acak buatan aplikasi untuk menghitung jatah mingguanmu. Server hanya menyimpan versi tersandinya (hash) di samping penghitung.",
   yg1: "Cek aplikasi", yg2: "Setiap permintaan AI, dan saat aplikasi mengecek sisa jatah AI-mu (sekitar sekali sehari)",
@@ -123,21 +146,58 @@ const ID = {
 
 /* Content that script draws, in both languages. */
 const ADS = [
-  { key: "food", en: ["Food and drinks", "Pre-order with slots left"], id: ["Makanan & minuman", "PO dengan sisa slot"] },
-  { key: "fashion", en: ["Fashion", "A real price drop"], id: ["Fashion", "Turun harga asli"] },
-  { key: "beauty", en: ["Beauty", "Sealed, BPOM listed"], id: ["Kecantikan", "Segel, terdaftar BPOM"] },
-  { key: "phones", en: ["Phones", "Specs pinned on the photo"], id: ["HP", "Spek ditempel di foto"] },
-  { key: "sneakers", en: ["Sneakers", "Size and price first"], id: ["Sneakers", "Ukuran dan harga dulu"] },
-  { key: "handmade", en: ["Handmade", "Calm and simple"], id: ["Handmade", "Tenang dan sederhana"] },
-  { key: "home", en: ["Home", "Works without a cutout"], id: ["Rumah", "Jalan tanpa cutout"] },
-  { key: "kpop", en: ["K-pop cards", "Rare card, first come"], id: ["Kartu K-pop", "Kartu langka, siapa cepat"] },
-  { key: "bag", en: ["Anything else", "New in, with a long name"], id: ["Lainnya", "Baru masuk, nama panjang"] },
+  { key: "food", en: ["Food and drinks", "Picnic · pre-order with slots left"], id: ["Makanan & minuman", "Piknik · PO dengan sisa slot"] },
+  { key: "fashion", en: ["Fashion", "Thrift rack · a real price drop"], id: ["Fashion", "Rak thrift · turun harga asli"] },
+  { key: "beauty", en: ["Beauty", "Bubblegum · sealed, BPOM listed"], id: ["Kecantikan", "Bubblegum · segel, terdaftar BPOM"] },
+  { key: "phones", en: ["Phones", "Label maker · specs pinned on the photo"], id: ["HP", "Label maker · spek ditempel di foto"] },
+  { key: "sneakers", en: ["Sneakers", "Night market · price first"], id: ["Sneakers", "Pasar malam · harga dulu"] },
+  { key: "handmade", en: ["Handmade", "Kopi sore · made by hand, small batch"], id: ["Handmade", "Kopi sore · buatan tangan, batch kecil"] },
+  { key: "home", en: ["Home", "Clean shop · works without a cutout"], id: ["Rumah", "Toko rapi · jalan tanpa cutout"] },
+  { key: "kpop", en: ["K-pop cards", "Y2K · rare card, first come"], id: ["Kartu K-pop", "Y2K · kartu langka, siapa cepat"] },
+  { key: "bag", en: ["Anything else", "Golden hour · new in, with a long name"], id: ["Lainnya", "Golden hour · baru masuk, nama panjang"] },
+];
+
+/* The 20 vibes, in the app's order: id, English name, Indonesian name, moods, seasonal. */
+const VIBES = [
+  ["shop", "Clean shop", "Toko rapi", ["clean"]],
+  ["scrap", "Scrapbook", "Scrapbook", ["cute", "retro"]],
+  ["y2k", "Y2K", "Y2K", ["retro"]],
+  ["zine", "Zine", "Zine", ["bold"]],
+  ["coq", "Coquette", "Coquette", ["cute"]],
+  ["street", "Street drop", "Street drop", ["bold"]],
+  ["pasar", "Pasar promo", "Pasar promo", ["bold", "promo"]],
+  ["kopi", "Kopi sore", "Kopi sore", ["retro"]],
+  ["film", "Film roll", "Rol film", ["retro"]],
+  ["gum", "Bubblegum", "Bubblegum", ["cute"]],
+  ["chrome", "Chrome", "Chrome", ["bold"]],
+  ["rack", "Thrift rack", "Rak thrift", ["retro"]],
+  ["label", "Label maker", "Label maker", ["clean"]],
+  ["sunset", "Golden hour", "Golden hour", ["retro"]],
+  ["picnic", "Picnic", "Piknik", ["cute"]],
+  ["market", "Night market", "Pasar malam", ["bold", "promo"]],
+  ["deco", "Deco card", "Kartu deco", ["cute"]],
+  ["luxe", "Quiet luxe", "Quiet luxe", ["clean"]],
+  ["raya", "Raya", "Raya", ["festive"], true],
+  ["harbol", "Harbolnas", "Harbolnas", ["promo", "festive"], true],
+];
+
+const MOODS = [
+  ["all", "All", "Semua"], ["cute", "Cute", "Imut"], ["bold", "Bold", "Berani"], ["clean", "Clean", "Rapi"],
+  ["retro", "Retro", "Retro"], ["promo", "Promo", "Promo"], ["festive", "Festive", "Meriah"],
+];
+
+/* Video stories shown as scenes: key, frames, names, the app's one-line description. */
+const STORIES = [
+  { key: "count", n: 6, en: ["Countdown", "3, 2, 1, then the drop"], id: ["Hitung mundur", "3, 2, 1, lalu produknya muncul"] },
+  { key: "check", n: 5, en: ["Checklist", "Facts tick in one by one"], id: ["Daftar centang", "Fakta muncul satu per satu"] },
+  { key: "pov", n: 4, en: ["POV", "A caption like a friend wrote it"], id: ["POV", "Teks seperti ditulis temanmu"] },
+  { key: "last", n: 4, en: ["Last call", "Only with a real limit"], id: ["Last call", "Hanya kalau ada batas asli"] },
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261218-1", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/details.jpg?v=20261218-1", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
-  ["/assets/screens/share.jpg?v=20261218-1", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
+  ["/assets/screens/today.jpg?v=20261219-1", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261219-1", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
+  ["/assets/screens/share.jpg?v=20261219-1", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
 ];
 
 const STAGES = {
@@ -177,7 +237,9 @@ const AI_ROWS = {
     ["Name, category, price idea", "AI reads your photos and fills them in.", "You type the name and price. The phone fills in the rest.", false],
     ["The ad", "Planned by AI from your photos.", "Planned on your phone. An ad always comes out.", false],
     ["Cutout, video, slides, music", "Made on your phone.", "Made on your phone.", false],
+    ["Vibes, look dials, Shuffle", "On your phone. AI suggests the vibes that fit.", "On your phone.", false],
     ["Editing by hand, Remix", "On your phone.", "On your phone.", false],
+    ["From my design", "AI reads up to 3 of your own designs.", "Rests until AI is back. Every vibe and dial still works.", true],
     ["Enhance", "AI suggests changes. You pick.", "Rests until AI is back. Remix and editing by hand still work.", true],
     ["New scene", "7 a week, 3 a day at most.", "Rests until AI is back. Your real photo is used.", true],
     ["Orders, stock, money", "On your phone.", "On your phone.", false],
@@ -186,7 +248,9 @@ const AI_ROWS = {
     ["Nama, kategori, saran harga", "AI membaca fotomu dan mengisinya.", "Kamu ketik nama dan harga. HP mengisi sisanya.", false],
     ["Iklannya", "Dirancang AI dari fotomu.", "Dirancang di HP-mu. Iklan selalu jadi.", false],
     ["Cutout, video, slide, musik", "Dibuat di HP-mu.", "Dibuat di HP-mu.", false],
+    ["Vibe, pengaturan tampilan, Acak", "Di HP-mu. AI menyarankan vibe yang cocok.", "Di HP-mu.", false],
     ["Edit dengan tangan, Acak lagi", "Di HP-mu.", "Di HP-mu.", false],
+    ["Dari desainku", "AI membaca sampai 3 desain milikmu sendiri.", "Istirahat sampai AI kembali. Semua vibe dan pengaturan tetap jalan.", true],
     ["Poles", "AI memberi saran. Kamu yang memilih.", "Istirahat sampai AI kembali. Acak lagi dan edit tangan tetap jalan.", true],
     ["Latar baru", "7 seminggu, paling banyak 3 sehari.", "Istirahat sampai AI kembali. Foto aslimu yang dipakai.", true],
     ["Pesanan, stok, uang", "Di HP-mu.", "Di HP-mu.", false],
@@ -194,12 +258,16 @@ const AI_ROWS = {
 };
 
 const UI = {
-  en: { light: "Light", dark: "Dark", copied: "Copied", copyFail: "Select the number to copy it" },
-  id: { light: "Terang", dark: "Gelap", copied: "Tersalin", copyFail: "Pilih nomornya untuk menyalin" },
+  en: { light: "Light", dark: "Dark", copied: "Copied", copyFail: "Select the number to copy it",
+    vibeAlt: "Work jacket ad in the {v} look", shuffled: "Shuffled on the phone. No AI needed.",
+    seasonal: "Only when you tap it. Shuffle and AI never pick it.", scene: "Scene {n} of {t}: {s}" },
+  id: { light: "Terang", dark: "Gelap", copied: "Tersalin", copyFail: "Pilih nomornya untuk menyalin",
+    vibeAlt: "Iklan jaket kerja dengan tampilan {v}", shuffled: "Diacak di HP. Tanpa AI.",
+    seasonal: "Hanya kalau kamu ketuk. Acak dan AI tidak pernah memilihnya.", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261218-1";
-const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0 };
+const ASSET_VER = "20261219-1";
+const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", mood: "all", shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
 const on = (id, type, fn) => { const el = $(id); if (el) el.addEventListener(type, fn); };
@@ -253,7 +321,7 @@ function renderAds() {
     const fig = document.createElement("figure");
     fig.className = "ad-card";
     const img = document.createElement("img");
-    img.src = `/assets/ads/${ad.key}.png?v=${ASSET_VER}`;
+    img.src = `/assets/ads/${ad.key}.webp?v=${ASSET_VER}`;
     img.alt = `${kind}: ${what}`;
     img.loading = "lazy";
     const cap = document.createElement("figcaption");
@@ -265,6 +333,88 @@ function renderAds() {
     fig.append(img, cap);
     track.appendChild(fig);
   });
+}
+
+function vibeName(v) { return state.lang === "id" ? v[2] : v[1]; }
+
+function renderVibes() {
+  if (!$("vibeGrid")) return;
+  const moods = $("moodChips");
+  moods.textContent = "";
+  MOODS.forEach(([key, en, id]) => {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.textContent = state.lang === "id" ? id : en;
+    chip.setAttribute("aria-pressed", String(key === state.mood));
+    chip.addEventListener("click", () => { state.mood = key; renderVibes(); });
+    moods.appendChild(chip);
+  });
+  const grid = $("vibeGrid");
+  grid.textContent = "";
+  VIBES.forEach((v) => {
+    if (state.mood !== "all" && !v[3].includes(state.mood)) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "vibe";
+    b.setAttribute("aria-pressed", String(v[0] === state.vibe));
+    const img = document.createElement("img");
+    img.src = `/assets/vibes/${v[0]}.webp?v=${ASSET_VER}`;
+    img.alt = "";
+    img.loading = "lazy";
+    const s = document.createElement("span");
+    s.textContent = vibeName(v);
+    b.append(img, s);
+    b.addEventListener("click", () => { state.vibe = v[0]; state.shuffled = false; renderVibes(); });
+    grid.appendChild(b);
+  });
+  const cur = VIBES.find((v) => v[0] === state.vibe);
+  $("vibeImg").src = `/assets/vibes/${cur[0]}.webp?v=${ASSET_VER}`;
+  $("vibeImg").alt = UI[state.lang].vibeAlt.replace("{v}", vibeName(cur));
+  $("vibeName").textContent = vibeName(cur);
+  $("vibeNote").textContent = cur[4] ? UI[state.lang].seasonal : state.shuffled ? UI[state.lang].shuffled : "";
+}
+
+/* Like the app: never a seasonal vibe, never one of the last five. */
+function shuffleVibe() {
+  const pool = VIBES.filter((v) => !v[4] && v[0] !== state.vibe && !state.recent.includes(v[0]));
+  const pick = pool[Math.floor(Math.random() * pool.length)];
+  state.recent = [state.vibe, ...state.recent].slice(0, 5);
+  state.vibe = pick[0];
+  state.mood = "all";
+  state.shuffled = true;
+  renderVibes();
+}
+
+function renderStory() {
+  if (!$("film")) return;
+  const chips = $("storyChips");
+  chips.textContent = "";
+  STORIES.forEach((st) => {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.textContent = st[state.lang][0];
+    chip.setAttribute("aria-pressed", String(st.key === state.story));
+    chip.addEventListener("click", () => { state.story = st.key; renderStory(); $("film").scrollTo({ left: 0 }); });
+    chips.appendChild(chip);
+  });
+  const cur = STORIES.find((st) => st.key === state.story);
+  $("storySub").textContent = cur[state.lang][1];
+  const film = $("film");
+  film.textContent = "";
+  for (let i = 0; i < cur.n; i += 1) {
+    const fig = document.createElement("figure");
+    fig.className = "frame";
+    const img = document.createElement("img");
+    img.src = `/assets/video/${cur.key}_${i}.webp?v=${ASSET_VER}`;
+    img.alt = UI[state.lang].scene.replace("{n}", i + 1).replace("{t}", cur.n).replace("{s}", cur[state.lang][0]);
+    img.loading = "lazy";
+    const cap = document.createElement("figcaption");
+    cap.textContent = String(i + 1);
+    fig.append(img, cap);
+    film.appendChild(fig);
+  }
 }
 
 function goAd(i) {
@@ -327,6 +477,8 @@ function renderAll() {
   renderTheme();
   renderStep();
   renderAds();
+  renderVibes();
+  renderStory();
   renderOrder();
   renderAi();
 }
@@ -354,6 +506,7 @@ on("ordNext", "click", () => {
 });
 on("ordReset", "click", () => { state.stage = 0; renderOrder(); });
 all("[data-ai]").forEach((b) => b.addEventListener("click", () => { state.ai = b.dataset.ai; renderAi(); }));
+on("vibeShuffle", "click", shuffleVibe);
 on("adsPrev", "click", () => goAd(state.ad - 1));
 on("adsNext", "click", () => goAd(state.ad + 1));
 /* Keep the pressed chip and Next/Previous in step when the strip is swiped by hand. */
