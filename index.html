@@ -6,21 +6,22 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
   <title>SnapSL — From photo to paid</title>
-  <meta name="description" content="Snap what you sell. SnapSL makes the ad in 20 looks, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
+  <meta name="description" content="Snap what you sell. SnapSL makes the ad in 20 looks, or from a few words you type, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
   <meta property="og:title" content="SnapSL — From photo to paid" />
-  <meta property="og:description" content="Snap what you sell. SnapSL makes the ad in 20 looks, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
+  <meta property="og:description" content="Snap what you sell. SnapSL makes the ad in 20 looks, or from a few words you type, remembers who said keep, and shows your real profit. Free, no account, no watermark. Ads, orders and profit work without signal." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://snapsl.dglabs-ai.dev/" />
   <link rel="icon" type="image/png" href="/assets/app-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=20261219-2" />
-  <script src="/theme.js?v=20261219-2"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261220-1" />
+  <script src="/theme.js?v=20261220-1"></script>
 </head>
 <body data-page="home">
   <header class="nav">
     <div class="container nav-bar">
-      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261219-2" alt="" /><span>SnapSL</span></a>
+      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261220-1" alt="" /><span>SnapSL</span></a>
       <nav class="nav-links" aria-label="Primary">
         <a class="hide-sm" href="#how" data-i18n="navHow">How it works</a>
+        <a class="hide-sm" href="#ai" data-i18n="navAi">AI mode</a>
         <a class="hide-sm" href="#looks" data-i18n="navLooks">Looks</a>
         <a class="hide-sm" href="#video" data-i18n="navVideo">Video</a>
         <a class="hide-sm" href="#orders" data-i18n="navOrders">Orders</a>
@@ -50,8 +51,8 @@
           <p class="hero-foot" data-i18n="heroFoot">Android 8.0 and newer. Made for budget phones and patchy internet.</p>
         </div>
         <div class="stage" aria-label="Two ads made by SnapSL, then the buyer's keep and the payment">
-          <img class="ad ad-back" src="/assets/ads/food.webp?v=20261219-2" alt="Sample ad in the Picnic look for an iced matcha pre-order at Rp 38k" />
-          <img class="ad ad-front" src="/assets/vibes/scrap.webp?v=20261219-2" alt="Sample ad in the Scrapbook look for a work jacket at Rp 340k" />
+          <img class="ad ad-back" src="/assets/ads/food.webp?v=20261220-1" alt="Sample ad in the Picnic look for an iced matcha pre-order at Rp 38k" />
+          <img class="ad ad-front" src="/assets/vibes/scrap.webp?v=20261220-1" alt="Sample ad in the Scrapbook look for a work jacket at Rp 340k" />
           <span class="bubble bubble-chat">keep ya kak!</span>
           <span class="bubble bubble-held" data-i18n="bubbleHeld">Held until Sat 21:00</span>
           <span class="bubble bubble-paid num" data-i18n="bubblePaid">Sold Rp 340.000 · you keep Rp 160.000</span>
@@ -82,13 +83,72 @@
             </button>
           </div>
           <div>
-            <div class="phone"><img id="stepImg" src="/assets/screens/today.jpg?v=20261219-2" alt="SnapSL Today screen with Snap an item and Batch drop" /></div>
+            <div class="phone"><img id="stepImg" src="/assets/screens/today.jpg?v=20261220-1" alt="SnapSL Today screen with Snap an item and Batch drop" /></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="looks">
+    <section class="section" id="ai">
+      <div class="container">
+        <div class="head">
+          <span class="eyebrow" data-i18n="aiEyebrow">AI mode</span>
+          <h2 data-i18n="aiTitle">Two ways to make an ad.</h2>
+          <p data-i18n="aiSub">Tools is the editor you know. AI is for when you know the feeling but not the settings: type a few words and build the ad by tapping.</p>
+        </div>
+        <div class="modes">
+          <div class="mode">
+            <div class="phone"><img src="/assets/screens/style.jpg?v=20261220-1" alt="SnapSL Make ad in Tools mode: the ad above, the Style tool with its row of vibes below, and the Tools and AI switch at the left" loading="lazy" /></div>
+            <h3 data-i18n="md1T">Tools</h3>
+            <p data-i18n="md1D">The editor as before: vibes, colours, type, frame, shapes, layout, and Enhance and Remix. Fast when you know what you want.</p>
+          </div>
+          <div class="mode">
+            <div class="phone"><img src="/assets/screens/ai-answer.jpg?v=20261220-1" alt="SnapSL Make ad in AI mode: the prompt Lebaran promo, warm and gold, and three whole looks to tap: Raya gold, Loud promo and Clean paper" loading="lazy" /></div>
+            <h3 data-i18n="md2T">AI</h3>
+            <p data-i18n="md2D">Type what you want, like “warm and gold for Lebaran”. You get 3 whole looks and 3 options for each part. Tap the ones you like.</p>
+          </div>
+        </div>
+        <p class="cap" data-i18n="aiCap">One switch, one ad. Go back and forth and nothing is lost. Emulator, test data.</p>
+
+        <h3 class="sub-h" data-i18n="aiFlowT">How AI mode goes</h3>
+        <div class="shots" role="region" tabindex="0" aria-label="AI mode, step by step">
+          <figure class="shot">
+            <div class="phone"><img src="/assets/screens/ai-compose.jpg?v=20261220-1" alt="SnapSL AI mode before the first answer: a box to describe the ad, example prompts, the Make options button and six free mood chips" loading="lazy" /></div>
+            <figcaption><b data-i18n="sh1T">1. Say what you want</b><span data-i18n="sh1D">A few words are enough. Or tap a free mood.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="/assets/screens/ai-look.jpg?v=20261220-1" alt="SnapSL AI mode: the Raya gold look is on the ad and an Undo button appears" loading="lazy" /></div>
+            <figcaption><b data-i18n="sh2T">2. Tap a look</b><span data-i18n="sh2D">A whole look goes on the ad. One Undo takes it back.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="/assets/screens/ai-frame.jpg?v=20261220-1" alt="SnapSL AI mode on the Frame row: three photo frames and See all, with the ad updated above" loading="lazy" /></div>
+            <figcaption><b data-i18n="sh3T">3. Tune each part</b><span data-i18n="sh3D">Words, colours, type, frame, shapes, doodles, layout, story and motion.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="/assets/screens/ai-background.jpg?v=20261220-1" alt="SnapSL AI mode on the Background row: drawn backgrounds such as Rays and Flat, and a note that others need a cutout" loading="lazy" /></div>
+            <figcaption><b data-i18n="sh4T">4. Change the background</b><span data-i18n="sh4D">Drawn, your photo blurred, your own photo, or an AI scene.</span></figcaption>
+          </figure>
+        </div>
+        <p class="cap cap-left" data-i18n="aiShotCap">Screens from the app on an emulator, with test data. The products are drawn.</p>
+
+        <div class="facts">
+          <div class="fact"><b>3</b><span data-i18n="af1">whole looks per answer</span></div>
+          <div class="fact"><b>3</b><span data-i18n="af2">options for each part</span></div>
+          <div class="fact"><b>10</b><span data-i18n="af3">prompts a week, 3 a day</span></div>
+          <div class="fact"><b>6</b><span data-i18n="af4">free moods, no AI needed</span></div>
+        </div>
+        <ul class="ticks">
+          <li data-i18n="at1">Nothing is applied until you tap it. One Undo takes back the last tap.</li>
+          <li data-i18n="at2">Each object in your photo is cut out on your phone as its own piece. Show up to 3, then move, resize, frame and shadow each one the same way.</li>
+          <li data-i18n="at3">Background: drawn, your original blurred, your own photo (it never leaves your phone), or an AI scene. The scene asks first and uses 1 AI picture.</li>
+          <li data-i18n="at4">For a clip, AI designs around it and offers 3 Moments. The video itself is not redrawn by AI.</li>
+          <li data-i18n="at5">No signal, AI paused or the limit used? Six free moods made on your phone: Cute, Bold, Clean, Retro, Promo and Festive.</li>
+          <li data-i18n="at6">The price on the ad is yours. AI never writes it.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="looks">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="lkEyebrow">Looks</span>
@@ -97,7 +157,7 @@
         </div>
         <div class="looks-grid">
           <figure class="look-view">
-            <img id="vibeImg" src="/assets/vibes/scrap.webp?v=20261219-2" alt="Work jacket ad in the Scrapbook look" />
+            <img id="vibeImg" src="/assets/vibes/scrap.webp?v=20261220-1" alt="Work jacket ad in the Scrapbook look" />
             <figcaption aria-live="polite"><strong id="vibeName">Scrapbook</strong><span id="vibeNote"></span></figcaption>
           </figure>
           <div class="look-pick">
@@ -126,7 +186,7 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="ads">
+    <section class="section" id="ads">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="adsEyebrow">Ads</span>
@@ -155,7 +215,7 @@
       </div>
     </section>
 
-    <section class="section" id="video">
+    <section class="section section-alt" id="video">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="vdEyebrow">Video</span>
@@ -181,7 +241,7 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="real">
+    <section class="section" id="real">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="realEyebrow">Your product</span>
@@ -190,13 +250,13 @@
         </div>
         <div class="real-grid">
           <div class="phone-col">
-            <div class="phone"><img src="/assets/screens/style.jpg?v=20261219-2" alt="SnapSL Make ad screen: the ad fills the screen, with the Style tool and its row of vibes below" loading="lazy" /></div>
+            <div class="phone"><img src="/assets/screens/style.jpg?v=20261220-1" alt="SnapSL Make ad screen: the ad fills the screen, with the Style tool and its row of vibes below" loading="lazy" /></div>
             <p class="cap" data-i18n="realCap">The ad takes the screen, the tools sit below. Emulator, test data.</p>
           </div>
           <div class="points">
             <div class="point">
               <h3 data-i18n="r1T">New background, same product</h3>
-              <p data-i18n="r1D">New scene puts your real photo in a better place. You compare before and after, and your original is never touched. The app's ad check then shows Background by AI in place of Real photo.</p>
+              <p data-i18n="r1D">New scene puts your real photo in a better place. You compare before and after, and your original is never touched. It asks first and uses 1 AI picture. The app's ad check then shows Background by AI in place of Real photo.</p>
             </div>
             <div class="point">
               <h3 data-i18n="r2T">Enhance, with your say</h3>
@@ -215,7 +275,7 @@
       </div>
     </section>
 
-    <section class="section" id="orders">
+    <section class="section section-alt" id="orders">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="ordEyebrow">After the post</span>
@@ -245,8 +305,8 @@
           </div>
           <div>
             <div class="phones">
-              <div class="phone"><img src="/assets/screens/keep.jpg?v=20261219-2" alt="SnapSL Buyer said keep screen with the buyer's handle and how long to hold" loading="lazy" /></div>
-              <div class="phone"><img src="/assets/screens/money.jpg?v=20261219-2" alt="SnapSL Money screen with net profit this week and recent flips" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/screens/keep.jpg?v=20261220-1" alt="SnapSL Buyer said keep screen with the buyer's handle and how long to hold" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/screens/money.jpg?v=20261220-1" alt="SnapSL Money screen with net profit this week and recent flips" loading="lazy" /></div>
             </div>
             <p class="cap" data-i18n="ordCap">Buyer said keep, and Money after it is paid.</p>
           </div>
@@ -259,7 +319,7 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="free">
+    <section class="section" id="free">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="freeEyebrow">Free</span>
@@ -270,6 +330,7 @@
           <aside class="receipt" aria-label="What is free every week">
             <div class="receipt-head">SNAPSL<small data-i18n="rcSub">FREE EVERY WEEK</small></div>
             <div class="r-row"><span data-i18n="rc1">AI FILLS, ENHANCE, STYLE READS</span><b>100</b></div>
+            <div class="r-row"><span data-i18n="rc7">AI MODE PROMPTS</span><b data-i18n="rc7v">10 (3 A DAY)</b></div>
             <div class="r-row"><span data-i18n="rc2">AI NEW SCENES</span><b data-i18n="rc2v">7 (3 A DAY)</b></div>
             <div class="r-row hi"><span data-i18n="rc3">ADS MADE ON YOUR PHONE</span><b data-i18n="noLimit">NO LIMIT</b></div>
             <div class="r-row hi"><span data-i18n="rc4">ORDERS, STOCK, MONEY</span><b data-i18n="noLimit">NO LIMIT</b></div>
@@ -291,7 +352,7 @@
       </div>
     </section>
 
-    <section class="section" id="private">
+    <section class="section section-alt" id="private">
       <div class="container">
         <div class="head">
           <span class="eyebrow" data-i18n="pvEyebrow">Privacy</span>
@@ -299,14 +360,14 @@
         </div>
         <div class="trio flush">
           <div class="card"><h3 data-i18n="p1T">Locked on your phone</h3><p data-i18n="p1D">Orders, buyers, profit, bank details and QRIS never leave your phone, and your stock and sales are stored encrypted. No account. One button deletes everything.</p></div>
-          <div class="card"><h3 data-i18n="p2T">What AI gets</h3><p data-i18n="p2D">A small copy of your photos with the location removed, plus the item's name, category and price. Never your cost price. Never your buyers.</p></div>
+          <div class="card"><h3 data-i18n="p2T">What AI gets</h3><p data-i18n="p2D">A small copy of your photos with the location removed, plus the item's name, category and price, and the words you type in AI mode. Never your cost price. Never your buyers.</p></div>
           <div class="card"><h3 data-i18n="p3T">No tracking</h3><p data-i18n="p3D">No ads, no analytics and no trackers, in the app or on this site.</p></div>
         </div>
         <p class="more"><a href="/privacy" data-i18n="pvLink">Read the full privacy policy</a></p>
       </div>
     </section>
 
-    <section class="section section-alt" id="support">
+    <section class="section" id="support">
       <div class="container">
         <div class="sup">
           <div class="sup-copy">
@@ -314,7 +375,7 @@
             <h2 data-i18n="spTitle">Help keep the AI running.</h2>
             <p data-i18n="spBody">SnapSL has no ads and no paywall. The AI costs money to run, and more sellers means bigger servers. Any support helps keep it free.</p>
             <ul class="sup-goes" aria-label="Where support goes">
-              <li data-i18n="spGo1">AI fills and Enhance</li>
+              <li data-i18n="spGo1">AI fills, AI mode and Enhance</li>
               <li data-i18n="spGo2">New scenes</li>
               <li data-i18n="spGo3">Servers</li>
             </ul>
@@ -323,9 +384,9 @@
           <div class="sup-ways">
             <div class="way way-paypal">
               <span class="way-label" data-i18n="spPaypal">PayPal · from anywhere</span>
-              <img class="qr" src="/assets/paypal-qr.png?v=20261219-2" alt="PayPal QR code to support SnapSL" loading="lazy" />
+              <img class="qr" src="/assets/paypal-qr.png?v=20261220-1" alt="PayPal QR code to support SnapSL" loading="lazy" />
               <p class="hint" data-i18n="spPaypalHint">Scan it with the PayPal app. On this phone? Save it, then open it in PayPal.</p>
-              <a class="btn btn-secondary btn-small" href="/assets/paypal-qr.png?v=20261219-2" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
+              <a class="btn btn-secondary btn-small" href="/assets/paypal-qr.png?v=20261220-1" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
             </div>
             <div class="way way-bank">
               <span class="way-label" data-i18n="spBank">Bank transfer · Indonesia</span>
@@ -339,7 +400,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="container closing">
         <h2><span data-i18n="clA">Try it on</span> <span class="serif" data-i18n="clB">your next item.</span></h2>
         <a class="btn btn-primary" href="/beta" data-i18n="ctaBeta">Join the Android beta</a>
@@ -362,6 +423,6 @@
     </div>
   </footer>
 
-  <script src="/app.js?v=20261219-2" defer></script>
+  <script src="/app.js?v=20261220-1" defer></script>
 </body>
 </html>
