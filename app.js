@@ -2,29 +2,6 @@
 
 const ID = {
   navHow: "Cara kerja", navLooks: "Tampilan", navVideo: "Video", navOrders: "Pesanan", navFree: "Gratis", navPrivacy: "Privasi", navBeta: "Ikut beta",
-  navAi: "Mode AI",
-  aiEyebrow: "Mode AI", aiTitle: "Dua cara membuat iklan.",
-  aiSub: "Alat adalah editor yang sudah kamu kenal. AI untuk saat kamu tahu rasanya tapi tidak tahu pengaturannya: ketik beberapa kata, lalu susun iklannya dengan mengetuk.",
-  md1T: "Alat", md1D: "Editor seperti biasa: vibe, warna, huruf, bingkai, bentuk, tata letak, plus Poles dan Acak lagi. Cepat kalau kamu sudah tahu maunya.",
-  md2T: "AI", md2D: "Ketik maumu, misalnya “hangat dan emas untuk Lebaran”. Kamu dapat 3 tampilan utuh dan 3 pilihan untuk tiap bagian. Ketuk yang kamu suka.",
-  aiCap: "Satu tombol, satu iklan. Bolak-balik tidak ada yang hilang. Emulator, data uji.",
-  aiFlowT: "Begini jalannya mode AI",
-  sh1T: "1. Bilang maumu", sh1D: "Beberapa kata cukup. Atau ketuk mood gratis.",
-  sh2T: "2. Ketuk tampilan", sh2D: "Satu tampilan utuh masuk ke iklan. Satu Batalkan mengembalikannya.",
-  sh3T: "3. Atur tiap bagian", sh3D: "Kata, warna, huruf, bingkai, bentuk, coretan, tata letak, cerita dan gerak.",
-  sh4T: "4. Ganti latar", sh4D: "Gambar, fotomu yang diburamkan, fotomu sendiri, atau adegan AI.",
-  aiShotCap: "Layar dari aplikasi di emulator, dengan data uji. Produknya gambar.",
-  af1: "tampilan utuh per jawaban", af2: "pilihan untuk tiap bagian", af3: "prompt seminggu, 3 sehari", af4: "mood gratis, tanpa AI",
-  at1: "Tidak ada yang dipasang sebelum kamu mengetuknya. Satu Batalkan membatalkan ketukan terakhir.",
-  at2: "Tiap benda di fotomu dipotong di HP-mu sebagai potongan sendiri. Tampilkan sampai 3, lalu geser, ubah ukuran, beri bingkai dan bayangan dengan cara yang sama.",
-  at3: "Latar: gambar, fotomu yang diburamkan, fotomu sendiri (tidak pernah keluar dari HP), atau adegan AI. Adegan AI bertanya dulu dan memakai 1 gambar AI.",
-  at4: "Untuk klip, AI mendesain di sekitarnya dan menawarkan 3 Momen. Videonya sendiri tidak digambar ulang oleh AI.",
-  at5: "Tanpa sinyal, AI istirahat atau jatah habis? Ada enam mood gratis yang dibuat di HP-mu: Imut, Berani, Rapi, Retro, Promo dan Meriah.",
-  at6: "Harga di iklan itu milikmu. AI tidak pernah menulisnya.",
-  rc7: "PROMPT MODE AI", rc7v: "10 (3 SEHARI)",
-  y2h: "Tiap benda yang dipotong dari fotomu, dan foto yang kamu pilih sebagai latar: di HP, tidak pernah dikirim. Jawaban AI sebelumnya untuk satu barang juga di HP.",
-  yh_1: "Prompt-mu", yh_2: "Kamu mengetuk Bikin pilihan atau Ubah di mode AI",
-  yh_3: "Sampai 200 karakter yang kamu ketik, dikirim bersama lembar foto dan fakta barang di atas serta tampilan iklan saat ini (hanya nama, tanpa gambar). Diperlakukan sebagai data, bukan perintah, tidak pernah dicatat, dan tidak disimpan di server kami. Nomor permintaan yang diacak disimpan 10 menit agar permintaan yang sama tidak dihitung dua kali. Harga di iklan tidak pernah ditulis AI.",
   heroPill: "Gratis · Tanpa akun · Tanpa watermark",
   heroA: "Dari foto", heroB: "sampai dibayar.",
   heroLead: "Foto barang jualanmu. SnapSL membuat iklannya dengan tampilan yang cocok untuk tokomu, mengingat siapa yang bilang keep, dan menunjukkan untung bersihmu. Iklan, pesanan dan untung jalan di HP-mu, ada sinyal atau tidak.",
@@ -67,7 +44,7 @@ const ID = {
   adsCap: "Contoh iklan buatan aplikasi. Produk di dalamnya digambar.",
   realCap: "Iklan memenuhi layar, alatnya di bawah. Emulator, data uji.",
   r1T: "Latar baru, produk sama",
-  r1D: "Latar baru menaruh foto aslimu di tempat yang lebih bagus. Kamu bandingkan sebelum dan sesudah, dan foto asli tidak disentuh. Aplikasi bertanya dulu dan memakai 1 gambar AI. Cek iklan di aplikasi lalu menulis Latar buatan AI, bukan Foto asli.",
+  r1D: "Latar baru menaruh foto aslimu di tempat yang lebih bagus. Kamu bandingkan sebelum dan sesudah, dan foto asli tidak disentuh. Cek iklan di aplikasi lalu menulis Latar buatan AI, bukan Foto asli.",
   r2T: "Poles, kamu yang memutuskan",
   r2D: "AI menulis setiap perubahan beserta alasannya. Matikan yang tidak kamu mau, kunci yang sudah kamu atur, atau pakai versimu sendiri.",
   r3T: "Ubah apa pun dengan tangan",
@@ -89,13 +66,13 @@ const ID = {
   swLabel: "Lihat bedanya:", swOn: "AI nyala", swOff: "AI mati atau tanpa sinyal",
   pvEyebrow: "Privasi", pvTitle: "Tokomu tetap di HP-mu.",
   p1T: "Terkunci di HP-mu", p1D: "Pesanan, pembeli, untung, rekening dan QRIS tidak pernah keluar dari HP, dan stok serta penjualanmu disimpan terenkripsi. Tanpa akun. Satu tombol menghapus semuanya.",
-  p2T: "Yang diterima AI", p2D: "Salinan kecil fotomu tanpa data lokasi, plus nama, kategori dan harga barang, dan kata-kata yang kamu ketik di mode AI. Tidak pernah harga modalmu. Tidak pernah pembelimu.",
+  p2T: "Yang diterima AI", p2D: "Salinan kecil fotomu tanpa data lokasi, plus nama, kategori dan harga barang. Tidak pernah harga modalmu. Tidak pernah pembelimu.",
   p3T: "Tanpa pelacakan", p3D: "Tanpa iklan, tanpa analitik dan tanpa pelacak, di aplikasi maupun di situs ini.",
   pvLink: "Baca kebijakan privasi lengkap",
   spEyebrow: "Buatan indie · gratis", spTitle: "Bantu AI-nya tetap jalan.",
   spBody: "SnapSL tanpa iklan dan tanpa paywall. AI butuh biaya, dan makin banyak penjual berarti server makin besar. Dukungan sekecil apa pun membantu SnapSL tetap gratis.",
   spPaypal: "PayPal · dari mana saja", spBank: "Transfer bank · Indonesia",
-  spGo1: "Isi otomatis AI, mode AI dan Poles", spGo2: "Latar baru", spGo3: "Server", spSave: "Simpan QR",
+  spGo1: "Isi otomatis AI dan Poles", spGo2: "Latar baru", spGo3: "Server", spSave: "Simpan QR",
   spPaypalHint: "Pindai dengan aplikasi PayPal. Di HP ini? Simpan dulu, lalu buka di PayPal.",
   spBankHint: "BI-FAST kode 542, dari bank atau e-wallet mana pun.",
   spCopy: "Salin nomor rekening", spNote: "Sukarela. Semua fitur tetap gratis untuk semua orang.",
@@ -128,7 +105,7 @@ const ID = {
   yPill: "Berlaku Desember 2026", yTitle: "Kebijakan privasi SnapSL",
   yMeta: "Untuk SnapSL di Android dan iOS (dev.dglabsai.snapsl).",
   y1T: "1. Versi singkat",
-  y1D: "SnapSL jalan tanpa akun. Stok, pesanan, pembeli, untung, rekening dan QRIS tetap di HP-mu. Tidak pernah disimpan di server kami dan tidak pernah dijual. Saat kamu memakai AI, salinan kecil fotomu, beberapa fakta barang dan, di mode AI, kata-kata yang kamu ketik keluar dari HP. Bagian 3 merinci semuanya.",
+  y1D: "SnapSL jalan tanpa akun. Stok, pesanan, pembeli, untung, rekening dan QRIS tetap di HP-mu. Tidak pernah disimpan di server kami dan tidak pernah dijual. Saat kamu memakai AI, salinan kecil fotomu dan beberapa fakta barang keluar dari HP. Bagian 3 merinci semuanya.",
   y2T: "2. Yang tetap di HP-mu",
   y2a: "Stok, pesanan, pembeli dan penjualan: di database terenkripsi. Kuncinya ada di penyimpanan aman HP.",
   y2b: "Foto, cutout dan klip: di folder pribadi aplikasi, tidak ikut cadangan cloud.",
@@ -139,7 +116,7 @@ const ID = {
   y2e: "Iklan jadi: disimpan di folder sementara dan dibersihkan setelah dibagikan.",
   y3T: "3. Yang keluar dari HP, dan kapan",
   yh1: "Apa", yh2: "Kapan", yh3: "Persisnya yang dikirim",
-  ya1: "Foto", ya2: "AI mengisi barang, merancang iklan atau menyusun pilihan di mode AI",
+  ya1: "Foto", ya2: "AI mengisi barang atau merancang iklan",
   ya3: "Satu lembar berisi sampai 4 foto, atau sampai 16 frame dari klip, paling besar 1024 px, tanpa data lokasi dan kamera. Videonya sendiri tidak pernah keluar.",
   yb1: "Satu foto", yb2: "Kamu mengetuk Latar baru",
   yb3: "Foto itu, batas ukuran sama, plus nama barang, kategori, catatan singkatmu, dan tampilan yang kamu pilih beserta dua warnanya.",
@@ -154,7 +131,7 @@ const ID = {
   yg3: "Token singkat yang diperiksa Google (Play Integrity) atau Apple (App Attest), untuk membuktikan permintaan datang dari aplikasi asli. Nilai cek sekali pakai dihapus dalam 180 detik. Di iPhone, kunci publik aplikasi disimpan agar permintaan berikutnya bisa diperiksa.",
   y3N: "Pembeli, pesanan, penjualan, rekening dan QRIS tidak pernah ada dalam permintaan apa pun.",
   y4T: "4. Siapa yang menangani permintaan AI",
-  y4a: "Server kami (snapsl-api.dglabs-ai.dev, di Cloudflare) memegang permintaan di memori hanya selama dijawab. Tidak menyimpan foto, fakta barang atau prompt, dan log-nya hanya berisi kode error.",
+  y4a: "Server kami (snapsl-api.dglabs-ai.dev, di Cloudflare) memegang permintaan di memori hanya selama dijawab. Tidak menyimpan foto atau fakta barang, dan log-nya hanya berisi kode error.",
   y4b: "Server meneruskan permintaan ke OpenRouter, yang mengirimnya ke model AI. Saat ini kami tidak memakai opsi tanpa-penyimpanan OpenRouter, karena model gambarnya tidak menyediakannya. Jadi ketentuan penyedia itu yang menentukan berapa lama mereka menyimpan yang diterimanya. Permintaan tidak membawa nama, akun atau lokasi.",
   y5T: "5. Izin",
   y5a: "Kamera: hanya saat kamu memotret atau merekam klip.",
@@ -220,9 +197,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261220-1", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/details.jpg?v=20261220-1", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
-  ["/assets/screens/share.jpg?v=20261220-1", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
+  ["/assets/screens/today.jpg?v=20261219-2", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261219-2", "SnapSL Check details screen: AI has read three photos and filled in the title, price and size"],
+  ["/assets/screens/share.jpg?v=20261219-2", "SnapSL share sheet with the caption and WhatsApp, Instagram story and TikTok"],
 ];
 
 const STAGES = {
@@ -261,11 +238,10 @@ const AI_ROWS = {
   en: [
     ["Name, category, price idea", "AI reads your photos and fills them in.", "You type the name and price. The phone fills in the rest.", false],
     ["The ad", "Planned by AI from your photos.", "Planned on your phone. An ad always comes out.", false],
-    ["Cutout pieces, video, slides, music", "Made on your phone.", "Made on your phone.", false],
+    ["Cutout, video, slides, music", "Made on your phone.", "Made on your phone.", false],
     ["Vibes, look dials, Shuffle", "On your phone. AI suggests the vibes that fit.", "On your phone.", false],
     ["Editing by hand, Remix", "On your phone.", "On your phone.", false],
     ["From my design", "AI reads up to 3 of your own designs.", "Rests until AI is back. Every vibe and dial still works.", true],
-    ["AI mode", "You type what you want. AI gives 3 whole looks and 3 options for each part, to tap. 10 a week, 3 a day at most.", "Rests until AI is back. Six free moods made on your phone: Cute, Bold, Clean, Retro, Promo, Festive.", true],
     ["Enhance", "AI suggests changes. You pick.", "Rests until AI is back. Remix and editing by hand still work.", true],
     ["New scene", "7 a week, 3 a day at most.", "Rests until AI is back. Your real photo is used.", true],
     ["Orders, stock, money", "On your phone.", "On your phone.", false],
@@ -273,11 +249,10 @@ const AI_ROWS = {
   id: [
     ["Nama, kategori, saran harga", "AI membaca fotomu dan mengisinya.", "Kamu ketik nama dan harga. HP mengisi sisanya.", false],
     ["Iklannya", "Dirancang AI dari fotomu.", "Dirancang di HP-mu. Iklan selalu jadi.", false],
-    ["Potongan benda, video, slide, musik", "Dibuat di HP-mu.", "Dibuat di HP-mu.", false],
+    ["Cutout, video, slide, musik", "Dibuat di HP-mu.", "Dibuat di HP-mu.", false],
     ["Vibe, pengaturan tampilan, Acak", "Di HP-mu. AI menyarankan vibe yang cocok.", "Di HP-mu.", false],
     ["Edit dengan tangan, Acak lagi", "Di HP-mu.", "Di HP-mu.", false],
     ["Dari desainku", "AI membaca sampai 3 desain milikmu sendiri.", "Istirahat sampai AI kembali. Semua vibe dan pengaturan tetap jalan.", true],
-    ["Mode AI", "Kamu ketik maumu. AI memberi 3 tampilan utuh dan 3 pilihan untuk tiap bagian, tinggal diketuk. 10 seminggu, paling banyak 3 sehari.", "Istirahat sampai AI kembali. Ada enam mood gratis yang dibuat di HP-mu: Imut, Berani, Rapi, Retro, Promo, Meriah.", true],
     ["Poles", "AI memberi saran. Kamu yang memilih.", "Istirahat sampai AI kembali. Acak lagi dan edit tangan tetap jalan.", true],
     ["Latar baru", "7 seminggu, paling banyak 3 sehari.", "Istirahat sampai AI kembali. Foto aslimu yang dipakai.", true],
     ["Pesanan, stok, uang", "Di HP-mu.", "Di HP-mu.", false],
@@ -293,7 +268,7 @@ const UI = {
     seasonal: "Hanya kalau kamu ketuk. Acak dan AI tidak pernah memilihnya.", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261220-1";
+const ASSET_VER = "20261219-2";
 const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", mood: "all", shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
