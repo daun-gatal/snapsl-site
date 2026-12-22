@@ -5,20 +5,76 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
-  <title>SnapSL — From photo to paid</title>
-  <meta name="description" content="Snap what you sell. SnapSL finds the product, directs the ad in 60 looks, remembers who said keep, and shows your real profit. Free, no account, no watermark." />
-  <meta property="og:title" content="SnapSL — From photo to paid" />
-  <meta property="og:description" content="Snap what you sell. SnapSL finds the product, directs the ad in 60 looks, remembers who said keep, and shows your real profit. Free, no account, no watermark." />
+  <title>SnapSL: Free Product Ad Maker for Online Sellers</title>
+  <meta name="description" content="Turn a product photo into an image or video ad for Instagram, TikTok and WhatsApp, then track orders, stock and profit. Free, no account, no watermark." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://snapsl.dglabs-ai.dev/" />
+  <link rel="alternate" hreflang="en" href="https://snapsl.dglabs-ai.dev/" />
+  <link rel="alternate" hreflang="id" href="https://snapsl.dglabs-ai.dev/id/" />
+  <link rel="alternate" hreflang="x-default" href="https://snapsl.dglabs-ai.dev/" />
+  <meta property="og:site_name" content="SnapSL" />
+  <meta property="og:title" content="SnapSL: Free Product Ad Maker for Online Sellers" />
+  <meta property="og:description" content="Turn a product photo into an image or video ad for Instagram, TikTok and WhatsApp, then track orders, stock and profit. Free, no account, no watermark." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://snapsl.dglabs-ai.dev/" />
-  <link rel="icon" type="image/png" href="/assets/app-icon.png" />
-  <link rel="stylesheet" href="/styles.css?v=20261222-4" />
-  <script src="/theme.js?v=20261222-4"></script>
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="id_ID" />
+  <meta property="og:image" content="https://snapsl.dglabs-ai.dev/assets/share/en.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SnapSL: from photo to paid. Two sample product ads." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png" />
+  <link rel="apple-touch-icon" href="/assets/icon-180.png" />
+  <link rel="preload" href="/assets/fonts/PlusJakartaSans-ExtraBold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/PlusJakartaSans-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://snapsl.dglabs-ai.dev/#website",
+   "name": "SnapSL",
+   "url": "https://snapsl.dglabs-ai.dev/",
+   "inLanguage": [
+    "en",
+    "id"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://snapsl.dglabs-ai.dev/#app",
+   "name": "SnapSL",
+   "description": "Turn a product photo into an image or video ad for Instagram, TikTok and WhatsApp, then track orders, stock and profit. Free, no account, no watermark.",
+   "url": "https://snapsl.dglabs-ai.dev/",
+   "image": "https://snapsl.dglabs-ai.dev/assets/app-icon.png",
+   "screenshot": [
+    "https://snapsl.dglabs-ai.dev/assets/screens/takes.jpg",
+    "https://snapsl.dglabs-ai.dev/assets/screens/money.jpg"
+   ],
+   "operatingSystem": "Android 8.0 or newer",
+   "applicationCategory": "BusinessApplication",
+   "inLanguage": [
+    "en",
+    "id"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "IDR"
+   }
+  }
+ ]
+}
+  </script>
+  <link rel="stylesheet" href="/styles.css?v=20261223-1" />
+  <script src="/theme.js?v=20261223-1"></script>
 </head>
 <body data-page="home">
   <header class="nav">
     <div class="container nav-bar">
-      <a class="brand" href="/"><img src="/assets/app-icon.png?v=20261222-4" alt="" /><span>SnapSL</span></a>
+      <a class="brand" href="/"><img src="/assets/icon-96.png" alt="" width="30" height="30" /><span>SnapSL</span></a>
       <nav class="nav-links" aria-label="Primary">
         <a class="hide-sm" href="#how" data-i18n="navHow">How it works</a>
         <a class="hide-sm" href="#takes" data-i18n="navTakes">Takes</a>
@@ -26,12 +82,12 @@
         <a class="hide-sm" href="#video" data-i18n="navVideo">Video</a>
         <a class="hide-sm" href="#orders" data-i18n="navOrders">Orders</a>
         <a class="hide-sm" href="#free" data-i18n="navFree">Free</a>
-        <a class="hide-sm" href="/privacy" data-i18n="navPrivacy">Privacy</a>
-        <a class="nav-cta" href="/beta" data-i18n="navBeta">Join beta</a>
+        <a class="hide-sm" href="/privacy/" data-i18n="navPrivacy">Privacy</a>
+        <a class="nav-cta" href="/beta/" data-i18n="navBeta">Join beta</a>
         <button class="theme-btn" type="button" id="themeBtn">Dark</button>
         <div class="seg" role="group" aria-label="Language">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" data-lang="id" aria-pressed="false">ID</button>
+          <a href="/" data-lang="en" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a>
+          <a href="/id/" data-lang="id" hreflang="id" lang="id" aria-label="Bahasa Indonesia">ID</a>
         </div>
       </nav>
     </div>
@@ -43,16 +99,20 @@
         <div class="hero-copy">
           <span class="pill" data-i18n="heroPill">Free · No account · No watermark</span>
           <h1><span data-i18n="heroA">From photo</span><br /><span class="serif" data-i18n="heroB">to paid.</span></h1>
-          <p class="lead" data-i18n="heroLead">Snap what you sell. SnapSL finds the product in your photo, directs the ad five ways, remembers who said keep, and shows your real profit. Ads, orders and profit work on your phone, with or without signal.</p>
+          <p class="lead" data-i18n="heroLead">SnapSL is a free app for resellers and online shops. Snap what you sell: it finds the product in your photo, directs the ad five ways, remembers who said keep, and shows your real profit. Ads, orders and profit work on your phone, with or without signal.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="/beta" data-i18n="ctaBeta">Join the Android beta</a>
+            <a class="btn btn-primary" href="/beta/" data-i18n="ctaBeta">Join the Android beta</a>
             <a class="btn btn-secondary" href="#looks" data-i18n="ctaLooks">See the 60 looks</a>
           </div>
-          <p class="hero-foot" data-i18n="heroFoot">Android 8.0 and newer. Made for budget phones and patchy internet.</p>
+          <ul class="stores" aria-label="Where to get SnapSL">
+            <li><a class="store" href="/beta/"><small data-i18n="soonAndroid">Android · coming soon</small><b>Google Play</b></a></li>
+            <li><span class="store store-wait"><small data-i18n="soonIos">iPhone · coming soon</small><b>App Store</b></span></li>
+          </ul>
+          <p class="hero-foot" data-i18n="heroFoot">The Android beta is open now, for Android 8.0 and newer. Made for budget phones and patchy internet.</p>
         </div>
         <div class="stage" aria-label="Two ads made by SnapSL, then the buyer's keep and the payment">
-          <img class="ad ad-back" src="/assets/ads/food.webp?v=20261222-4" alt="Sample ad in the Warung board look for an iced matcha pre-order at Rp 38k" />
-          <img class="ad ad-front" src="/assets/vibes/street.webp?v=20261222-4" alt="Sample ad in the Street drop look for a work jacket at Rp 340k" />
+          <img class="ad ad-back" src="/assets/ads/food.webp?v=20261223-1" width="432" height="768" alt="Sample ad in the Warung board look for an iced matcha pre-order at Rp 38k" />
+          <img class="ad ad-front" fetchpriority="high" src="/assets/vibes/street.webp?v=20261223-1" width="432" height="768" alt="Sample ad in the Street drop look for a work jacket at Rp 340k" />
           <span class="bubble bubble-chat">keep ya kak!</span>
           <span class="bubble bubble-held" data-i18n="bubbleHeld">Held until Sat 21:00</span>
           <span class="bubble bubble-paid num" data-i18n="bubblePaid">Sold Rp 340.000 · you keep Rp 160.000</span>
@@ -83,7 +143,7 @@
             </button>
           </div>
           <div>
-            <div class="phone"><img id="stepImg" src="/assets/screens/today.jpg?v=20261222-4" alt="SnapSL Today screen with Snap an item and Batch drop" /></div>
+            <div class="phone"><img id="stepImg" src="/assets/screens/today.jpg?v=20261223-1" width="540" height="1200" alt="SnapSL Today screen with Snap an item and Batch drop" /></div>
           </div>
         </div>
       </div>
@@ -98,7 +158,7 @@
         </div>
         <div class="real-grid">
           <div class="phone-col">
-            <div class="phone"><img src="/assets/screens/details.jpg?v=20261222-4" alt="SnapSL Check details screen: a green outline around the product, with Use the whole photo and Touch up below" loading="lazy" /></div>
+            <div class="phone"><img src="/assets/screens/details.jpg?v=20261223-1" width="540" height="1200" alt="SnapSL Check details screen: a green outline around the product, with Use the whole photo and Touch up below" loading="lazy" /></div>
             <p class="cap" data-i18n="pdCap">Check details, with the product marked. Emulator, demo photo.</p>
           </div>
           <div class="points">
@@ -154,7 +214,7 @@
         </div>
         <div class="looks-grid">
           <figure class="look-view">
-            <img id="vibeImg" src="/assets/vibes/scrap.webp?v=20261222-4" alt="Work jacket ad in the Scrapbook look" />
+            <img id="vibeImg" src="/assets/vibes/scrap.webp?v=20261223-1" width="432" height="768" alt="Work jacket ad in the Scrapbook look" />
             <figcaption aria-live="polite"><strong id="vibeName">Scrapbook</strong><span id="vibeNote"></span></figcaption>
           </figure>
           <div class="look-pick">
@@ -257,7 +317,7 @@
         </div>
         <div class="real-grid">
           <div class="phone-col">
-            <div class="phone"><img src="/assets/screens/style.jpg?v=20261222-4" alt="SnapSL Make ad screen: a jacket ad with the Style tool and its row of vibes below" loading="lazy" /></div>
+            <div class="phone"><img src="/assets/screens/style.jpg?v=20261223-1" width="540" height="1200" alt="SnapSL Make ad screen: a jacket ad with the Style tool and its row of vibes below" loading="lazy" /></div>
             <p class="cap" data-i18n="realCap">The Style tool under the ad. Emulator, demo photo.</p>
           </div>
           <div class="points">
@@ -312,8 +372,8 @@
           </div>
           <div>
             <div class="phones">
-              <div class="phone"><img src="/assets/screens/keep.jpg?v=20261222-4" alt="SnapSL Buyer said keep screen with the buyer's handle and how long to hold" loading="lazy" /></div>
-              <div class="phone"><img src="/assets/screens/money.jpg?v=20261222-4" alt="SnapSL Money screen with net profit this week and recent flips" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/screens/keep.jpg?v=20261223-1" width="540" height="1200" alt="SnapSL Buyer said keep screen with the buyer's handle and how long to hold" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/screens/money.jpg?v=20261223-1" width="540" height="1200" alt="SnapSL Money screen with net profit this week and recent flips" loading="lazy" /></div>
             </div>
             <p class="cap" data-i18n="ordCap">Buyer said keep, and Money after it is paid.</p>
           </div>
@@ -369,7 +429,24 @@
           <div class="card"><h3 data-i18n="p2T">What AI gets</h3><p data-i18n="p2D">A small copy of your photos with the location removed, plus the item's name, category and price. Never your cost price. Never your buyers.</p></div>
           <div class="card"><h3 data-i18n="p3T">No tracking by SnapSL</h3><p data-i18n="p3D">No ads, and no analytics or trackers of our own, in the app or on this site. On Android, Google's ML Kit sends Google basic diagnostics.</p></div>
         </div>
-        <p class="more"><a href="/privacy" data-i18n="pvLink">Read the full privacy policy</a></p>
+        <p class="more"><a href="/privacy/" data-i18n="pvLink">Read the full privacy policy</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="head">
+          <span class="eyebrow" data-i18n="faqEyebrow">Questions</span>
+          <h2 data-i18n="faqTitle">Good to know.</h2>
+        </div>
+        <div class="faq">
+          <div class="point"><h3 data-i18n="q1T">What is SnapSL?</h3><p data-i18n="q1D">SnapSL is an app for people who sell online through Instagram, TikTok and WhatsApp. It turns a photo of your product into an image ad, a video ad or slides. Then it keeps your stock, orders and profit in one place.</p></div>
+          <div class="point"><h3 data-i18n="q2T">When does it launch on Android and iPhone?</h3><p data-i18n="q2D">The Android beta on Google Play is open now, and you can join. The public Android launch and the iPhone app are coming soon. There is no date yet.</p></div>
+          <div class="point"><h3 data-i18n="q3T">Is it really free?</h3><p data-i18n="q3D">Yes. Ads made on your phone, orders, stock and profit have no limit and no watermark. AI has a weekly allowance: 100 fills and 7 new scenes.</p></div>
+          <div class="point"><h3 data-i18n="q4T">Can I make a product video without an editing app?</h3><p data-i18n="q4D">Yes. Pick a photo or a clip and one of 36 stories. SnapSL cuts the scenes, moves the text and adds music on your phone, ready for Reels, TikTok or WhatsApp Status.</p></div>
+          <div class="point"><h3 data-i18n="q5T">What can I sell with it?</h3><p data-i18n="q5D">Anything you can take a photo of: thrift and fashion, home-made food and pre-orders, skincare, phones, sneakers, handmade things and K-pop cards.</p></div>
+          <div class="point"><h3 data-i18n="q6T">Does it work without internet?</h3><p data-i18n="q6D">Yes. Making ads, orders, stock and profit all work offline. Only the AI help needs a connection.</p></div>
+        </div>
       </div>
     </section>
 
@@ -390,9 +467,9 @@
           <div class="sup-ways">
             <div class="way way-paypal">
               <span class="way-label" data-i18n="spPaypal">PayPal · from anywhere</span>
-              <img class="qr" src="/assets/paypal-qr.png?v=20261222-4" alt="PayPal QR code to support SnapSL" loading="lazy" />
+              <img class="qr" src="/assets/paypal-qr.png?v=20261223-1" width="683" height="682" alt="PayPal QR code to support SnapSL" loading="lazy" />
               <p class="hint" data-i18n="spPaypalHint">Scan it with the PayPal app. On this phone? Save it, then open it in PayPal.</p>
-              <a class="btn btn-secondary btn-small" href="/assets/paypal-qr.png?v=20261222-4" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
+              <a class="btn btn-secondary btn-small" href="/assets/paypal-qr.png?v=20261223-1" download="snapsl-paypal-qr.png" data-i18n="spSave">Save the QR</a>
             </div>
             <div class="way way-bank">
               <span class="way-label" data-i18n="spBank">Bank transfer · Indonesia</span>
@@ -409,7 +486,11 @@
     <section class="section">
       <div class="container closing">
         <h2><span data-i18n="clA">Try it on</span> <span class="serif" data-i18n="clB">your next item.</span></h2>
-        <a class="btn btn-primary" href="/beta" data-i18n="ctaBeta">Join the Android beta</a>
+        <a class="btn btn-primary" href="/beta/" data-i18n="ctaBeta">Join the Android beta</a>
+        <ul class="stores" aria-label="Where to get SnapSL">
+          <li><a class="store" href="/beta/"><small data-i18n="soonAndroid">Android · coming soon</small><b>Google Play</b></a></li>
+          <li><span class="store store-wait"><small data-i18n="soonIos">iPhone · coming soon</small><b>App Store</b></span></li>
+        </ul>
         <p class="more"><span data-i18n="clFb">Questions or ideas?</span> <a href="https://groups.google.com/g/snapsl-feedback" target="_blank" rel="noopener noreferrer" data-i18n="clFbL">Tell us in the Feedback group</a></p>
       </div>
     </section>
@@ -420,15 +501,15 @@
       <div>© 2026 SnapSL · dglabs-ai.dev · <span data-i18n="ftTrack">0 trackers on this site</span></div>
       <div>
         <a href="/" data-i18n="ftHome">Home</a>
-        <a href="/beta" data-i18n="navBeta">Join beta</a>
+        <a href="/beta/" data-i18n="navBeta">Join beta</a>
         <a href="#support" data-i18n="ftSupport">Support</a>
         <a href="https://groups.google.com/g/snapsl-feedback" target="_blank" rel="noopener noreferrer" data-i18n="ftFeedback">Feedback</a>
-        <a href="/privacy" data-i18n="ftPrivacy">Privacy policy</a>
+        <a href="/privacy/" data-i18n="ftPrivacy">Privacy policy</a>
         <a href="mailto:dglabsai.dev@gmail.com">dglabsai.dev@gmail.com</a>
       </div>
     </div>
   </footer>
 
-  <script src="/app.js?v=20261222-4" defer></script>
+  <script src="/app.js?v=20261223-1" defer></script>
 </body>
 </html>
