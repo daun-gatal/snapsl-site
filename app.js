@@ -161,6 +161,8 @@ const ID = {
   yf3: "Angka acak buatan aplikasi untuk menghitung jatah mingguanmu. Server hanya menyimpan versi tersandinya (hash) di samping penghitung.",
   yg1: "Cek aplikasi", yg2: "Setiap permintaan AI, dan saat aplikasi mengecek sisa jatah AI-mu (sekitar sekali sehari)",
   yg3: "Token singkat yang diperiksa Google (Play Integrity) atau Apple (App Attest), untuk membuktikan permintaan datang dari aplikasi asli. Nilai cek sekali pakai dihapus dalam 180 detik. Di iPhone, kunci publik aplikasi disimpan agar permintaan berikutnya bisa diperiksa.",
+  yi1: "Diagnostik Google (Android)", yi2: "Aplikasi mengunduh atau memakai ML Kit dari Google, alat yang menemukan produkmu di foto",
+  yi3: "ML Kit mengirim ke Google model HP dan versi Android, nama dan versi aplikasi, pengenal perangkat dan pengenal instalasi, kecepatan, ukuran data, serta kode kejadian dan error, untuk diagnostik dan analitik pemakaian. Pencariannya sendiri berjalan di HP-mu, dan foto tidak ada dalam daftar data yang dikumpulkan Google.",
   y3N: "Pembeli, pesanan, penjualan, rekening dan QRIS tidak pernah ada dalam permintaan apa pun.",
   y4T: "4. Siapa yang menangani permintaan AI",
   y4a: "Server kami (snapsl-api.dglabs-ai.dev, di Cloudflare) memegang permintaan di memori hanya selama dijawab. Tidak menyimpan foto atau fakta barang, dan log-nya hanya berisi kode error.",
@@ -171,10 +173,10 @@ const ID = {
   y5c: "Foto dan file: kamu memilihnya lewat pemilih sistem. SnapSL tidak bisa membaca sisa galerimu.",
   y5e: "Simpan ke Foto (iPhone): hanya untuk menyimpan iklan yang kamu pilih. SnapSL tidak bisa membaca fotomu.",
   y5d: "Internet: untuk AI, dan untuk mengecek jatah AI-mu.",
-  y6T: "6. Tanpa pelacakan",
-  y6D: "Tanpa analitik, tanpa ID iklan, tanpa perangkat lunak iklan, di aplikasi maupun di situs ini. Masukan adalah pesan yang kamu tulis dan kirim sendiri. Jika kamu menulis di Google Group Masukan SnapSL, anggota grup lain bisa membacanya, dan nama akun Google kamu terlihat.",
+  y6T: "6. Pelacakan dan analitik",
+  y6D: "SnapSL tidak punya analitik sendiri, ID iklan atau perangkat lunak iklan, di aplikasi maupun di situs ini. Di Android, ML Kit dari Google mengirim ke Google diagnostik yang tercantum di bagian 3. Masukan adalah pesan yang kamu tulis dan kirim sendiri. Jika kamu menulis di Google Group Masukan SnapSL, anggota grup lain bisa membacanya, dan nama akun Google kamu terlihat.",
   y7T: "7. Hapus semuanya",
-  y7D: "Di Hari ini, ketuk foto tokomu untuk membuka Toko & pengaturan, lalu ketuk Hapus semua data saya. Database, foto, gaya, suara, data pembayaran tersimpan dan nomor instalasi terhapus dalam satu langkah. Server masih menyimpan versi tersandi nomor instalasi beserta penghitung mingguannya dan, di iPhone, kunci publik aplikasi. Isinya tidak memuat apa pun tentang kamu atau tokomu.",
+  y7D: "Di Hari ini, ketuk foto tokomu untuk membuka Toko & pengaturan, lalu ketuk Hapus semua data saya. Database, foto, gaya, suara, data pembayaran tersimpan dan nomor instalasi terhapus dalam satu langkah. Server masih menyimpan versi tersandi nomor instalasi beserta penghitung mingguannya dan, di iPhone, kunci publik aplikasi. Isinya tidak memuat apa pun tentang kamu atau tokomu. Diagnostik yang sudah diterima Google tidak ikut terhapus oleh tombol ini.",
   y8T: "8. Kontak", y8D: "Pertanyaan atau permintaan soal datamu:",
 };
 
@@ -277,9 +279,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261222-1", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/details.jpg?v=20261222-1", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in"],
-  ["/assets/screens/takes.jpg?v=20261222-1", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top"],
+  ["/assets/screens/today.jpg?v=20261222-2", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261222-2", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in"],
+  ["/assets/screens/takes.jpg?v=20261222-2", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top"],
 ];
 
 const STAGES = {
@@ -350,7 +352,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261222-1";
+const ASSET_VER = "20261222-2";
 const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
