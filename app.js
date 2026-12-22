@@ -99,7 +99,7 @@ const ID = {
   pvEyebrow: "Privasi", pvTitle: "Tokomu tetap di HP-mu.",
   p1T: "Terkunci di HP-mu", p1D: "Pesanan, pembeli, untung, rekening dan QRIS tidak pernah keluar dari HP, dan stok serta penjualanmu disimpan terenkripsi. Tanpa akun. Satu tombol menghapus semuanya.",
   p2T: "Yang diterima AI", p2D: "Salinan kecil fotomu tanpa data lokasi, plus nama, kategori dan harga barang. Tidak pernah harga modalmu. Tidak pernah pembelimu.",
-  p3T: "Tanpa pelacakan", p3D: "Tanpa iklan, tanpa analitik dan tanpa pelacak, di aplikasi maupun di situs ini.",
+  p3T: "Tanpa pelacakan oleh SnapSL", p3D: "Tanpa iklan, dan tanpa analitik atau pelacak buatan kami, di aplikasi maupun di situs ini. Di Android, ML Kit dari Google mengirim diagnostik dasar ke Google.",
   pvLink: "Baca kebijakan privasi lengkap",
   spEyebrow: "Buatan indie · gratis", spTitle: "Bantu AI-nya tetap jalan.",
   spBody: "SnapSL tanpa iklan dan tanpa paywall. AI butuh biaya, dan makin banyak penjual berarti server makin besar. Dukungan sekecil apa pun membantu SnapSL tetap gratis.",
@@ -279,9 +279,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261222-2", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/details.jpg?v=20261222-2", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in"],
-  ["/assets/screens/takes.jpg?v=20261222-2", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top"],
+  ["/assets/screens/today.jpg?v=20261222-3", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261222-3", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in"],
+  ["/assets/screens/takes.jpg?v=20261222-3", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top"],
 ];
 
 const STAGES = {
@@ -352,7 +352,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261222-2";
+const ASSET_VER = "20261222-3";
 const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
