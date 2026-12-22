@@ -1,12 +1,12 @@
 /* SnapSL site. Tokens follow the app (docs/DESIGN_TOKENS.md in the app repository). */
 
-@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
-@font-face { font-family: "Instrument Serif"; src: url("/assets/fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "JetBrains Mono"; src: url("/assets/fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("/assets/fonts/PlusJakartaSans-ExtraBold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("/assets/fonts/InstrumentSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("/assets/fonts/JetBrainsMono-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 
 /* Layout idea: a calm, neutral shell like the app; the ads carry the colour. */
 :root {
@@ -95,7 +95,7 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 button { font: inherit; color: inherit; cursor: pointer; }
 h1, h2, h3, p { margin: 0; }
@@ -124,6 +124,8 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; line-height: 1.1; }
 .seg { display: inline-flex; background: var(--surface-2); border-radius: 999px; padding: 3px; }
 .seg button { border: 0; background: transparent; font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; color: var(--muted); }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+.nav-links .seg a { font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; }
+.nav-links .seg a[aria-current="true"] { background: var(--ink); color: var(--on-ink); }
 .theme-btn { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; font-size: 12px; font-weight: 700; padding: 6px 12px; }
 @media (max-width: 860px) { .hide-sm { display: none; } }
 
@@ -138,6 +140,14 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; line-height: 1.1; }
 .btn-secondary { background: var(--surface); border-color: var(--border); }
 .btn-secondary:hover { background: var(--surface-2); }
 .btn-small { min-height: 40px; padding: 0 14px; font-size: 14px; border-radius: 12px; }
+
+/* Store buttons. Our own shape on purpose: Apple and Google only allow their badges for a live listing. */
+.stores { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.store { display: grid; align-content: center; gap: 1px; min-height: 58px; min-width: 176px; padding: 8px 18px; border-radius: 14px; text-align: left; text-decoration: none; background: var(--ink); color: var(--on-ink); border: 1.5px solid var(--ink); line-height: 1.25; }
+.store small { font-size: 12px; font-weight: 600; opacity: 0.85; }
+.store b { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+a.store:hover { opacity: 0.88; }
+.store-wait { background: transparent; color: var(--text); border: 1.5px dashed var(--muted); }
 
 /* Sections */
 .section { padding: 72px 0; }
@@ -304,6 +314,9 @@ h1 .serif { font-size: 1.08em; color: var(--accent); }
 .ai-row.off { border-color: var(--attention); }
 .ai-row.off span { color: var(--on-attention-soft); }
 
+/* Questions */
+.faq { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+
 /* Support */
 .sup { background: var(--accent-soft); border-radius: 28px; padding: 44px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 44px; align-items: center; }
 .sup-copy { display: grid; gap: 14px; justify-items: start; }
@@ -368,7 +381,7 @@ td:first-child { color: var(--text); font-weight: 600; }
   .bubble-held { top: 300px; }
   .bubble-paid { top: 368px; right: 0; }
   .facts { grid-template-columns: 1fr 1fr; }
-  .ticks, .trio { grid-template-columns: 1fr; }
+  .ticks, .trio, .faq { grid-template-columns: 1fr; }
   .phones { justify-content: center; }
   .phones .phone { width: min(46%, 210px); }
   .ai-row { grid-template-columns: 1fr; gap: 4px; }
@@ -378,5 +391,8 @@ td:first-child { color: var(--text); font-weight: 600; }
   .bubble { font-size: 12px; padding: 7px 10px; }
   .track button { font-size: 12px; }
   .btn { width: 100%; }
+  .stores { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .store { min-width: 0; padding: 8px 12px; }
+  .store small { font-size: 11px; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
