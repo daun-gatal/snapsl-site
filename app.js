@@ -162,7 +162,7 @@ const ID = {
   yg1: "Cek aplikasi", yg2: "Setiap permintaan AI, dan saat aplikasi mengecek sisa jatah AI-mu (sekitar sekali sehari)",
   yg3: "Token singkat yang diperiksa Google (Play Integrity) atau Apple (App Attest), untuk membuktikan permintaan datang dari aplikasi asli. Nilai cek sekali pakai dihapus dalam 180 detik. Di iPhone, kunci publik aplikasi disimpan agar permintaan berikutnya bisa diperiksa.",
   yi1: "Diagnostik Google (Android)", yi2: "Aplikasi mengunduh atau memakai ML Kit dari Google, alat yang menemukan produkmu di foto",
-  yi3: "ML Kit mengirim ke Google model HP dan versi Android, nama dan versi aplikasi, pengenal perangkat dan pengenal instalasi, kecepatan, ukuran data, serta kode kejadian dan error, untuk diagnostik dan analitik pemakaian. Pencariannya sendiri berjalan di HP-mu, dan foto tidak ada dalam daftar data yang dikumpulkan Google.",
+  yi3: "ML Kit mengirim ke Google merek dan model HP, versi dan build Android, perangkat keras machine learning yang ada, nama dan versi aplikasi, pengenal perangkat dan pengenal instalasi, kecepatan, format dan resolusi gambar, ukuran masukan dan hasil, versi alatnya, serta kode kejadian dan error, untuk diagnostik dan analitik pemakaian. Pencariannya sendiri berjalan di HP-mu, dan foto tidak ada dalam daftar data yang dikumpulkan Google.",
   y3N: "Pembeli, pesanan, penjualan, rekening dan QRIS tidak pernah ada dalam permintaan apa pun.",
   y4T: "4. Siapa yang menangani permintaan AI",
   y4a: "Server kami (snapsl-api.dglabs-ai.dev, di Cloudflare) memegang permintaan di memori hanya selama dijawab. Tidak menyimpan foto atau fakta barang, dan log-nya hanya berisi kode error.",
@@ -279,9 +279,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261222-3", "SnapSL Today screen with Snap an item and Batch drop"],
-  ["/assets/screens/details.jpg?v=20261222-3", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in"],
-  ["/assets/screens/takes.jpg?v=20261222-3", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top"],
+  ["/assets/screens/today.jpg?v=20261222-4", "SnapSL Today screen with Snap an item and Batch drop"],
+  ["/assets/screens/details.jpg?v=20261222-4", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in"],
+  ["/assets/screens/takes.jpg?v=20261222-4", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top"],
 ];
 
 const STAGES = {
@@ -352,7 +352,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261222-3";
+const ASSET_VER = "20261222-4";
 const state = { lang: "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
 const all = (sel) => Array.from(document.querySelectorAll(sel));
